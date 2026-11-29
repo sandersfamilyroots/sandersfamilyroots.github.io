@@ -1,9 +1,9 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1087,
-  "family_count": 373,
-  "living_count": 482,
+  "people_count": 1094,
+  "family_count": 376,
+  "living_count": 487,
   "lines": [
    {
     "key": "jehu",
@@ -67,6 +67,22 @@
    "mother": null,
    "spouses": [
     "I18109010290"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000451",
+   "name": "Emma Gertrude",
+   "surname": "",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333256639"
    ],
    "children": []
   },
@@ -586,7 +602,8 @@
     "I29333412908",
     "I29333412909",
     "I29333412910",
-    "I29333412911"
+    "I29333412911",
+    "I29338000452"
    ],
    "sex": "F",
    "birth_date": "01 Jan 1914",
@@ -607,20 +624,20 @@
     },
     {
      "spouse": "I29333995824",
-     "date": null,
-     "place": null
+     "date": "9 Jan 1929",
+     "place": "Baldwin County, Alabama, USA"
     }
    ],
    "sources": {
     "Born": [
      "1940 United States Federal Census",
      "U.S., Social Security Death Index, 1935-2014",
-     "1930 United States Federal Census",
-     "U.S. Public Records Index, Volume 1"
+     "1930 United States Federal Census"
     ],
     "Married": [
      "Florida Marriage Collection, 1822-1875 and 1927-2001",
-     "Florida, County Marriages, 1823-1982"
+     "Florida, County Marriages, 1823-1982",
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
     ],
     "Died": [
      "U.S., Social Security Death Index, 1935-2014"
@@ -5250,6 +5267,22 @@
    "mother": "I29333685477",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000454",
+   "name": "Mary Courser",
+   "surname": "Courser",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000453"
+   ],
+   "children": [
+    "I29333995824"
+   ]
   },
   {
    "id": "I29338000309",
@@ -14734,6 +14767,53 @@
    }
   },
   {
+   "id": "I29338000457",
+   "name": "David McLaughlin",
+   "surname": "McLaughlin",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": "I29338000455",
+   "mother": "I29333412911",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000455",
+   "name": "Don Ridgway McLaughlin",
+   "surname": "McLaughlin",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333412911"
+   ],
+   "children": [
+    "I29338000456",
+    "I29338000457"
+   ]
+  },
+  {
+   "id": "I29338000456",
+   "name": "Kent McLaughlin",
+   "surname": "McLaughlin",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": "I29338000455",
+   "mother": "I29333412911",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29333964476",
    "name": "Margaret McNeill",
    "surname": "McNeill",
@@ -19008,6 +19088,22 @@
    }
   },
   {
+   "id": "I29338000453",
+   "name": "J. C. Oglesby",
+   "surname": "Oglesby",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000454"
+   ],
+   "children": [
+    "I29333995824"
+   ]
+  },
+  {
    "id": "I29333412909",
    "name": "Myrtis L Oglesby",
    "surname": "Oglesby",
@@ -19030,8 +19126,8 @@
    "lines": [
     "Thomas J. Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000453",
+   "mother": "I29338000454",
    "spouses": [
     "I29333582094"
    ],
@@ -19045,15 +19141,15 @@
    "birth_year": 1908,
    "death_date": "09 Aug 1930",
    "death_md": "08-09",
-   "death_place": null,
+   "death_place": "Pensacola, Escambia, Florida, USA",
    "death_year": 1930,
    "burial_date": null,
    "burial_place": "Gateswood, Baldwin County, Alabama, USA",
    "marriages": [
     {
      "spouse": "I29333582094",
-     "date": null,
-     "place": null
+     "date": "9 Jan 1929",
+     "place": "Baldwin County, Alabama, USA"
     }
    ],
    "sources": {
@@ -19061,8 +19157,12 @@
      "1930 United States Federal Census",
      "U.S., Find A Grave Index, 1600s-Current"
     ],
+    "Married": [
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ],
     "Died": [
-     "U.S., Find A Grave Index, 1600s-Current"
+     "U.S., Find A Grave Index, 1600s-Current",
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
     ],
     "Buried": [
      "U.S., Find A Grave Index, 1600s-Current"
@@ -22350,13 +22450,15 @@
    "father": "I18109010293",
    "mother": "I29333256638",
    "spouses": [
-    "I29333582094"
+    "I29333582094",
+    "I29338000451"
    ],
    "children": [
     "I29333412908",
     "I29333412909",
     "I29333412910",
-    "I29333412911"
+    "I29333412911",
+    "I29338000452"
    ],
    "sex": "M",
    "birth_date": "19 March 1904",
@@ -22374,6 +22476,10 @@
      "spouse": "I29333582094",
      "date": "28 Mar 1931",
      "place": "Escambia, Florida"
+    },
+    {
+     "spouse": "I29338000451",
+     "withheld": true
     }
    ],
    "sources": {
@@ -22454,6 +22560,20 @@
    ],
    "father": "I18109010292",
    "mother": "I29333257863",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000452",
+   "name": "Alton F. Sanders",
+   "surname": "Sanders",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": "I29333256639",
+   "mother": "I29333582094",
    "spouses": [],
    "children": []
   },
@@ -23220,17 +23340,48 @@
   },
   {
    "id": "I29333412911",
-   "name": "Dolorea Sanders",
+   "name": "Dolores Arolene Sanders",
    "surname": "Sanders",
-   "living": true,
+   "living": false,
    "line": "Thomas J. Sanders",
    "lines": [
     "Thomas J. Sanders"
    ],
    "father": "I29333256639",
    "mother": "I29333582094",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000455"
+   ],
+   "children": [
+    "I29338000456",
+    "I29338000457"
+   ],
+   "sex": "F",
+   "birth_date": "7 Mar 1934",
+   "birth_md": "03-07",
+   "birth_place": "Pensacola, Escambia, Florida, USA",
+   "birth_year": 1934,
+   "death_date": "4 Apr 2025",
+   "death_md": "04-04",
+   "death_place": "Marietta, Georgia, USA",
+   "death_year": 2025,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000455",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1940 United States Federal Census",
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ],
+    "Died": [
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ]
+   }
   },
   {
    "id": "I29338000113",
@@ -26338,9 +26489,9 @@
   },
   {
    "id": "I29333412908",
-   "name": "Virginia P Sanders",
+   "name": "Virginia Pearl Sanders",
    "surname": "Sanders",
-   "living": true,
+   "living": false,
    "line": "Thomas J. Sanders",
    "lines": [
     "Thomas J. Sanders"
@@ -26348,7 +26499,30 @@
    "father": "I29333256639",
    "mother": "I29333582094",
    "spouses": [],
-   "children": []
+   "children": [],
+   "sex": "F",
+   "birth_date": "9 Mar 1924",
+   "birth_md": "03-09",
+   "birth_place": "Mississippi",
+   "birth_year": 1924,
+   "death_date": "10 Apr 2014",
+   "death_md": "04-10",
+   "death_place": null,
+   "death_year": 2014,
+   "burial_date": null,
+   "burial_place": "Hamilton Baptist Church Cemetery, Gateswood, Baldwin, Alabama, USA",
+   "sources": {
+    "Born": [
+     "1940 United States Federal Census",
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ],
+    "Died": [
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ],
+    "Buried": [
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ]
+   }
   },
   {
    "id": "I29338000109",
