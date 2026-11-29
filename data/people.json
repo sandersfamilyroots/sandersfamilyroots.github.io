@@ -1,8 +1,8 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1094,
-  "family_count": 376,
+  "people_count": 1096,
+  "family_count": 377,
   "living_count": 487,
   "lines": [
    {
@@ -1792,7 +1792,7 @@
    "id": "I29338000442",
    "name": "John T. Barton",
    "surname": "Barton",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I29333964950",
@@ -1800,7 +1800,29 @@
    "spouses": [
     "I29338000443"
    ],
-   "children": []
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF Apr 1874",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1874,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000443",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "David Barton estate and will, Mobile County, Alabama, 1874-1876 (Original will records index; pigeon-hole file 20; Book of Wills No. 4, pp. 410-413)"
+    ]
+   }
   },
   {
    "id": "I18109010234",
@@ -2335,7 +2357,7 @@
    "id": "I29333653036",
    "name": "James J Bates",
    "surname": "Bates",
-   "living": true,
+   "living": false,
    "line": "Lucy Ophelia Sanders",
    "lines": [
     "Lucy Ophelia Sanders"
@@ -2343,7 +2365,23 @@
    "father": "I29333611954",
    "mother": "I29333651558",
    "spouses": [],
-   "children": []
+   "children": [],
+   "sex": "M",
+   "birth_date": "abt 1930",
+   "birth_md": null,
+   "birth_place": "Mississippi",
+   "birth_year": 1930,
+   "death_date": "26 Apr 2003",
+   "death_md": "04-26",
+   "death_place": "Harrison County, Mississippi, USA",
+   "death_year": 2003,
+   "burial_date": null,
+   "burial_place": "Biloxi National Cemetery, Biloxi, Harrison County, Mississippi, USA",
+   "sources": {
+    "Born": [
+     "1940 United States Federal Census"
+    ]
+   }
   },
   {
    "id": "I29333255963",
@@ -2952,7 +2990,9 @@
    ],
    "father": "I29338000032",
    "mother": "I29338000448",
-   "spouses": [],
+   "spouses": [
+    "I29338000459"
+   ],
    "children": []
   },
   {
@@ -3085,6 +3125,20 @@
    "burial_place": null
   },
   {
+   "id": "I29338000458",
+   "name": "Susie Bates",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29333611954",
+   "mother": "I29333651558",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29333611954",
    "name": "Taylor A Bates",
    "surname": "Bates",
@@ -3104,7 +3158,8 @@
     "I29333653037",
     "I29333651561",
     "I29333651559",
-    "I29333651560"
+    "I29333651560",
+    "I29338000458"
    ],
    "sex": "M",
    "birth_date": "May 1873",
@@ -3277,6 +3332,22 @@
    "father": "I29338000376",
    "mother": "I29338000370",
    "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000459",
+   "name": "Dawn Emily Berinsky",
+   "surname": "Berinsky",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000449"
+   ],
    "children": []
   },
   {
@@ -6306,7 +6377,7 @@
     {
      "spouse": "I18109010288",
      "date": "4 Dec 1936",
-     "place": null
+     "place": "New Orleans, Louisiana, USA"
     }
    ],
    "sources": {
@@ -25338,7 +25409,7 @@
     {
      "spouse": "I29333478763",
      "date": "4 Dec 1936",
-     "place": null
+     "place": "New Orleans, Louisiana, USA"
     }
    ],
    "sources": {
@@ -29112,7 +29183,8 @@
     "I29333653037",
     "I29333651561",
     "I29333651559",
-    "I29333651560"
+    "I29333651560",
+    "I29338000458"
    ],
    "sex": "F",
    "birth_date": "22 Jul 1905",
