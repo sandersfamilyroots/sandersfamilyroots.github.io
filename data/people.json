@@ -1,9 +1,9 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1075,
-  "family_count": 368,
-  "living_count": 472,
+  "people_count": 1087,
+  "family_count": 373,
+  "living_count": 482,
   "lines": [
    {
     "key": "jehu",
@@ -1549,7 +1549,7 @@
   },
   {
    "id": "I29333964951",
-   "name": "A B Barton",
+   "name": "Amarilla Barton",
    "surname": "Barton",
    "living": false,
    "line": "Connected family",
@@ -1567,7 +1567,8 @@
     "I18109010742",
     "I29333964954",
     "I29333964952",
-    "I29333964956"
+    "I29333964956",
+    "I29338000442"
    ],
    "sex": "F",
    "birth_date": "1826",
@@ -1599,6 +1600,20 @@
      "Lowndes County, Mississippi marriage records (MSGenWeb transcription)"
     ]
    }
+  },
+  {
+   "id": "I29338000443",
+   "name": "Amarillas B. Barton",
+   "surname": "Barton",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000442"
+   ],
+   "children": []
   },
   {
    "id": "I29333964959",
@@ -1689,7 +1704,8 @@
     "I18109010742",
     "I29333964954",
     "I29333964952",
-    "I29333964956"
+    "I29333964956",
+    "I29338000442"
    ],
    "sex": "M",
    "birth_date": "1803",
@@ -1754,6 +1770,20 @@
    "death_year": 1892,
    "burial_date": null,
    "burial_place": null
+  },
+  {
+   "id": "I29338000442",
+   "name": "John T. Barton",
+   "surname": "Barton",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29333964950",
+   "mother": "I29333964951",
+   "spouses": [
+    "I29338000443"
+   ],
+   "children": []
   },
   {
    "id": "I18109010234",
@@ -2401,6 +2431,22 @@
    "children": []
   },
   {
+   "id": "I29338000446",
+   "name": "Kayla Bates",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29337433416",
+   "mother": "I29338000034",
+   "spouses": [
+    "I29338000447"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000357",
    "name": "Lefty Percale Bates",
    "surname": "Bates",
@@ -2879,8 +2925,22 @@
    "burial_place": null
   },
   {
+   "id": "I29338000449",
+   "name": "Roy D. Bates Jr",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000032",
+   "mother": "I29338000448",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000032",
-   "name": "Roy Bates",
+   "name": "Roy Dean Bates",
    "surname": "Bates",
    "living": true,
    "line": "Lucy Ophelia Sanders",
@@ -2889,8 +2949,13 @@
    ],
    "father": "I29337433269",
    "mother": "I29337433391",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000448"
+   ],
+   "children": [
+    "I29338000449",
+    "I29338000450"
+   ]
   },
   {
    "id": "I29337433416",
@@ -2906,7 +2971,10 @@
    "spouses": [
     "I29338000034"
    ],
-   "children": []
+   "children": [
+    "I29338000444",
+    "I29338000446"
+   ]
   },
   {
    "id": "I29338000279",
@@ -2957,6 +3025,22 @@
      "PeopleLegacy (Find a Grave mirror) - Rufus Talmadge Bates Sr. and Oddie Ellen Skinner Bates, Carson Baptist Church Cemetery"
     ]
    }
+  },
+  {
+   "id": "I29338000444",
+   "name": "Shelly Bates",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29337433416",
+   "mother": "I29338000034",
+   "spouses": [
+    "I29338000445"
+   ],
+   "children": []
   },
   {
    "id": "I29338000030",
@@ -3065,6 +3149,20 @@
    "death_year": 2014,
    "burial_date": null,
    "burial_place": "Bunker Hill Memorial Cemetery, Marion County, Mississippi, USA"
+  },
+  {
+   "id": "I29338000450",
+   "name": "Tori Bates",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000032",
+   "mother": "I29338000448",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29333612146",
@@ -3523,7 +3621,7 @@
    "birth_year": 1927,
    "death_date": "11 Aug 2015",
    "death_md": "08-11",
-   "death_place": null,
+   "death_place": "Prentiss, Jefferson Davis County, Mississippi, USA",
    "death_year": 2015,
    "burial_date": null,
    "burial_place": "Society Hill Cemetery, Prentiss, Jefferson Davis County, Mississippi, USA",
@@ -3533,7 +3631,12 @@
      "date": "26 Nov 1942",
      "place": "Harrison County, Mississippi, USA"
     }
-   ]
+   ],
+   "sources": {
+    "Died": [
+     "Royce Bates research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ]
+   }
   },
   {
    "id": "I29335029975",
@@ -4258,6 +4361,48 @@
     "I18109016203"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000441",
+   "name": "Lucy Burton",
+   "surname": "Burton",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000440"
+   ],
+   "children": [
+    "I29333580136"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1789",
+   "birth_md": null,
+   "birth_place": "North Carolina, USA",
+   "birth_year": 1789,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000440",
+     "date": "24 Feb 1813",
+     "place": "Person County, North Carolina, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Wayne County, Mississippi - household of James Norsworthy"
+    ],
+    "Married": [
+     "Marriage register, Person County, North Carolina - James Norsworthy and Lucy Burton (24 Feb 1813)"
+    ]
+   }
   },
   {
    "id": "I29333142005",
@@ -5553,10 +5698,13 @@
    "spouses": [
     "I29337433416"
    ],
-   "children": [],
+   "children": [
+    "I29338000444",
+    "I29338000446"
+   ],
    "sex": "F",
-   "birth_date": "Abt. 1957",
-   "birth_md": null,
+   "birth_date": "3 Mar 1957",
+   "birth_md": "03-03",
    "birth_place": null,
    "birth_year": 1957,
    "death_date": "9 Jan 2023",
@@ -5570,7 +5718,12 @@
      "spouse": "I29337433416",
      "withheld": true
     }
-   ]
+   ],
+   "sources": {
+    "Born": [
+     "Royce Bates research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ]
+   }
   },
   {
    "id": "I29337205466",
@@ -6377,7 +6530,8 @@
     "I29338000435",
     "I29338000436",
     "I29338000437",
-    "I29338000438"
+    "I29338000438",
+    "I29338000439"
    ],
    "sex": "M",
    "birth_date": "15 Oct 1780",
@@ -6655,6 +6809,18 @@
      "1880 United States Federal Census"
     ]
    }
+  },
+  {
+   "id": "I29338000439",
+   "name": "Bridger Everitt",
+   "surname": "Everitt",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29333580127",
+   "mother": "I29333580128",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29333579783",
@@ -9365,6 +9531,25 @@
    "children": []
   },
   {
+   "id": "I29338000448",
+   "name": "Cynthia Diane Hollingsworth",
+   "surname": "Hollingsworth",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000032"
+   ],
+   "children": [
+    "I29338000449",
+    "I29338000450"
+   ]
+  },
+  {
    "id": "I29338000180",
    "name": "Mary Hollingsworth",
    "surname": "Hollingsworth",
@@ -10232,7 +10417,8 @@
     "I29338000435",
     "I29338000436",
     "I29338000437",
-    "I29338000438"
+    "I29338000438",
+    "I29338000439"
    ],
    "sex": "F",
    "birth_date": "2 Mar 1789",
@@ -18716,14 +18902,57 @@
    }
   },
   {
-   "id": "I29333580136",
-   "name": "Mary Norsworthy",
+   "id": "I29338000440",
+   "name": "James Norsworthy",
    "surname": "Norsworthy",
    "living": false,
    "line": "Connected family",
    "lines": [],
    "father": null,
    "mother": null,
+   "spouses": [
+    "I29338000441"
+   ],
+   "children": [
+    "I29333580136"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1788",
+   "birth_md": null,
+   "birth_place": "North Carolina, USA",
+   "birth_year": 1788,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000441",
+     "date": "24 Feb 1813",
+     "place": "Person County, North Carolina, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Wayne County, Mississippi - household of James Norsworthy",
+     "1860 U.S. Census, Wayne County, Mississippi - household of James Norsworthy"
+    ],
+    "Married": [
+     "Marriage register, Person County, North Carolina - James Norsworthy and Lucy Burton (24 Feb 1813)"
+    ]
+   }
+  },
+  {
+   "id": "I29333580136",
+   "name": "Mary Norsworthy",
+   "surname": "Norsworthy",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000440",
+   "mother": "I29338000441",
    "spouses": [
     "I29333578387"
    ],
@@ -19816,6 +20045,22 @@
    "mother": null,
    "spouses": [
     "I29338000111"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000447",
+   "name": "Matthew Powell",
+   "surname": "Powell",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000446"
    ],
    "children": []
   },
@@ -21770,6 +22015,22 @@
      "place": null
     }
    ]
+  },
+  {
+   "id": "I29338000445",
+   "name": "Tommy Roley",
+   "surname": "Roley",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000444"
+   ],
+   "children": []
   },
   {
    "id": "I29337205320",
