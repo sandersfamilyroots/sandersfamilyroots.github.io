@@ -1,9 +1,9 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1096,
-  "family_count": 377,
-  "living_count": 487,
+  "people_count": 1115,
+  "family_count": 387,
+  "living_count": 502,
   "lines": [
    {
     "key": "jehu",
@@ -6328,22 +6328,21 @@
    "children": []
   },
   {
-   "id": "I29338000297",
-   "name": "Beryl Esse",
+   "id": "I29338000473",
+   "name": "Elizabeth Jane Esse",
    "surname": "Esse",
    "living": true,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000296",
+   "mother": "I29338000297",
    "spouses": [
-    "I29338000296"
+    "I29338000474",
+    "I29338000475"
    ],
-   "children": [
-    "I29338000298"
-   ]
+   "children": []
   },
   {
    "id": "I29333478763",
@@ -6393,10 +6392,78 @@
    }
   },
   {
-   "id": "I29338000296",
-   "name": "Terry L. Esse",
+   "id": "I29338000468",
+   "name": "Johanna Mae Esse",
    "surname": "Esse",
    "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000296",
+   "mother": "I29338000297",
+   "spouses": [
+    "I29338000469",
+    "I29338000471"
+   ],
+   "children": [
+    "I29338000470",
+    "I29338000478",
+    "I29338000472"
+   ]
+  },
+  {
+   "id": "I29338000465",
+   "name": "Michael Olsen Esse",
+   "surname": "Esse",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000296",
+   "mother": "I29338000297",
+   "spouses": [
+    "I29338000466",
+    "I29338000467"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000464",
+   "name": "Terry L. Esse",
+   "surname": "Esse",
+   "living": false,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000296",
+   "mother": "I29338000297",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "17 NOV 1958",
+   "birth_md": "11-17",
+   "birth_place": null,
+   "birth_year": 1958,
+   "death_date": "23 NOV 1958",
+   "death_md": "11-23",
+   "death_place": null,
+   "death_year": 1958,
+   "burial_date": null,
+   "burial_place": "Long Island National Cemetery, East Farmingdale, Suffolk, New York, United States",
+   "sources": {
+    "Buried": [
+     "Burial of the infant Terry L. Esse - Find a Grave Index and VA burial data (Interment.net)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000296",
+   "name": "Terry Lawrence Esse",
+   "surname": "Esse",
+   "living": false,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
@@ -6407,8 +6474,46 @@
     "I29338000297"
    ],
    "children": [
+    "I29338000468",
+    "I29338000464",
+    "I29338000473",
+    "I29338000465",
     "I29338000298"
-   ]
+   ],
+   "sex": "M",
+   "birth_date": "28 Jun 1934",
+   "birth_md": "06-28",
+   "birth_place": "New Orleans, Louisiana, USA",
+   "birth_year": 1934,
+   "death_date": "03 AUG 2015",
+   "death_md": "08-03",
+   "death_place": null,
+   "death_year": 2015,
+   "burial_date": null,
+   "burial_place": "Seaside Memorial Park, Corpus Christi, Nueces, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000297",
+     "date": "ABT 1956",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1940 U.S. Census (FamilySearch collection 2000219)",
+     "1950 U.S. Census (FamilySearch collection 4464515)",
+     "Obituary of Carrie Lynn Pierce, Corpus Christi Caller-Times via Legacy.com (id 39426991), Jan 2010"
+    ],
+    "Married": [
+     "Obituary of Beryl Lutt Esse - Corpus Christi Funeral Home, March 2013"
+    ],
+    "Died": [
+     "Find a Grave Index (FamilySearch collection 2221801) - Terry Lawrence Esse, memorial 150225420"
+    ],
+    "Buried": [
+     "Find a Grave Index (FamilySearch collection 2221801) - Terry Lawrence Esse, memorial 150225420"
+    ]
+   }
   },
   {
    "id": "I29333579786",
@@ -7930,6 +8035,38 @@
    ]
   },
   {
+   "id": "I29338000470",
+   "name": "Bryan Lee Gano",
+   "surname": "Gano",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000469",
+   "mother": "I29338000468",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000469",
+   "name": "Jerry Lee Gano",
+   "surname": "Gano",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000468"
+   ],
+   "children": [
+    "I29338000470"
+   ]
+  },
+  {
    "id": "I29338000381",
    "name": "Eletha Gardner",
    "surname": "Gardner",
@@ -8086,6 +8223,22 @@
    "mother": null,
    "spouses": [
     "I29334886156"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000474",
+   "name": "Mark L Goodman",
+   "surname": "Goodman",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000473"
    ],
    "children": []
   },
@@ -9702,6 +9855,20 @@
      "Next top-10 fold - individual searches of 17 November 2026 (web + FamilySearch), merges approved 18 November 2026"
     ]
    }
+  },
+  {
+   "id": "I29338000461",
+   "name": "Sarah Holyfield",
+   "surname": "Holyfield",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333689945"
+   ],
+   "children": []
   },
   {
    "id": "I29338000217",
@@ -12442,6 +12609,94 @@
    "children": []
   },
   {
+   "id": "I29338000297",
+   "name": "Beryl Lutt",
+   "surname": "Lutt",
+   "living": false,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000462",
+   "mother": "I29338000463",
+   "spouses": [
+    "I29338000296"
+   ],
+   "children": [
+    "I29338000468",
+    "I29338000464",
+    "I29338000473",
+    "I29338000465",
+    "I29338000298"
+   ],
+   "sex": "F",
+   "birth_date": "23 MAY 1934",
+   "birth_md": "05-23",
+   "birth_place": "London, England",
+   "birth_year": 1934,
+   "death_date": "14 MAR 2013",
+   "death_md": "03-14",
+   "death_place": null,
+   "death_year": 2013,
+   "burial_date": null,
+   "burial_place": "Seaside Memorial Park, Corpus Christi, Nueces, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000296",
+     "date": "ABT 1956",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Obituary of Beryl Lutt Esse - Corpus Christi Funeral Home, March 2013",
+     "Find a Grave Index (FamilySearch collection 2221801) - Beryl Lutt Esse, memorial 106822508"
+    ],
+    "Married": [
+     "Obituary of Beryl Lutt Esse - Corpus Christi Funeral Home, March 2013"
+    ],
+    "Died": [
+     "Obituary of Beryl Lutt Esse - Corpus Christi Funeral Home, March 2013",
+     "Find a Grave Index (FamilySearch collection 2221801) - Beryl Lutt Esse, memorial 106822508"
+    ],
+    "Buried": [
+     "Find a Grave Index (FamilySearch collection 2221801) - Beryl Lutt Esse, memorial 106822508"
+    ]
+   }
+  },
+  {
+   "id": "I29338000462",
+   "name": "Frank Lutt",
+   "surname": "Lutt",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000463"
+   ],
+   "children": [
+    "I29338000297"
+   ]
+  },
+  {
+   "id": "I29338000463",
+   "name": "Rose Lutt",
+   "surname": "Lutt",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000462"
+   ],
+   "children": [
+    "I29338000297"
+   ]
+  },
+  {
    "id": "I29336134603",
    "name": "Kelsey Machado",
    "surname": "Machado",
@@ -14023,6 +14278,46 @@
    "children": []
   },
   {
+   "id": "I29338000460",
+   "name": "Martha McCall",
+   "surname": "McCall",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333689945"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1857",
+   "birth_md": null,
+   "birth_place": "Mississippi, United States",
+   "birth_year": 1857,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29333689945",
+     "date": "30 MAY 1880",
+     "place": "Wayne County, Mississippi, United States"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1880 (FamilySearch collection 1417683) - J. A. Menassa household, Shubuta, Clarke County, Mississippi"
+    ],
+    "Married": [
+     "Mississippi, Marriages, 1800-1911 (FamilySearch collection 1680835) - A. J. Menasco and Martha McCall, 1880"
+    ]
+   }
+  },
+  {
    "id": "I29338000249",
    "name": "Effie Muriel McCallum",
    "surname": "McCallum",
@@ -15155,7 +15450,10 @@
    "lines": [],
    "father": "I18109010250",
    "mother": "I18109010298",
-   "spouses": [],
+   "spouses": [
+    "I29338000460",
+    "I29338000461"
+   ],
    "children": [],
    "sex": "M",
    "birth_date": "28 Sep 1859",
@@ -15167,7 +15465,23 @@
    "death_place": "Oklahoma City, Oklahoma, Oklahoma",
    "death_year": 1910,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000460",
+     "date": "30 MAY 1880",
+     "place": "Wayne County, Mississippi, United States"
+    },
+    {
+     "spouse": "I29338000461",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Married": [
+     "Mississippi, Marriages, 1800-1911 (FamilySearch collection 1680835) - A. J. Menasco and Martha McCall, 1880"
+    ]
+   }
   },
   {
    "id": "I18109010250",
@@ -15205,11 +15519,11 @@
    "death_place": "Ovett, Jones, Mississippi, United States",
    "death_year": 1900,
    "burial_date": null,
-   "burial_place": "Jones County, Mississippi, United States of America",
+   "burial_place": "Lancaster Cemetery, Jones, Mississippi, United States of America",
    "marriages": [
     {
      "spouse": "I18109010298",
-     "date": "17 Aug 1845",
+     "date": "14 Aug 1845",
      "place": "Mobile, Mobile, Alabama"
     }
    ],
@@ -15217,11 +15531,16 @@
     "Born": [
      "U.S., Find A Grave Index, 1600s-Current"
     ],
+    "Married": [
+     "Mobile County, Alabama, marriage records, 1845 - Andrew J. Menasco and Matilda C. R. Saxon (bond and indexes)"
+    ],
     "Died": [
-     "U.S., Find A Grave Index, 1600s-Current"
+     "U.S., Find A Grave Index, 1600s-Current",
+     "Find a Grave Index (FamilySearch collection 2221801) - Andrew Jackson Menasco Sr., memorial 42973706"
     ],
     "Buried": [
-     "U.S., Find A Grave Index, 1600s-Current"
+     "U.S., Find A Grave Index, 1600s-Current",
+     "Find a Grave Index (FamilySearch collection 2221801) - Andrew Jackson Menasco Sr., memorial 42973706"
     ]
    }
   },
@@ -16391,6 +16710,7 @@
      "U.S., Find A Grave Index, 1600s-Current"
     ],
     "Married": [
+     "Mississippi, Marriages, 1800-1911 (index) - J. B. Sanders and S. A. E. Menasco, 1887; and Mississippi Death Certificate Index search for Sarah Sanders, 1933",
      "1900 United States Federal Census",
      "U.S. and International Marriage Records, 1560-1900",
      "Mississippi Marriages, 1776-1935"
@@ -17390,6 +17710,53 @@
    "burial_place": null
   },
   {
+   "id": "I29338000471",
+   "name": "Gary Lee Mettlach",
+   "surname": "Mettlach",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000468"
+   ],
+   "children": [
+    "I29338000478",
+    "I29338000472"
+   ]
+  },
+  {
+   "id": "I29338000478",
+   "name": "Joseph Lee Mettlach",
+   "surname": "Mettlach",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000471",
+   "mother": "I29338000468",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000472",
+   "name": "Joshua William Mettlach",
+   "surname": "Mettlach",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000471",
+   "mother": "I29338000468",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29333141934",
    "name": "Shaughna Meyers",
    "surname": "Meyers",
@@ -18284,6 +18651,22 @@
    "children": [
     "I18109010220"
    ]
+  },
+  {
+   "id": "I29338000466",
+   "name": "Sharee Lynn Nelson",
+   "surname": "Nelson",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000465"
+   ],
+   "children": []
   },
   {
    "id": "I29338000306",
@@ -19958,6 +20341,22 @@
    "children": []
   },
   {
+   "id": "I29338000467",
+   "name": "Cheryll A. Phelps",
+   "surname": "Phelps",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000465"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000261",
    "name": "Tommy Philips",
    "surname": "Philips",
@@ -20072,11 +20471,15 @@
    ],
    "father": "I29338000296",
    "mother": "I29338000297",
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "I29338000476"
+   ],
+   "children": [
+    "I29338000477"
+   ],
    "sex": "F",
-   "birth_date": "ABT 1969",
-   "birth_md": null,
+   "birth_date": "15 Jun 1969",
+   "birth_md": "06-15",
    "birth_place": null,
    "birth_year": 1969,
    "death_date": "25 Jan 2010",
@@ -20084,13 +20487,22 @@
    "death_place": "Corpus Christi, Nueces County, Texas, USA",
    "death_year": 2010,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Seaside Memorial Park, Corpus Christi, Nueces, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000476",
+     "withheld": true
+    }
+   ],
    "sources": {
     "Born": [
      "Obituary of Carrie Lynn Pierce, Corpus Christi Caller-Times via Legacy.com (id 39426991), Jan 2010"
     ],
     "Died": [
      "Obituary of Carrie Lynn Pierce, Corpus Christi Caller-Times via Legacy.com (id 39426991), Jan 2010"
+    ],
+    "Buried": [
+     "Find a Grave Index (FamilySearch collection 2221801) - Carrie Lynn Esse Pierce, memorial 163438738"
     ]
    }
   },
@@ -20109,6 +20521,38 @@
     "I29338000002"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000477",
+   "name": "Katelynn Elizabeth Pierce",
+   "surname": "Pierce",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000476",
+   "mother": "I29338000298",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000476",
+   "name": "Steven Trent Pierce",
+   "surname": "Pierce",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000298"
+   ],
+   "children": [
+    "I29338000477"
+   ]
   },
   {
    "id": "I29338000152",
@@ -24343,6 +24787,7 @@
      "U.S., Find A Grave Index, 1600s-Current"
     ],
     "Married": [
+     "Mississippi, Marriages, 1800-1911 (index) - J. B. Sanders and S. A. E. Menasco, 1887; and Mississippi Death Certificate Index search for Sarah Sanders, 1933",
      "1900 United States Federal Census",
      "U.S. and International Marriage Records, 1560-1900",
      "Mississippi Marriages, 1776-1935"
@@ -27309,19 +27754,27 @@
    "birth_md": "09-08",
    "birth_place": "Georgia, United States",
    "birth_year": 1829,
-   "death_date": "25 JAN 1880",
-   "death_md": "01-25",
-   "death_place": "Shubuta, Clarke, Mississippi, United States",
+   "death_date": "AFT 19 JUN 1880",
+   "death_md": null,
+   "death_place": null,
    "death_year": 1880,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
     {
      "spouse": "I18109010250",
-     "date": "17 Aug 1845",
+     "date": "14 Aug 1845",
      "place": "Mobile, Mobile, Alabama"
     }
-   ]
+   ],
+   "sources": {
+    "Married": [
+     "Mobile County, Alabama, marriage records, 1845 - Andrew J. Menasco and Matilda C. R. Saxon (bond and indexes)"
+    ],
+    "Died": [
+     "United States Census, 1880 (FamilySearch collection 1417683) - J. A. Menassa household, Shubuta, Clarke County, Mississippi"
+    ]
+   }
   },
   {
    "id": "I29333691540",
@@ -27718,6 +28171,22 @@
    "children": [
     "I29333257863"
    ]
+  },
+  {
+   "id": "I29338000475",
+   "name": "Richard N Slater",
+   "surname": "Slater",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000473"
+   ],
+   "children": []
   },
   {
    "id": "I29337205569",
