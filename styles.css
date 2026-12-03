@@ -237,3 +237,77 @@ footer {
 .born-day h3 { font-family: "IM Fell English", Georgia, serif; font-weight: normal; font-size: 1.08rem; color: var(--accent); margin: 0 0 0.25rem; }
 .born-day .finds { margin: 0; }
 .born-week-none { color: var(--ink-soft); font-style: italic; }
+
+/* Biographies */
+.bio-card {
+  background: var(--card); border: 1px solid var(--rule);
+  padding: 2.1rem 2.3rem; box-shadow: 0 2px 10px rgba(59, 45, 30, 0.14);
+  max-width: 820px; margin: 0 auto;
+}
+@media (max-width: 560px) { .bio-card { padding: 1.5rem 1.15rem; } }
+.bio-card h2.person-name {
+  font-family: "IM Fell English SC", "IM Fell English", serif;
+  font-size: clamp(1.8rem, 5vw, 2.3rem); font-weight: normal;
+  text-align: center; border-bottom: none; margin: 0 0 0.2rem; padding-bottom: 0;
+}
+.person-dates { text-align: center; color: var(--accent); font-style: italic; margin: 0 0 0.35rem; font-size: 1.08rem; }
+.person-place { text-align: center; color: var(--ink-soft); margin: 0 0 1.5rem; font-size: 0.97rem; }
+.bio-card p { margin: 0 0 1rem; }
+.bio-card p.lede { font-size: 1.07rem; }
+.bio-card h3 {
+  font-family: "IM Fell English", serif; font-weight: normal;
+  font-size: 1.35rem; color: var(--accent);
+  border-bottom: 1px solid var(--rule); padding-bottom: 0.3rem; margin: 1.9rem 0 0.9rem;
+}
+em.latin { font-style: italic; }
+.glance { width: 100%; border-collapse: collapse; margin: 0 0 0.4rem; font-size: 0.99rem; }
+.glance th, .glance td { text-align: left; vertical-align: top; padding: 0.45rem 0.6rem 0.45rem 0; border-bottom: 1px dotted var(--rule); }
+.glance th { color: var(--accent); font-weight: bold; width: 34%; padding-right: 1rem; }
+.glance tr:last-child th, .glance tr:last-child td { border-bottom: 0; }
+@media (max-width: 480px) {
+  .glance th, .glance td { display: block; width: auto; border-bottom: 0; padding: 0.1rem 0; }
+  .glance tr { display: block; border-bottom: 1px dotted var(--rule); padding: 0.45rem 0; }
+  .glance tr:last-child { border-bottom: 0; }
+}
+.grade {
+  display: inline-block; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.68rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase;
+  background: var(--paper-deep); color: var(--accent);
+  border: 1px solid var(--rule); border-radius: 4px; padding: 1px 7px; vertical-align: 2px; margin-left: 4px; white-space: nowrap;
+}
+.grade-key { font-size: 0.9rem; color: var(--ink-soft); font-style: italic; }
+.candidates { list-style: none; margin: 0 0 1rem; padding: 0; }
+.candidates li { padding: 0.7rem 0; border-bottom: 1px dotted var(--rule); }
+.candidates li:last-child { border-bottom: 0; }
+.candidates .cand-name { font-weight: bold; }
+.children { columns: 2; column-gap: 2.2rem; margin: 0 0 1rem; padding-left: 1.3rem; }
+.children li { break-inside: avoid; margin-bottom: 0.3rem; }
+@media (max-width: 480px) { .children { columns: 1; } }
+.children .note { color: var(--ink-soft); font-size: 0.93rem; }
+.chain { list-style: none; margin: 0 0 1rem; padding: 0; }
+.chain > li { text-align: center; padding: 0.12rem 0; }
+.chain .arrow { color: var(--accent); font-size: 0.9rem; line-height: 1.1; }
+.chain .who { font-weight: bold; }
+.chain .life { color: var(--ink-soft); font-size: 0.93rem; display: block; }
+.flag {
+  display: inline-block; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+  background: var(--accent); color: var(--paper);
+  border-radius: 4px; padding: 1px 6px; margin-left: 6px; vertical-align: 2px;
+}
+.open-q { width: 100%; border-collapse: collapse; font-size: 0.96rem; margin-bottom: 0.6rem; }
+.open-q th, .open-q td { text-align: left; vertical-align: top; padding: 0.5rem 0.7rem 0.5rem 0; border-bottom: 1px dotted var(--rule); }
+.open-q thead th { color: var(--accent); border-bottom: 1px solid var(--rule); font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.02rem; }
+@media (max-width: 560px) {
+  .open-q thead { display: none; }
+  .open-q tr { display: block; padding: 0.5rem 0; border-bottom: 1px dotted var(--rule); }
+  .open-q td { display: block; border-bottom: 0; padding: 0.12rem 0; }
+  .open-q td::before { content: attr(data-k) " — "; font-weight: bold; color: var(--accent); }
+}
+.bio-records { font-size: 0.96rem; margin: 0 0 1rem; padding-left: 1.3rem; }
+.bio-records li { margin-bottom: 0.45rem; }
+.bio-footnote {
+  font-size: 0.9rem; color: var(--ink-soft); font-style: italic;
+  border-top: 1px solid var(--rule); margin-top: 1.9rem; padding-top: 0.85rem;
+}
+.bio-compiled { text-align: center; font-size: 0.9rem; color: var(--ink-soft); margin-top: 1.6rem; }
