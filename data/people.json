@@ -1,8 +1,8 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1139,
-  "family_count": 395,
+  "people_count": 1140,
+  "family_count": 396,
   "living_count": 523,
   "lines": [
    {
@@ -4128,7 +4128,7 @@
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
+   "father": "I29338000506",
    "mother": null,
    "spouses": [
     "I250164941258"
@@ -4143,10 +4143,10 @@
     "I29338000503"
    ],
    "sex": "M",
-   "birth_date": "1628",
+   "birth_date": "ABT 1631",
    "birth_md": null,
-   "birth_place": "Woodmancote, Pursley Parish, Gloucestershire County, England",
-   "birth_year": 1628,
+   "birth_place": "Woodmancote, Dursley Parish, Gloucestershire County, England",
+   "birth_year": 1631,
    "death_date": "1686",
    "death_md": null,
    "death_place": "Isle Of Wight, Virginia",
@@ -4289,6 +4289,31 @@
      "Will of Samuel Bridger, Isle of Wight County Will Book 2, p. 564"
     ]
    }
+  },
+  {
+   "id": "I29338000506",
+   "name": "Samuel Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [
+    "I250164941243"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1584",
+   "birth_md": null,
+   "birth_place": "Slimbridge, Gloucestershire, England",
+   "birth_year": 1584,
+   "death_date": "21 JUL 1650",
+   "death_md": "07-21",
+   "death_place": "Gloucester, Gloucestershire, England",
+   "death_year": 1650,
+   "burial_date": null,
+   "burial_place": "Gloucester Cathedral, Gloucester, Gloucestershire, England"
   },
   {
    "id": "I29338000222",
