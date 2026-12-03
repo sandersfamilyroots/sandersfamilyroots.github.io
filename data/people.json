@@ -1,9 +1,9 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1115,
-  "family_count": 387,
-  "living_count": 502,
+  "people_count": 1139,
+  "family_count": 395,
+  "living_count": 523,
   "lines": [
    {
     "key": "jehu",
@@ -257,6 +257,22 @@
      "1880 United States Federal Census"
     ]
    }
+  },
+  {
+   "id": "I250164941055",
+   "name": "Mary",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I250164941047"
+   ],
+   "children": [
+    "I250164941008"
+   ]
   },
   {
    "id": "I29333411650",
@@ -1073,6 +1089,22 @@
    "children": []
   },
   {
+   "id": "I29338000498",
+   "name": "Francisco Arzola",
+   "surname": "Arzola",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000172"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000179",
    "name": "Joel R. Arzola",
    "surname": "Arzola",
@@ -1184,22 +1216,51 @@
    "children": []
   },
   {
-   "id": "I29338000044",
-   "name": "William Atwell",
+   "id": "I29338000496",
+   "name": "Elizabeth Diane Atwell",
    "surname": "Atwell",
    "living": true,
    "line": "Lucy Ophelia Sanders",
    "lines": [
     "Lucy Ophelia Sanders"
    ],
-   "father": null,
-   "mother": null,
-   "spouses": [
-    "I29338000040"
+   "father": "I29338000044",
+   "mother": "I29338000040",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000495",
+   "name": "Paul Bryant Atwell",
+   "surname": "Atwell",
+   "living": false,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
    ],
-   "children": [
-    "I29338000051"
-   ]
+   "father": "I29338000044",
+   "mother": "I29338000040",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "28 MAR 1951",
+   "birth_md": "03-28",
+   "birth_place": "San Marcos, Hays County, Texas, United States",
+   "birth_year": 1951,
+   "death_date": "20 DEC 2003",
+   "death_md": "12-20",
+   "death_place": null,
+   "death_year": 2003,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "U.S. Social Security NUMIDENT - Paul Bryant Atwell (1951-2003)"
+    ],
+    "Died": [
+     "U.S. Social Security NUMIDENT - Paul Bryant Atwell (1951-2003)"
+    ]
+   }
   },
   {
    "id": "I29338000051",
@@ -1216,6 +1277,78 @@
    "children": []
   },
   {
+   "id": "I29338000044",
+   "name": "William Duane Atwell",
+   "surname": "Atwell",
+   "living": false,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000493",
+   "mother": "I29338000494",
+   "spouses": [
+    "I29338000040"
+   ],
+   "children": [
+    "I29338000051",
+    "I29338000495",
+    "I29338000496"
+   ],
+   "sex": "M",
+   "birth_date": "7 MAY 1927",
+   "birth_md": "05-07",
+   "birth_place": "Manistee, Manistee County, Michigan, United States",
+   "birth_year": 1927,
+   "death_date": "1 NOV 2014",
+   "death_md": "11-01",
+   "death_place": "Lockhart, Caldwell County, Texas, United States",
+   "death_year": 2014,
+   "burial_date": null,
+   "burial_place": "Memory Lawn Memorial Park, Martindale, Caldwell County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000040",
+     "date": "1 MAR 1947",
+     "place": "Harrison County, Mississippi, United States"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1950 U.S. Census, McLennan County, Texas - household of William Atwell",
+     "U.S. World War II draft registration - William Duane Atwell, 30 Jul 1946, Crawford County, Michigan",
+     "U.S. Obituary Records, 2014-2023 - obituary of William Duane 'Bill' Atwell Sr (McCurdy Funeral Home, Lockhart, Texas)",
+     "Find a Grave Index - William Duane Atwell Sr, Memory Lawn Memorial Park, Martindale, Texas"
+    ],
+    "Married": [
+     "Mississippi marriage record - William Duane Atwell and Mavis G Bates, 1 Mar 1947, Harrison County (Certificate 88)"
+    ],
+    "Died": [
+     "U.S. Obituary Records, 2014-2023 - obituary of William Duane 'Bill' Atwell Sr (McCurdy Funeral Home, Lockhart, Texas)",
+     "Find a Grave Index - William Duane Atwell Sr, Memory Lawn Memorial Park, Martindale, Texas"
+    ],
+    "Buried": [
+     "Find a Grave Index - William Duane Atwell Sr, Memory Lawn Memorial Park, Martindale, Texas"
+    ]
+   }
+  },
+  {
+   "id": "I29338000493",
+   "name": "William Hiram Atwell",
+   "surname": "Atwell",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000494"
+   ],
+   "children": [
+    "I29338000044"
+   ]
+  },
+  {
    "id": "I18109016207",
    "name": "Kimberly Barbara",
    "surname": "Barbara",
@@ -1226,6 +1359,20 @@
    "mother": null,
    "spouses": [
     "I18109016200"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000492",
+   "name": "Charlotte Ann Barber",
+   "surname": "Barber",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971480"
    ],
    "children": []
   },
@@ -1561,7 +1708,15 @@
     "I250164760187"
    ],
    "children": [
-    "I29333580128"
+    "I29338000480",
+    "I29333580128",
+    "I29338000481",
+    "I29338000482",
+    "I29338000483",
+    "I29338000484",
+    "I29338000485",
+    "I29338000486",
+    "I29338000487"
    ]
   },
   {
@@ -1577,10 +1732,7 @@
     "I29333964950"
    ],
    "children": [
-    "I29333964958",
-    "I29333964959",
     "I29333964953",
-    "I29333964955",
     "I18109010742",
     "I29333964954",
     "I29333964952",
@@ -1634,52 +1786,6 @@
    "children": []
   },
   {
-   "id": "I29333964959",
-   "name": "Benjamin Barton",
-   "surname": "Barton",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333964950",
-   "mother": "I29333964951",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "1840",
-   "birth_md": null,
-   "birth_place": null,
-   "birth_year": 1840,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
-   "id": "I29333964955",
-   "name": "Calvin Barton",
-   "surname": "Barton",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333964950",
-   "mother": "I29333964951",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "1846",
-   "birth_md": null,
-   "birth_place": "Alabama",
-   "birth_year": 1846,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
    "id": "I29333964952",
    "name": "Charles O Barton",
    "surname": "Barton",
@@ -1715,10 +1821,7 @@
     "I29333964951"
    ],
    "children": [
-    "I29333964958",
-    "I29333964959",
     "I29333964953",
-    "I29333964955",
     "I18109010742",
     "I29333964954",
     "I29333964952",
@@ -2013,29 +2116,6 @@
    "mother": "I18109012439",
    "spouses": [],
    "children": []
-  },
-  {
-   "id": "I29333964958",
-   "name": "Thomas Barton",
-   "surname": "Barton",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333964950",
-   "mother": "I29333964951",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "1840",
-   "birth_md": null,
-   "birth_place": null,
-   "birth_year": 1840,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
-   "burial_date": null,
-   "burial_place": null
   },
   {
    "id": "I29333964482",
@@ -2636,7 +2716,9 @@
     "I29338000044"
    ],
    "children": [
-    "I29338000051"
+    "I29338000051",
+    "I29338000495",
+    "I29338000496"
    ],
    "sex": "F",
    "birth_date": "15 Dec 1930",
@@ -2652,12 +2734,16 @@
    "marriages": [
     {
      "spouse": "I29338000044",
-     "withheld": true
+     "date": "1 MAR 1947",
+     "place": "Harrison County, Mississippi, United States"
     }
    ],
    "sources": {
     "Born": [
      "Bates children session, FamilySearch (signed-in) + open web, 15 Nov 2026"
+    ],
+    "Married": [
+     "Mississippi marriage record - William Duane Atwell and Mavis G Bates, 1 Mar 1947, Harrison County (Certificate 88)"
     ],
     "Died": [
      "Bates children session, FamilySearch (signed-in) + open web, 15 Nov 2026"
@@ -3929,6 +4015,20 @@
    "children": []
   },
   {
+   "id": "I29338000502",
+   "name": "Elizabeth Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164941243",
+   "mother": "I250164941258",
+   "spouses": [
+    "I29338000505"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000225",
    "name": "Hester Bridger",
    "surname": "Bridger",
@@ -3937,6 +4037,18 @@
    "lines": [],
    "father": "I250164941085",
    "mother": "I250164941102",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000503",
+   "name": "Hester Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164941243",
+   "mother": "I250164941258",
    "spouses": [],
    "children": []
   },
@@ -3990,7 +4102,7 @@
    "birth_md": null,
    "birth_place": "VA",
    "birth_year": 1656,
-   "death_date": "BEF 25 JUN 1713",
+   "death_date": "BET 17 MAR 1713 AND 25 JUN 1713",
    "death_md": null,
    "death_place": "Isle of Wight County, Virginia",
    "death_year": 1713,
@@ -4016,13 +4128,19 @@
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": "I250164945206",
-   "mother": "I250165023987",
+   "father": null,
+   "mother": null,
    "spouses": [
     "I250164941258"
    ],
    "children": [
-    "I250164941085"
+    "I250164941085",
+    "I250164945206",
+    "I29338000499",
+    "I29338000500",
+    "I29338000501",
+    "I29338000502",
+    "I29338000503"
    ],
    "sex": "M",
    "birth_date": "1628",
@@ -4061,6 +4179,20 @@
    "children": []
   },
   {
+   "id": "I29338000500",
+   "name": "Martha Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164941243",
+   "mother": "I250164941258",
+   "spouses": [
+    "I29338000504"
+   ],
+   "children": []
+  },
+  {
    "id": "I250164941008",
    "name": "Mary Bridger",
    "surname": "Bridger",
@@ -4073,8 +4205,21 @@
     "I250164940998"
    ],
    "children": [
-    "I250164760187"
+    "I250164760187",
+    "I29338000488"
    ]
+  },
+  {
+   "id": "I29338000501",
+   "name": "Mary Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164941243",
+   "mother": "I250164941258",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I250164941047",
@@ -4096,7 +4241,7 @@
    "birth_md": null,
    "birth_place": "Isle of Wight County, Virginia, USA",
    "birth_year": 1687,
-   "death_date": "Aft. 17 Nov 1763",
+   "death_date": "BET 17 NOV 1763 AND 2 FEB 1764",
    "death_md": null,
    "death_place": "Isle of Wight County, Virginia, USA",
    "death_year": 1763,
@@ -4113,17 +4258,37 @@
    "id": "I250164945206",
    "name": "Samuel Bridger",
    "surname": "Bridger",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
+   "father": "I250164941243",
+   "mother": "I250164941258",
    "spouses": [
     "I250165023987"
    ],
-   "children": [
-    "I250164941243"
-   ]
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 17 MAR 1713 AND 26 MAY 1713",
+   "death_md": null,
+   "death_place": "Isle of Wight County, Virginia",
+   "death_year": 1713,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I250165023987",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Will of Samuel Bridger, Isle of Wight County Will Book 2, p. 564"
+    ]
+   }
   },
   {
    "id": "I29338000222",
@@ -4134,6 +4299,18 @@
    "lines": [],
    "father": "I250164941085",
    "mother": "I250164941102",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000499",
+   "name": "William Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164941243",
+   "mother": "I250164941258",
    "spouses": [],
    "children": []
   },
@@ -4683,6 +4860,20 @@
    ],
    "father": "I29333145314",
    "mother": "I29333961270",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000160",
+   "name": "Michael W Carl",
+   "surname": "Carl",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000159",
+   "mother": "I29338000158",
    "spouses": [],
    "children": []
   },
@@ -5701,6 +5892,7 @@
    "children": [
     "I29333578390",
     "I29333578391",
+    "I29338000479",
     "I29333578392",
     "I29333578393"
    ],
@@ -6771,7 +6963,8 @@
     ],
     "Married": [
      "Georgia Marriages to 1850",
-     "Georgia, Marriage Records From Select Counties, 1828-1978"
+     "Georgia, Marriage Records From Select Counties, 1828-1978",
+     "Bulloch County, Georgia, marriage licence - John Everitt and Mary Jones, 18 Mar 1807"
     ],
     "Died": [
      "Family Data Collection - Individual Records",
@@ -7192,6 +7385,34 @@
    "burial_place": null
   },
   {
+   "id": "I29338000479",
+   "name": "James Everitt",
+   "surname": "Everitt",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29333578387",
+   "mother": "I29333578388",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1848",
+   "birth_md": null,
+   "birth_place": "Mississippi, United States",
+   "birth_year": 1848,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Wayne County, Mississippi - household of Jehu Everet"
+    ]
+   }
+  },
+  {
    "id": "I29333579784",
    "name": "Janette Nettie Everitt",
    "surname": "Everitt",
@@ -7230,6 +7451,7 @@
    "children": [
     "I29333578390",
     "I29333578391",
+    "I29338000479",
     "I29333578392",
     "I29333578393",
     "I18109010239",
@@ -7265,6 +7487,42 @@
     "Married": [
      "U.S. and International Marriage Records, 1560-1900",
      "Washington County, Alabama, Marriage Records — Jehu Everett Jr to Lulu Ann Davinport, 21 June 1846"
+    ]
+   }
+  },
+  {
+   "id": "I29338000489",
+   "name": "Jehue Everitt",
+   "surname": "Everitt",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "10 AUG 1822",
+   "birth_md": "08-10",
+   "birth_place": "Georgia, United States",
+   "birth_year": 1822,
+   "death_date": "24 JUL 1875",
+   "death_md": "07-24",
+   "death_place": null,
+   "death_year": 1875,
+   "burial_date": null,
+   "burial_place": "Everitt Cemetery, Candler County, Georgia, United States",
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia - household of Jehue Everitt",
+     "1860 U.S. Census, Bulloch County, Georgia - household of Jehu Everet",
+     "Find a Grave - Jehue Everitt, Everitt Cemetery, Candler County, Georgia"
+    ],
+    "Died": [
+     "Find a Grave - Jehue Everitt, Everitt Cemetery, Candler County, Georgia"
+    ],
+    "Buried": [
+     "Find a Grave - Jehue Everitt, Everitt Cemetery, Candler County, Georgia"
     ]
    }
   },
@@ -8102,6 +8360,22 @@
    ]
   },
   {
+   "id": "I29338000491",
+   "name": "Lula Mae Gatwood",
+   "surname": "Gatwood",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000490"
+   ],
+   "children": [
+    "I252465971480"
+   ]
+  },
+  {
    "id": "I250164052946",
    "name": "Eleanor Getchell",
    "surname": "Getchell",
@@ -8228,6 +8502,20 @@
    "mother": null,
    "spouses": [
     "I29334886156"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000504",
+   "name": "Thomas Godwin",
+   "surname": "Godwin",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000500"
    ],
    "children": []
   },
@@ -8558,8 +8846,8 @@
     "I29338000241"
    ],
    "sex": "M",
-   "birth_date": "Oct 1958",
-   "birth_md": null,
+   "birth_date": "16 OCT 1958",
+   "birth_md": "10-16",
    "birth_place": null,
    "birth_year": 1958,
    "death_date": "19 Oct 2019",
@@ -8567,7 +8855,17 @@
    "death_place": "Milton, Santa Rosa County, Florida, USA",
    "death_year": 2019,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "U.S. Obituary Records, 2014-2023 - obituary of Joseph Alan Grenier (Northwest Florida Daily News, 20 Nov 2019)",
+     "Pensacola News Journal death notice - Joseph Alan Grenier, 2019"
+    ],
+    "Died": [
+     "U.S. Obituary Records, 2014-2023 - obituary of Joseph Alan Grenier (Northwest Florida Daily News, 20 Nov 2019)",
+     "Pensacola News Journal death notice - Joseph Alan Grenier, 2019"
+    ]
+   }
   },
   {
    "id": "I29338000247",
@@ -10250,6 +10548,20 @@
    }
   },
   {
+   "id": "I29338000163",
+   "name": "Kenneth W Jackson",
+   "surname": "Jackson",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000161",
+   "mother": "I29338000158",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000161",
    "name": "Lindsey Jackson",
    "surname": "Jackson",
@@ -10267,6 +10579,36 @@
     "I29338000162",
     "I29338000163"
    ]
+  },
+  {
+   "id": "I29338000162",
+   "name": "William L Jackson",
+   "surname": "Jackson",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000161",
+   "mother": "I29338000158",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000497",
+   "name": "William Lee Jackson",
+   "surname": "Jackson",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000158"
+   ],
+   "children": []
   },
   {
    "id": "I29338000383",
@@ -10522,10 +10864,46 @@
    }
   },
   {
+   "id": "I29338000485",
+   "name": "Barbour Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000484",
+   "name": "Bazzel Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000480",
+   "name": "Berry Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I250164760187",
    "name": "Bridger Jones",
    "surname": "Jones",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I250164940998",
@@ -10534,8 +10912,62 @@
     "I250164760221"
    ],
    "children": [
-    "I29333580128"
-   ]
+    "I29338000480",
+    "I29333580128",
+    "I29338000481",
+    "I29338000482",
+    "I29338000483",
+    "I29338000484",
+    "I29338000485",
+    "I29338000486",
+    "I29338000487"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 1 NOV 1819",
+   "death_md": null,
+   "death_place": "Bulloch, Georgia, United States",
+   "death_year": 1819,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I250164760221",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Will of Bridger Jones, Bulloch County, Georgia, 31 May 1819 (proved 1 Nov 1819)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000482",
+   "name": "Bryant Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000483",
+   "name": "Buckner Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I18109010248",
@@ -10665,8 +11097,21 @@
     "I250164941008"
    ],
    "children": [
-    "I250164760187"
+    "I250164760187",
+    "I29338000488"
    ]
+  },
+  {
+   "id": "I29338000487",
+   "name": "Josiah Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29333580128",
@@ -10720,9 +11165,34 @@
     ],
     "Married": [
      "Georgia Marriages to 1850",
-     "Georgia, Marriage Records From Select Counties, 1828-1978"
+     "Georgia, Marriage Records From Select Counties, 1828-1978",
+     "Bulloch County, Georgia, marriage licence - John Everitt and Mary Jones, 18 Mar 1807"
     ]
    }
+  },
+  {
+   "id": "I29338000486",
+   "name": "Nancy Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000481",
+   "name": "Rachel Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164760187",
+   "mother": "I250164760221",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29338000260",
@@ -10736,6 +11206,18 @@
    "spouses": [
     "I29338000259"
    ],
+   "children": []
+  },
+  {
+   "id": "I29338000488",
+   "name": "Sarah Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164940998",
+   "mother": "I250164941008",
+   "spouses": [],
    "children": []
   },
   {
@@ -11597,6 +12079,22 @@
    }
   },
   {
+   "id": "I29338000494",
+   "name": "Mary Kinder",
+   "surname": "Kinder",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000493"
+   ],
+   "children": [
+    "I29338000044"
+   ]
+  },
+  {
    "id": "I29335030762",
    "name": "Charla Kitchens",
    "surname": "Kitchens",
@@ -12131,8 +12629,8 @@
    }
   },
   {
-   "id": "I250164941055",
-   "name": "Mary Lear",
+   "id": "I29338000505",
+   "name": "Thomas Lear",
    "surname": "Lear",
    "living": true,
    "line": "Connected family",
@@ -12140,11 +12638,9 @@
    "father": null,
    "mother": null,
    "spouses": [
-    "I250164941047"
+    "I29338000502"
    ],
-   "children": [
-    "I250164941008"
-   ]
+   "children": []
   },
   {
    "id": "I29338000150",
@@ -19421,10 +19917,10 @@
    "birth_md": null,
    "birth_place": "VA",
    "birth_year": 1656,
-   "death_date": "BET 14 DEC 1727 AND 22 JAN 1728",
+   "death_date": "BET DEC 1736 AND 22 JAN 1737",
    "death_md": null,
    "death_place": "Isle of Wight County, Virginia",
-   "death_year": 1727,
+   "death_year": 1736,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
@@ -19437,6 +19933,9 @@
    "sources": {
     "Born": [
      "U.S. and International Marriage Records, 1560-1900"
+    ],
+    "Died": [
+     "Will of Elizabeth Bridger, 1736 - Isle of Wight County, Virginia, Will Book 3, pp. 54-55"
     ]
    }
   },
@@ -19932,10 +20431,10 @@
     "I29336867084"
    ],
    "sex": "M",
-   "birth_date": "10 MAY 1876",
-   "birth_md": "05-10",
+   "birth_date": "10 MAR 1877",
+   "birth_md": "03-10",
    "birth_place": "Cumberland Co., NC",
-   "birth_year": 1876,
+   "birth_year": 1877,
    "death_date": "3 MAY 1969",
    "death_md": "05-03",
    "death_place": "Hattiesburg, Lamar, Mississippi, United States",
@@ -20600,7 +21099,13 @@
     "I250164941243"
    ],
    "children": [
-    "I250164941085"
+    "I250164941085",
+    "I250164945206",
+    "I29338000499",
+    "I29338000500",
+    "I29338000501",
+    "I29338000502",
+    "I29338000503"
    ],
    "sex": "F",
    "birth_date": "BET 1631 AND 1638",
@@ -27459,20 +27964,6 @@
    "children": []
   },
   {
-   "id": "I29338000162",
-   "name": "Billy Saunders",
-   "surname": "Saunders",
-   "living": true,
-   "line": "Jehu Barry Sanders",
-   "lines": [
-    "Jehu Barry Sanders"
-   ],
-   "father": "I29338000161",
-   "mother": "I29338000158",
-   "spouses": [],
-   "children": []
-  },
-  {
    "id": "I29338000172",
    "name": "Cathy Jo Saunders",
    "surname": "Saunders",
@@ -27484,7 +27975,8 @@
    "father": "I18109010274",
    "mother": "I29338000149",
    "spouses": [
-    "I29338000173"
+    "I29338000173",
+    "I29338000498"
    ],
    "children": [
     "I29338000174",
@@ -27492,20 +27984,6 @@
     "I29338000178",
     "I29338000179"
    ]
-  },
-  {
-   "id": "I29338000163",
-   "name": "Kenny W Saunders",
-   "surname": "Saunders",
-   "living": true,
-   "line": "Jehu Barry Sanders",
-   "lines": [
-    "Jehu Barry Sanders"
-   ],
-   "father": "I29338000161",
-   "mother": "I29338000158",
-   "spouses": [],
-   "children": []
   },
   {
    "id": "I29338000158",
@@ -27521,7 +27999,8 @@
    "spouses": [
     "I29338000159",
     "I29338000161",
-    "I29338000164"
+    "I29338000164",
+    "I29338000497"
    ],
    "children": [
     "I29338000160",
@@ -27552,6 +28031,10 @@
     {
      "spouse": "I29338000164",
      "withheld": true
+    },
+    {
+     "spouse": "I29338000497",
+     "withheld": true
     }
    ],
    "sources": {
@@ -27574,20 +28057,6 @@
    ],
    "father": "I18109010274",
    "mother": "I29338000147",
-   "spouses": [],
-   "children": []
-  },
-  {
-   "id": "I29338000160",
-   "name": "Mike W Saunders",
-   "surname": "Saunders",
-   "living": true,
-   "line": "Jehu Barry Sanders",
-   "lines": [
-    "Jehu Barry Sanders"
-   ],
-   "father": "I29338000159",
-   "mother": "I29338000158",
    "spouses": [],
    "children": []
   },
@@ -30037,6 +30506,22 @@
    }
   },
   {
+   "id": "I29338000490",
+   "name": "Charlie Limuel Ward",
+   "surname": "Ward",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000491"
+   ],
+   "children": [
+    "I252465971480"
+   ]
+  },
+  {
    "id": "I18109010217",
    "name": "Cynthia Delores Ward",
    "surname": "Ward",
@@ -30131,10 +30616,11 @@
    "lines": [
     "George Lionel Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000490",
+   "mother": "I29338000491",
    "spouses": [
-    "I252465971479"
+    "I252465971479",
+    "I29338000492"
    ],
    "children": [
     "I29338000191",
@@ -30150,20 +30636,32 @@
    "death_place": null,
    "death_year": 2002,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Hillcrest Cemetery, Petal, Forrest County, Mississippi, United States",
    "marriages": [
     {
      "spouse": "I252465971479",
      "date": null,
      "place": null
+    },
+    {
+     "spouse": "I29338000492",
+     "withheld": true
     }
    ],
    "sources": {
     "Born": [
-     "George Lionel Sanders line top-10 fold - individual searches of 17 November 2026 (web + FamilySearch)"
+     "George Lionel Sanders line top-10 fold - individual searches of 17 November 2026 (web + FamilySearch)",
+     "U.S. Social Security Death Index - Joe L Ward (1950-2002)",
+     "U.S. Social Security NUMIDENT - Joe Limuel Ward (1950-2002)"
     ],
     "Died": [
-     "George Lionel Sanders line top-10 fold - individual searches of 17 November 2026 (web + FamilySearch)"
+     "George Lionel Sanders line top-10 fold - individual searches of 17 November 2026 (web + FamilySearch)",
+     "U.S. Social Security Death Index - Joe L Ward (1950-2002)",
+     "U.S. Social Security NUMIDENT - Joe Limuel Ward (1950-2002)",
+     "Find a Grave Index - Joe Lemuel Ward Sr, Hillcrest Cemetery, Petal, Mississippi (memorial 15980446)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Joe Lemuel Ward Sr, Hillcrest Cemetery, Petal, Mississippi (memorial 15980446)"
     ]
    }
   },
@@ -30516,9 +31014,7 @@
    "spouses": [
     "I250164945206"
    ],
-   "children": [
-    "I250164941243"
-   ]
+   "children": []
   },
   {
    "id": "I29333263040",
