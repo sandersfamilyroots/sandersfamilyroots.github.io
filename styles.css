@@ -230,3 +230,10 @@ footer {
 .archive-strip a { color: var(--accent); }
 .more-finds { font-family: "IM Fell English", serif; font-size: 1.05rem; margin-top: 0.8rem; }
 .more-finds a { color: var(--accent); }
+
+/* Born This Week */
+.born-week-range { color: var(--ink-soft); font-style: italic; margin: 0.2rem 0 1rem; }
+.born-day { margin-bottom: 0.9rem; }
+.born-day h3 { font-family: "IM Fell English", Georgia, serif; font-weight: normal; font-size: 1.08rem; color: var(--accent); margin: 0 0 0.25rem; }
+.born-day .finds { margin: 0; }
+.born-week-none { color: var(--ink-soft); font-style: italic; }

@@ -46,10 +46,10 @@
   </section>
 
   <section class="stats" aria-label="The archive in numbers">
-    <div class="stat"><span class="stat-number">1115</span><span class="stat-label">People in the tree</span></div>
-    <div class="stat"><span class="stat-number">387</span><span class="stat-label">Families</span></div>
+    <div class="stat"><span class="stat-number">1139</span><span class="stat-label">People in the tree</span></div>
+    <div class="stat"><span class="stat-number">395</span><span class="stat-label">Families</span></div>
     <div class="stat"><span class="stat-number">5</span><span class="stat-label">Family lines</span></div>
-    <div class="stat"><span class="stat-number">581</span><span class="stat-label">Sources cited</span></div>
+    <div class="stat"><span class="stat-number">643</span><span class="stat-label">Sources cited</span></div>
   </section>
 
   <section class="lines founders">
@@ -117,31 +117,50 @@
     </div>
   </section>
 
-  <section class="latest" id="born-today" hidden>
-    <h2>Born on This Day</h2>
-    <p class="born-today-date"></p>
-    <ul class="finds born-today-list"></ul>
+  <section class="latest" id="born-week" hidden>
+    <h2>Born This Week</h2>
+    <p class="born-week-range"></p>
+    <div class="born-week-days"></div>
   </section>
   <script>
   (function () {
-    var now = new Date();
-    var md = String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
     var monthNames = ["January", "February", "March", "April", "May", "June", "July",
                       "August", "September", "October", "November", "December"];
+    var dayNames = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    var start = new Date();
+    start.setHours(0, 0, 0, 0);
+    var days = [];
+    for (var i = 0; i < 7; i++) {
+      var d = new Date(start.getTime());
+      d.setDate(d.getDate() + i);
+      days.push(d);
+    }
+    function mdOf(d) {
+      return String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    }
+    var end = days[6];
+    var rangeText = monthNames[start.getMonth()] + " " + start.getDate() + " \u2013 " +
+      (end.getMonth() === start.getMonth() ? "" : monthNames[end.getMonth()] + " ") +
+      end.getDate() + ", " + end.getFullYear();
     fetch("data/people.json")
       .then(function (r) { return r.json(); })
       .then(function (data) {
-        var hits = data.people.filter(function (p) { return p.birth_md === md; });
-        hits.sort(function (a, b) { return (a.birth_year || 0) - (b.birth_year || 0); });
-        var sec = document.getElementById("born-today");
-        sec.querySelector(".born-today-date").textContent =
-          monthNames[now.getMonth()] + " " + now.getDate();
-        var list = sec.querySelector(".born-today-list");
-        if (!hits.length) {
-          var li = document.createElement("li");
-          li.textContent = "No one in the tree has a recorded birthday today.";
-          list.appendChild(li);
-        } else {
+        var sec = document.getElementById("born-week");
+        sec.querySelector(".born-week-range").textContent = rangeText;
+        var wrap = sec.querySelector(".born-week-days");
+        var any = false;
+        days.forEach(function (d) {
+          var hits = data.people.filter(function (p) { return p.birth_md === mdOf(d); });
+          if (!hits.length) { return; }
+          any = true;
+          hits.sort(function (a, b) { return (a.birth_year || 0) - (b.birth_year || 0); });
+          var div = document.createElement("div");
+          div.className = "born-day";
+          var h3 = document.createElement("h3");
+          h3.textContent = dayNames[d.getDay()] + ", " + monthNames[d.getMonth()] + " " + d.getDate();
+          div.appendChild(h3);
+          var ul = document.createElement("ul");
+          ul.className = "finds";
           hits.forEach(function (p) {
             var li = document.createElement("li");
             var a = document.createElement("a");
@@ -150,8 +169,16 @@
             li.appendChild(a);
             li.appendChild(document.createTextNode(
               " \u2014 born " + p.birth_date + " \u00b7 " + p.line));
-            list.appendChild(li);
+            ul.appendChild(li);
           });
+          div.appendChild(ul);
+          wrap.appendChild(div);
+        });
+        if (!any) {
+          var p = document.createElement("p");
+          p.className = "born-week-none";
+          p.textContent = "No one in the tree has a recorded birthday this week.";
+          wrap.appendChild(p);
         }
         sec.hidden = false;
       })
