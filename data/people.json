@@ -1,9 +1,9 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1140,
-  "family_count": 396,
-  "living_count": 523,
+  "people_count": 1152,
+  "family_count": 401,
+  "living_count": 530,
   "lines": [
    {
     "key": "jehu",
@@ -390,6 +390,34 @@
    "mother": null,
    "spouses": [
     "I29333255963"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000517",
+   "name": "Sarah",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000515"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000518",
+   "name": "Sarah",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000224"
    ],
    "children": []
   },
@@ -4061,7 +4089,9 @@
    "lines": [],
    "father": "I250164941085",
    "mother": "I250164941102",
-   "spouses": [],
+   "spouses": [
+    "I29338000518"
+   ],
    "children": []
   },
   {
@@ -4129,7 +4159,7 @@
    "line": "Connected family",
    "lines": [],
    "father": "I29338000506",
-   "mother": null,
+   "mother": "I29338000509",
    "spouses": [
     "I250164941258"
    ],
@@ -4170,13 +4200,62 @@
    "id": "I29338000221",
    "name": "Joseph Bridger",
    "surname": "Bridger",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I250164941085",
    "mother": "I250164941102",
    "spouses": [],
-   "children": []
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 2 JAN 1739 AND 25 MAR 1739",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1739,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Died": [
+     "Will of Joseph John Bridger - Isle of Wight County, Virginia, Will Book 3, pp. 68-69"
+    ]
+   }
+  },
+  {
+   "id": "I29338000507",
+   "name": "Lawrence Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000508"
+   ],
+   "children": [
+    "I29338000506"
+   ],
+   "sex": "M",
+   "birth_date": "1550",
+   "birth_md": null,
+   "birth_place": "Godalming, Surrey, England",
+   "birth_year": 1550,
+   "death_date": "BEF 18 OCT 1630",
+   "death_md": null,
+   "death_place": "Slimbridge, Gloucestershire, England",
+   "death_year": 1630,
+   "burial_date": "18 OCT 1630",
+   "burial_place": "Slimbridge, Gloucestershire, England",
+   "marriages": [
+    {
+     "spouse": "I29338000508",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29338000500",
@@ -4297,9 +4376,11 @@
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
-   "spouses": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [
+    "I29338000509"
+   ],
    "children": [
     "I250164941243"
    ],
@@ -4313,19 +4394,52 @@
    "death_place": "Gloucester, Gloucestershire, England",
    "death_year": 1650,
    "burial_date": null,
-   "burial_place": "Gloucester Cathedral, Gloucester, Gloucestershire, England"
+   "burial_place": "Gloucester Cathedral, Gloucester, Gloucestershire, England",
+   "marriages": [
+    {
+     "spouse": "I29338000509",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29338000222",
    "name": "William Bridger",
    "surname": "Bridger",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I250164941085",
    "mother": "I250164941102",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000514"
+   ],
+   "children": [
+    "I29338000515",
+    "I29338000516"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 2 NOV 1729 AND MAY 1730",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1729,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000514",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Will of William Bridgers, Bertie County, North Carolina, 2 Nov 1729, proved May 1730 - abstract by David B. Gammon"
+    ]
+   }
   },
   {
    "id": "I29338000499",
@@ -4336,6 +4450,32 @@
    "lines": [],
    "father": "I250164941243",
    "mother": "I250164941258",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000515",
+   "name": "Benjamin Bridgers",
+   "surname": "Bridgers",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000222",
+   "mother": "I29338000514",
+   "spouses": [
+    "I29338000517"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000516",
+   "name": "Samuel Bridgers",
+   "surname": "Bridgers",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000222",
+   "mother": "I29338000514",
    "spouses": [],
    "children": []
   },
@@ -7410,6 +7550,45 @@
    "burial_place": null
   },
   {
+   "id": "I29338000510",
+   "name": "Hannah Everitt",
+   "surname": "Everitt",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000511"
+   ],
+   "children": [
+    "I29338000512",
+    "I29338000513"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1781",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1781,
+   "death_date": "28 JUN 1805",
+   "death_md": "06-28",
+   "death_place": "Bulloch County, Georgia, United States",
+   "death_year": 1805,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000511",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Memorial of Hannah (Everitt) McCall, Savannah Southern Patriot, 5 Jul 1805 - abstracted in Warren, Marriages and Deaths 1763-1820, and the McCall family compilation (Gowen Research Foundation)"
+    ]
+   }
+  },
+  {
    "id": "I29338000479",
    "name": "James Everitt",
    "surname": "Everitt",
@@ -8529,6 +8708,23 @@
     "I29334886156"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000514",
+   "name": "Elizabeth Godwin",
+   "surname": "Godwin",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000222"
+   ],
+   "children": [
+    "I29338000515",
+    "I29338000516"
+   ]
   },
   {
    "id": "I29338000504",
@@ -14804,6 +15000,18 @@
    "children": []
   },
   {
+   "id": "I29338000512",
+   "name": "John McCall",
+   "surname": "McCall",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000511",
+   "mother": "I29338000510",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000460",
    "name": "Martha McCall",
    "surname": "McCall",
@@ -14842,6 +15050,46 @@
      "Mississippi, Marriages, 1800-1911 (FamilySearch collection 1680835) - A. J. Menasco and Martha McCall, 1880"
     ]
    }
+  },
+  {
+   "id": "I29338000513",
+   "name": "Sarah McCall",
+   "surname": "McCall",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000511",
+   "mother": "I29338000510",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1800",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1800,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000511",
+   "name": "William McCall",
+   "surname": "McCall",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000510"
+   ],
+   "children": [
+    "I29338000512",
+    "I29338000513"
+   ]
   },
   {
    "id": "I29338000249",
@@ -22092,6 +22340,22 @@
    }
   },
   {
+   "id": "I29338000509",
+   "name": "Mary Purchas",
+   "surname": "Purchas",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000506"
+   ],
+   "children": [
+    "I250164941243"
+   ]
+  },
+  {
    "id": "I29338000365",
    "name": "George Wesley Rabon",
    "surname": "Rabon",
@@ -29201,6 +29465,22 @@
     "I18109015745"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000508",
+   "name": "Julyan Tanner",
+   "surname": "Tanner",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000507"
+   ],
+   "children": [
+    "I29338000506"
+   ]
   },
   {
    "id": "I29338000300",
