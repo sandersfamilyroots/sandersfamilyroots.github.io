@@ -311,3 +311,22 @@ em.latin { font-style: italic; }
   border-top: 1px solid var(--rule); margin-top: 1.9rem; padding-top: 0.85rem;
 }
 .bio-compiled { text-align: center; font-size: 0.9rem; color: var(--ink-soft); margin-top: 1.6rem; }
+.bio-portrait { float: right; width: 226px; margin: 0.2rem 0 1rem 1.5rem; }
+.bio-portrait img, .bio-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+.bio-portrait figcaption, .bio-figure figcaption { font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.45rem; line-height: 1.45; text-align: center; }
+.bio-portrait figcaption .credit, .bio-figure figcaption .credit { display: block; font-weight: bold; color: var(--ink); }
+.bio-figure { margin: 1.4rem auto 0.6rem; max-width: 560px; }
+@media (max-width: 560px) { .bio-portrait { float: none; margin: 0 auto 1rem; } }
+.timeline { list-style: none; margin: 0 0 1rem; padding: 0 0 0 1.1rem; border-left: 2px solid var(--paper-deep); }
+.timeline li { position: relative; padding: 0 0 1.1rem 0.9rem; }
+.timeline li:last-child { padding-bottom: 0.2rem; }
+.timeline li::before { content: ""; position: absolute; left: -1.52rem; top: 0.32rem; width: 10px; height: 10px; border-radius: 50%; background: var(--card); border: 3px solid var(--accent); }
+.timeline .when { font-weight: bold; color: var(--accent); font-size: 0.95rem; }
+.timeline .what { margin: 0.15rem 0 0; }
+.served-note { background: var(--paper-deep); border: 1px solid var(--rule); padding: 0.85rem 1.1rem; font-size: 0.97rem; }
+.stone-inscription { background: var(--paper-deep); border: 1px solid var(--rule); padding: 1.2rem 1.4rem; margin: 1.4rem 0; text-align: center; }
+.stone-inscription .stone { font-family: "IM Fell English", serif; font-size: 1.3rem; letter-spacing: 0.06em; line-height: 1.5; margin: 0; }
+.stone-inscription .cap { font-size: 0.88rem; color: var(--ink-soft); margin: 0.5rem 0 0; }
+.bio-card h4 { font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.08rem; color: var(--accent); margin: 1.1rem 0 0.4rem; }
+.bio-line { background: var(--paper-deep); border: 1px solid var(--rule); padding: 0.9rem 1.1rem; font-size: 0.96rem; margin-top: 1.6rem; }
+.bio-line strong { display: block; font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 0.3rem; }
