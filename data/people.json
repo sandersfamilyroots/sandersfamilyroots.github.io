@@ -1,9 +1,9 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1152,
-  "family_count": 401,
-  "living_count": 530,
+  "people_count": 1203,
+  "family_count": 418,
+  "living_count": 563,
   "lines": [
    {
     "key": "jehu",
@@ -67,6 +67,20 @@
    "mother": null,
    "spouses": [
     "I18109010290"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000557",
+   "name": "Elizabeth",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000550"
    ],
    "children": []
   },
@@ -422,6 +436,20 @@
    "children": []
   },
   {
+   "id": "I29338000558",
+   "name": "Sarah",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000552"
+   ],
+   "children": []
+  },
+  {
    "id": "I250164117451",
    "name": "Susanna",
    "surname": "",
@@ -525,6 +553,23 @@
      "USGenWeb Archives - Bethel Baptist Church Cemetery complete survey, Seminary, Covington County, Mississippi (McHann, 2006)"
     ]
    }
+  },
+  {
+   "id": "I29338000532",
+   "name": "Elizabeth Allen",
+   "surname": "Allen",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000499"
+   ],
+   "children": [
+    "I29338000533",
+    "I29338000539"
+   ]
   },
   {
    "id": "I29333995822",
@@ -1377,6 +1422,20 @@
    ]
   },
   {
+   "id": "I29338000538",
+   "name": "Richard Baker",
+   "surname": "Baker",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000537"
+   ],
+   "children": []
+  },
+  {
    "id": "I18109016207",
    "name": "Kimberly Barbara",
    "surname": "Barbara",
@@ -1724,14 +1783,175 @@
    "children": []
   },
   {
+   "id": "I29338000529",
+   "name": "Barry",
+   "surname": "Barry",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 7 JAN 1788",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1788,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000526",
+   "name": "Buck Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000521",
+   "name": "David Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000523",
+   "name": "Feraba Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000527",
+   "name": "Hannah Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000524",
+   "name": "James Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000519",
+   "name": "James Buckner Barry",
+   "surname": "Barry",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000520"
+   ],
+   "children": [
+    "I29338000521",
+    "I29338000522",
+    "I250164760221",
+    "I29338000523",
+    "I29338000524",
+    "I29338000525",
+    "I29338000526",
+    "I29338000527",
+    "I29338000528",
+    "I29338000529"
+   ],
+   "sex": "M",
+   "birth_date": "20 FEB 1728",
+   "birth_md": "02-20",
+   "birth_place": null,
+   "birth_year": 1728,
+   "death_date": "BET 7 JAN 1788 AND MAR 1788",
+   "death_md": null,
+   "death_place": "Carteret, North Carolina, United States",
+   "death_year": 1788,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000520",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000525",
+   "name": "Mark Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000528",
+   "name": "Marymagdelon Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000522",
+   "name": "Nancy Barry",
+   "surname": "Barry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000519",
+   "mother": "I29338000520",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I250164760221",
    "name": "Rachel Barry",
    "surname": "Barry",
    "living": true,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
+   "father": "I29338000519",
+   "mother": "I29338000520",
    "spouses": [
     "I250164760187"
    ],
@@ -4031,6 +4251,63 @@
    ]
   },
   {
+   "id": "I29338000556",
+   "name": "Anne Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [
+    "I29338000561"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000552",
+   "name": "Arthur Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [
+    "I29338000558"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 26 SEP 1661 AND 30 OCT 1662",
+   "death_md": null,
+   "death_place": "Slimbridge, Gloucestershire, England",
+   "death_year": 1661,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000558",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000551",
+   "name": "Benjamin Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000226",
    "name": "Elizabeth Bridger",
    "surname": "Bridger",
@@ -4054,6 +4331,61 @@
    "spouses": [
     "I29338000505"
    ],
+   "children": []
+  },
+  {
+   "id": "I29338000553",
+   "name": "Elizabeth Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [
+    "I29338000559"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "28 JAN 1675",
+   "death_md": "01-28",
+   "death_place": null,
+   "death_year": 1675,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000559",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000554",
+   "name": "Faith Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000567",
+   "name": "George Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
+   "spouses": [],
    "children": []
   },
   {
@@ -4095,6 +4427,41 @@
    "children": []
   },
   {
+   "id": "I29338000539",
+   "name": "James Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000499",
+   "mother": "I29338000532",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "AFT SEP 1712",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1712,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000566",
+   "name": "James Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000223",
    "name": "John Bridger",
    "surname": "Bridger",
@@ -4103,6 +4470,30 @@
    "lines": [],
    "father": "I250164941085",
    "mother": "I250164941102",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000562",
+   "name": "John Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000568",
+   "name": "Jonathan Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
    "spouses": [],
    "children": []
   },
@@ -4225,6 +4616,84 @@
    }
   },
   {
+   "id": "I29338000535",
+   "name": "Joseph Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000533",
+   "mother": "I29338000534",
+   "spouses": [
+    "I29338000536"
+   ],
+   "children": [
+    "I29338000537"
+   ],
+   "sex": "M",
+   "birth_date": "BET 1725 AND 1732",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1725,
+   "death_date": "1769",
+   "death_md": null,
+   "death_place": "Isle of Wight, Virginia, United States",
+   "death_year": 1769,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000536",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000550",
+   "name": "Joseph Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [
+    "I29338000557"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "1647",
+   "death_md": null,
+   "death_place": "Slimbridge, Gloucestershire, England",
+   "death_year": 1647,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000557",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000537",
+   "name": "Judith Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000535",
+   "mother": "I29338000536",
+   "spouses": [
+    "I29338000538"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000507",
    "name": "Lawrence Bridger",
    "surname": "Bridger",
@@ -4237,7 +4706,15 @@
     "I29338000508"
    ],
    "children": [
-    "I29338000506"
+    "I29338000506",
+    "I29338000549",
+    "I29338000550",
+    "I29338000551",
+    "I29338000552",
+    "I29338000553",
+    "I29338000554",
+    "I29338000555",
+    "I29338000556"
    ],
    "sex": "M",
    "birth_date": "1550",
@@ -4258,6 +4735,29 @@
    ]
   },
   {
+   "id": "I29338000549",
+   "name": "Lawrence Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1594",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1594,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
    "id": "I29338000500",
    "name": "Martha Bridger",
    "surname": "Bridger",
@@ -4272,8 +4772,77 @@
    "children": []
   },
   {
-   "id": "I250164941008",
+   "id": "I29338000564",
+   "name": "Martha Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000501",
    "name": "Mary Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I250164941243",
+   "mother": "I250164941258",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000555",
+   "name": "Mary Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000507",
+   "mother": "I29338000508",
+   "spouses": [
+    "I29338000560"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000565",
+   "name": "Mary Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
+   "spouses": [
+    "I29338000569"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF OCT 1670",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1670,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000569",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I250164941008",
+   "name": "Rebecca Bridger",
    "surname": "Bridger",
    "living": true,
    "line": "Connected family",
@@ -4287,18 +4856,6 @@
     "I250164760187",
     "I29338000488"
    ]
-  },
-  {
-   "id": "I29338000501",
-   "name": "Mary Bridger",
-   "surname": "Bridger",
-   "living": true,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I250164941243",
-   "mother": "I250164941258",
-   "spouses": [],
-   "children": []
   },
   {
    "id": "I250164941047",
@@ -4382,7 +4939,14 @@
     "I29338000509"
    ],
    "children": [
-    "I250164941243"
+    "I29338000562",
+    "I29338000563",
+    "I29338000564",
+    "I29338000565",
+    "I250164941243",
+    "I29338000566",
+    "I29338000567",
+    "I29338000568"
    ],
    "sex": "M",
    "birth_date": "ABT 1584",
@@ -4401,6 +4965,18 @@
      "withheld": true
     }
    ]
+  },
+  {
+   "id": "I29338000563",
+   "name": "Samuel Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000506",
+   "mother": "I29338000509",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29338000222",
@@ -4445,13 +5021,68 @@
    "id": "I29338000499",
    "name": "William Bridger",
    "surname": "Bridger",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I250164941243",
    "mother": "I250164941258",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000532"
+   ],
+   "children": [
+    "I29338000533",
+    "I29338000539"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 27 SEP 1730 AND 23 NOV 1730",
+   "death_md": null,
+   "death_place": "Isle of Wight, Virginia, United States",
+   "death_year": 1730,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000532",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000533",
+   "name": "William Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000499",
+   "mother": "I29338000532",
+   "spouses": [
+    "I29338000534"
+   ],
+   "children": [
+    "I29338000535"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 2 APR 1732 AND 24 JUL 1732",
+   "death_md": null,
+   "death_place": "Isle of Wight, Virginia, United States",
+   "death_year": 1732,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000534",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29338000515",
@@ -4515,6 +5146,20 @@
      "Obituary of Debra Briseno (Debra Inez Moon Sanders), Lux Funeral Home & Cremation Services, New Braunfels, Texas, 2024"
     ]
    }
+  },
+  {
+   "id": "I29338000560",
+   "name": "Brothers",
+   "surname": "Brothers",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000555"
+   ],
+   "children": []
   },
   {
    "id": "I29337205282",
@@ -5058,6 +5703,22 @@
    ],
    "children": [
     "I29338000160"
+   ]
+  },
+  {
+   "id": "I29338000546",
+   "name": "Gale Marie Carpenter",
+   "surname": "Carpenter",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000545"
+   ],
+   "children": [
+    "I29338000547"
    ]
   },
   {
@@ -6571,6 +7232,20 @@
    ]
   },
   {
+   "id": "I29338000559",
+   "name": "John Driver",
+   "surname": "Driver",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000553"
+   ],
+   "children": []
+  },
+  {
    "id": "I29334833815",
    "name": "Dykes",
    "surname": "Dykes",
@@ -6876,6 +7551,37 @@
      "Find a Grave Index (FamilySearch collection 2221801) - Terry Lawrence Esse, memorial 150225420"
     ]
    }
+  },
+  {
+   "id": "I29338000561",
+   "name": "John Essington",
+   "surname": "Essington",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000556"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 1618 AND 1626",
+   "death_md": null,
+   "death_place": "Cowley, Gloucestershire, England",
+   "death_year": 1618,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000556",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29333579786",
@@ -7243,8 +7949,12 @@
    "lines": [],
    "father": "I29333580127",
    "mother": "I29333580128",
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "I29338000540"
+   ],
+   "children": [
+    "I29338000541"
+   ],
    "sex": "F",
    "birth_date": "1813-11-03",
    "birth_md": null,
@@ -7255,7 +7965,13 @@
    "death_place": "Texas, United States",
    "death_year": 1881,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000540",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29338000438",
@@ -10480,6 +11196,20 @@
    "children": []
   },
   {
+   "id": "I29338000548",
+   "name": "Fred Hormuth",
+   "surname": "Hormuth",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000547"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000307",
    "name": "David L. Howton",
    "surname": "Howton",
@@ -12175,6 +12905,20 @@
    "children": []
   },
   {
+   "id": "I29338000569",
+   "name": "Samuel Kem",
+   "surname": "Kem",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000565"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000252",
    "name": "Alice Juanita Kennedy",
    "surname": "Kennedy",
@@ -13027,6 +13771,51 @@
    ]
   },
   {
+   "id": "I29338000530",
+   "name": "Creston Elwood Lockbaum",
+   "surname": "Lockbaum",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000531"
+   ],
+   "children": [
+    "I252465971470"
+   ],
+   "sex": "M",
+   "birth_date": "5 Oct 1918",
+   "birth_md": "10-05",
+   "birth_place": "Chambersburg, Franklin County, Pennsylvania, United States",
+   "birth_year": 1918,
+   "death_date": "5 Aug 2007",
+   "death_md": "08-05",
+   "death_place": null,
+   "death_year": 2007,
+   "burial_date": null,
+   "burial_place": "Lincoln Cemetery, Chambersburg, Franklin County, Pennsylvania, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000531",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Obituary of Creston Elwood Lockbaum, Herald-Mail (Hagerstown, Maryland), 9 Aug 2007 (GenealogyBank index)"
+    ],
+    "Died": [
+     "Obituary of Creston Elwood Lockbaum, Herald-Mail (Hagerstown, Maryland), 9 Aug 2007 (GenealogyBank index)"
+    ],
+    "Buried": [
+     "Obituary of Creston Elwood Lockbaum, Herald-Mail (Hagerstown, Maryland), 9 Aug 2007 (GenealogyBank index)"
+    ]
+   }
+  },
+  {
    "id": "I252465971470",
    "name": "Linda Jane Lockbaum",
    "surname": "Lockbaum",
@@ -13035,8 +13824,8 @@
    "lines": [
     "George Lionel Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000530",
+   "mother": "I29338000531",
    "spouses": [
     "I250158809689"
    ],
@@ -19093,6 +19882,39 @@
    }
   },
   {
+   "id": "I29338000543",
+   "name": "Clara Moore",
+   "surname": "Moore",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000541",
+   "mother": "I29338000542",
+   "spouses": [
+    "I29338000544"
+   ],
+   "children": [
+    "I29338000545"
+   ],
+   "sex": "F",
+   "birth_date": "1878",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1878,
+   "death_date": "1944",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1944,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000544",
+     "withheld": true
+    }
+   ]
+  },
+  {
    "id": "I29338000151",
    "name": "Ida Moore",
    "surname": "Moore",
@@ -19106,6 +19928,55 @@
    ],
    "children": [
     "I29338000149"
+   ]
+  },
+  {
+   "id": "I29338000541",
+   "name": "Jehue J. H. John Moore",
+   "surname": "Moore",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000540",
+   "mother": "I29333580129",
+   "spouses": [
+    "I29338000542"
+   ],
+   "children": [
+    "I29338000543"
+   ],
+   "sex": "M",
+   "birth_date": "1840",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1840,
+   "death_date": "1915",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1915,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000542",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000540",
+   "name": "William Lee Moore",
+   "surname": "Moore",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333580129"
+   ],
+   "children": [
+    "I29338000541"
    ]
   },
   {
@@ -19529,6 +20400,31 @@
     "I18109010287"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000520",
+   "name": "Mary Magdelon Noble",
+   "surname": "Noble",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000519"
+   ],
+   "children": [
+    "I29338000521",
+    "I29338000522",
+    "I250164760221",
+    "I29338000523",
+    "I29338000524",
+    "I29338000525",
+    "I29338000526",
+    "I29338000527",
+    "I29338000528",
+    "I29338000529"
+   ]
   },
   {
    "id": "I252465971486",
@@ -20449,6 +21345,86 @@
    "children": []
   },
   {
+   "id": "I29338000544",
+   "name": "Andrew Lidden Pate",
+   "surname": "Pate",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000543"
+   ],
+   "children": [
+    "I29338000545"
+   ]
+  },
+  {
+   "id": "I29338000545",
+   "name": "Andrew Lidden Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000543",
+   "spouses": [
+    "I29338000546"
+   ],
+   "children": [
+    "I29338000547"
+   ],
+   "sex": "M",
+   "birth_date": "1906",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1906,
+   "death_date": "1982",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1982,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000546",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000547",
+   "name": "Mary Ann Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000545",
+   "mother": "I29338000546",
+   "spouses": [
+    "I29338000548"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "24 MAR 1933",
+   "birth_md": "03-24",
+   "birth_place": "Humble, Texas, United States",
+   "birth_year": 1933,
+   "death_date": "21 JUN 2022",
+   "death_md": "06-21",
+   "death_place": "Evansville, Indiana, United States",
+   "death_year": 2022,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000548",
+     "withheld": true
+    }
+   ]
+  },
+  {
    "id": "I18109016209",
    "name": "Patricia Patricia",
    "surname": "Patricia",
@@ -21312,6 +22288,22 @@
    "mother": "I29338000298",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000536",
+   "name": "Mary Pierce",
+   "surname": "Pierce",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000535"
+   ],
+   "children": [
+    "I29338000537"
+   ]
   },
   {
    "id": "I29338000476",
@@ -22352,7 +23344,14 @@
     "I29338000506"
    ],
    "children": [
-    "I250164941243"
+    "I29338000562",
+    "I29338000563",
+    "I29338000564",
+    "I29338000565",
+    "I250164941243",
+    "I29338000566",
+    "I29338000567",
+    "I29338000568"
    ]
   },
   {
@@ -28787,6 +29786,51 @@
    ]
   },
   {
+   "id": "I29338000531",
+   "name": "Della Grace Shatzer",
+   "surname": "Shatzer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000530"
+   ],
+   "children": [
+    "I252465971470"
+   ],
+   "sex": "F",
+   "birth_date": "23 Sep 1916",
+   "birth_md": "09-23",
+   "birth_place": null,
+   "birth_year": 1916,
+   "death_date": "14 Nov 2012",
+   "death_md": "11-14",
+   "death_place": null,
+   "death_year": 2012,
+   "burial_date": null,
+   "burial_place": "Lincoln Cemetery, Chambersburg, Franklin County, Pennsylvania, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000530",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Obituary of Creston Elwood Lockbaum, Herald-Mail (Hagerstown, Maryland), 9 Aug 2007 (GenealogyBank index)"
+    ],
+    "Died": [
+     "Obituary of Creston Elwood Lockbaum, Herald-Mail (Hagerstown, Maryland), 9 Aug 2007 (GenealogyBank index)"
+    ],
+    "Buried": [
+     "Obituary of Creston Elwood Lockbaum, Herald-Mail (Hagerstown, Maryland), 9 Aug 2007 (GenealogyBank index)"
+    ]
+   }
+  },
+  {
    "id": "I18109010299",
    "name": "Louisa Simmons",
    "surname": "Simmons",
@@ -28950,6 +29994,22 @@
     "I29338000473"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000534",
+   "name": "Martha Smith",
+   "surname": "Smith",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000533"
+   ],
+   "children": [
+    "I29338000535"
+   ]
   },
   {
    "id": "I29337205569",
@@ -29479,7 +30539,15 @@
     "I29338000507"
    ],
    "children": [
-    "I29338000506"
+    "I29338000506",
+    "I29338000549",
+    "I29338000550",
+    "I29338000551",
+    "I29338000552",
+    "I29338000553",
+    "I29338000554",
+    "I29338000555",
+    "I29338000556"
    ]
   },
   {
@@ -30346,6 +31414,22 @@
    ],
    "children": [
     "I29338000232"
+   ]
+  },
+  {
+   "id": "I29338000542",
+   "name": "Mary Frances Wallace",
+   "surname": "Wallace",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000541"
+   ],
+   "children": [
+    "I29338000543"
    ]
   },
   {
