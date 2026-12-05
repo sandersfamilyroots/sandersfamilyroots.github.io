@@ -127,7 +127,7 @@ h3 { font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.3r
   border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem;
 }
 .person-row { padding: 0.22rem 0; }
-.person-row a { color: var(--ink); }
+.person-row a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
 .person-row a:hover { color: var(--accent); }
 .person-meta { color: var(--ink-soft); font-size: 0.93rem; }
 .line-tag { font-style: italic; }
@@ -141,7 +141,7 @@ h3 { font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.3r
 .facts dd { margin: 0; }
 .rel-list { list-style: none; padding-left: 0; margin: 0.3rem 0 1rem; }
 .rel-list li { padding: 0.18rem 0; }
-.rel-list a { color: var(--ink); }
+.rel-list a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
 .rel-list a:hover { color: var(--accent); }
 .none { color: var(--ink-soft); font-style: italic; }
 .back-links { margin-top: 1.6rem; }
@@ -207,7 +207,7 @@ footer {
 .tag.new { background: #2E4B3A; }
 .tag.unproven { background: #a33; }
 .tag.help { background: #8a6d1f; }
-.tag.wait { background: #5b7a99; }
+.tag.wait { background: #567491; }
 .tag.fix { background: #6b4fa1; }
 .credit { color: var(--accent); font-style: italic; }
 .photo-slot { border: 2px dashed var(--rule); background: var(--paper-deep); padding: 1.1rem; text-align: center; color: var(--ink-soft); }
@@ -215,6 +215,10 @@ footer {
 .goalbar div { background: #2E4B3A; height: 100%; }
 .news-fig { text-align: center; margin: 0.8rem 0; }
 .news-fig img { max-width: 100%; border: 1px solid var(--rule); padding: 6px; background: var(--card); box-shadow: 0 2px 10px rgba(59, 45, 30, 0.18); }
+.news-fig img.narrow { max-width: 230px; }
+.news-fig img.wide { max-width: 430px; }
+.news-sub.tight { margin-top: 8px; }
+.goal-lead { margin: 12px 0 0; }
 .news-fig figcaption { font-style: italic; color: var(--ink-soft); font-size: 0.9rem; margin-top: 0.4rem; }
 
 /* Share & Contact */
@@ -328,5 +332,3 @@ em.latin { font-style: italic; }
 .stone-inscription .stone { font-family: "IM Fell English", serif; font-size: 1.3rem; letter-spacing: 0.06em; line-height: 1.5; margin: 0; }
 .stone-inscription .cap { font-size: 0.88rem; color: var(--ink-soft); margin: 0.5rem 0 0; }
 .bio-card h4 { font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.08rem; color: var(--accent); margin: 1.1rem 0 0.4rem; }
-.bio-line { background: var(--paper-deep); border: 1px solid var(--rule); padding: 0.9rem 1.1rem; font-size: 0.96rem; margin-top: 1.6rem; }
-.bio-line strong { display: block; font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 0.3rem; }
