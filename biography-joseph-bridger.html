@@ -40,6 +40,11 @@
   .footnote { font-size: 0.88rem; color: var(--ink-soft); font-style: italic;
     border-top: 1px solid var(--rule); margin-top: 1.8rem; padding-top: 0.8rem; }
   
+  .main-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1rem;
+    padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--rule); background: var(--paper); }
+  .main-nav a { color: var(--ink); text-decoration: none;
+    font-family: "IM Fell English", Georgia, serif; font-size: 0.95rem; }
+  .main-nav a:hover, .main-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -48,6 +53,19 @@
   <h1 class="site-title">Sanders Family Roots</h1>
   <p class="site-subtitle">From the Joseph Pearson Line</p>
 </header>
+
+<nav class="main-nav" aria-label="Main">
+  <a href="index.html">Home</a>
+  <a href="project-news.html">Project News</a>
+  <a href="lines.html">Family Lines</a>
+  <a href="people.html">People</a>
+  <a href="biographies.html" aria-current="page">Biographies</a>
+  <a href="memorials.html">Memorials</a>
+  <a href="they-served.html">They Served</a>
+  <a href="people.html#search">Search</a>
+  <a href="index.html#archive">The Archive</a>
+  <a href="share.html" class="nav-new">Share &amp; Contact</a>
+</nav>
 <main>
   <article class="bio-card">
     <h2 class="person-name">Colonel Joseph Bridger</h2>
