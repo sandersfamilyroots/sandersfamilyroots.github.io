@@ -1,9 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1203,
-  "family_count": 418,
-  "living_count": 563,
+  "people_count": 1204,
+  "family_count": 409,
+  "tree_people_count": 1253,
+  "tree_family_count": 427,
+  "living_count": 561,
   "lines": [
    {
     "key": "jehu",
@@ -69,6 +71,42 @@
     "I18109010290"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000608",
+   "name": "Clara A.",
+   "surname": "",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000607"
+   ],
+   "children": [
+    "I29338000609",
+    "I18109010273",
+    "I29338000610"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1836",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1836,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000607",
+     "date": null,
+     "place": null
+    }
+   ]
   },
   {
    "id": "I29338000557",
@@ -485,6 +523,52 @@
    "sources": {
     "Died": [
      "North America, Family Histories, 1500-2000"
+    ]
+   }
+  },
+  {
+   "id": "I29338000594",
+   "name": "Susannah",
+   "surname": "",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000593"
+   ],
+   "children": [
+    "I29338000595",
+    "I29338000596",
+    "I18109010228",
+    "I29338000597",
+    "I29338000598",
+    "I29338000599",
+    "I29338000600",
+    "I29338000601"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1809",
+   "birth_md": null,
+   "birth_place": "Ohio, USA",
+   "birth_year": 1809,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000593",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
     ]
    }
   },
@@ -5272,6 +5356,76 @@
    ]
   },
   {
+   "id": "I29338000618",
+   "name": "Lola G. Brownell",
+   "surname": "Brownell",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000606",
+   "mother": "I29338000603",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "SEP 1892",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1892,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, South Bend Precinct, Cass County, Nebraska, Sheet 1A - household of Hattie Brownell (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000606",
+   "name": "William J. Brownell",
+   "surname": "Brownell",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000603"
+   ],
+   "children": [
+    "I29338000618"
+   ],
+   "sex": "M",
+   "birth_date": "SEP 1871",
+   "birth_md": null,
+   "birth_place": "New York, USA",
+   "birth_year": 1871,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000603",
+     "date": "15 APR 1891",
+     "place": "Valley, Saunders County, Nebraska, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1910, Ashland Precinct, Saunders County, Nebraska - household of Joseph B. Brownell (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Nebraska marriage record indexes (FamilySearch, Nebraska Marriage Records Index 1855-1995 and related indexes, consulted Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I29333122278",
    "name": "Dessie Mae Brownlee",
    "surname": "Brownlee",
@@ -5709,7 +5863,7 @@
    "id": "I29338000546",
    "name": "Gale Marie Carpenter",
    "surname": "Carpenter",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": null,
@@ -5718,7 +5872,27 @@
     "I29338000545"
    ],
    "children": [
-    "I29338000547"
+    "I29338000547",
+    "I29338000591",
+    "I29338000592"
+   ],
+   "sex": "F",
+   "birth_date": "13 FEB 1914",
+   "birth_md": "02-13",
+   "birth_place": "Humble, Harris County, Texas, United States",
+   "birth_year": 1914,
+   "death_date": "6 OCT 1969",
+   "death_md": "10-06",
+   "death_place": "Houston, Harris County, Texas, United States",
+   "death_year": 1969,
+   "burial_date": null,
+   "burial_place": "Forest Park Lawndale Cemetery, Houston, Harris County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000545",
+     "date": "11 SEP 1931",
+     "place": null
+    }
    ]
   },
   {
@@ -11463,7 +11637,7 @@
    ],
    "children": [
     "I29334276485",
-    "I18109010273",
+    "I29338000613",
     "I29334276323",
     "I29334276324",
     "I29334276484",
@@ -12005,6 +12179,9 @@
     "I18109010228"
    ],
    "children": [
+    "I29338000602",
+    "I29338000603",
+    "I29338000604",
     "I18109010224",
     "I18109010231",
     "I18109010230"
@@ -12034,6 +12211,38 @@
      "1910 United States Federal Census"
     ]
    }
+  },
+  {
+   "id": "I29338000605",
+   "name": "Isaac D. Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000604"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1865",
+   "birth_md": null,
+   "birth_place": "Illinois, USA",
+   "birth_year": 1865,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000604",
+     "date": null,
+     "place": null
+    }
+   ]
   },
   {
    "id": "I250164940998",
@@ -12301,8 +12510,8 @@
    "death_md": "04-07",
    "death_place": "Portland, Cumberland, Maine, USA",
    "death_year": 1919,
-   "burial_date": null,
-   "burial_place": null,
+   "burial_date": "10 Apr 1919",
+   "burial_place": "Evergreen Cemetery, Portland, Cumberland, Maine, USA",
    "marriages": [
     {
      "spouse": "I18109010241",
@@ -12314,7 +12523,18 @@
      "date": "Apr 10, 1867",
      "place": "Chelsea, Suffolk, MA"
     }
-   ]
+   ],
+   "sources": {
+    "Born": [
+     "Maine Vital Records, 1670-1921 - death record of David A. Jumper, died 7 Apr 1919, Portland, Maine (FamilySearch, ARK 1:1:Q24N-4YCX, read from the image Dec 2026)"
+    ],
+    "Died": [
+     "Maine Vital Records, 1670-1921 - death record of David A. Jumper, died 7 Apr 1919, Portland, Maine (FamilySearch, ARK 1:1:Q24N-4YCX, read from the image Dec 2026)"
+    ],
+    "Buried": [
+     "Maine Vital Records, 1670-1921 - death record of David A. Jumper, died 7 Apr 1919, Portland, Maine (FamilySearch, ARK 1:1:Q24N-4YCX, read from the image Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I18109010226",
@@ -12447,10 +12667,10 @@
    "birth_md": null,
    "birth_place": "Maine",
    "birth_year": 1859,
-   "death_date": null,
+   "death_date": "BET 1885 AND 1895",
    "death_md": null,
    "death_place": null,
-   "death_year": null,
+   "death_year": 1885,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
@@ -12631,7 +12851,8 @@
     "I29334277235",
     "I29334277237",
     "I29334277383",
-    "I29334277384"
+    "I29334277384",
+    "I29338000619"
    ],
    "sex": "M",
    "birth_date": "19 Mar 1810",
@@ -12769,13 +12990,29 @@
    "id": "I18109010245",
    "name": "Samuel H. Jumper",
    "surname": "Jumper",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I18109010243",
    "mother": "I18109010273",
    "spouses": [],
-   "children": []
+   "children": [],
+   "sex": "M",
+   "birth_date": "SEP 1884",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1884,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Elmwood Precinct, Cass County, Nebraska, ED 4, Sheet 7A - household of George A. Mills (FamilySearch ARK 3:1:S3HY-6X3W-4LY)"
+    ]
+   }
   },
   {
    "id": "I29334277238",
@@ -12822,6 +13059,34 @@
    "death_year": null,
    "burial_date": null,
    "burial_place": null
+  },
+  {
+   "id": "I29338000619",
+   "name": "Stedson M. Jumper",
+   "surname": "Jumper",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29334277233",
+   "mother": "I29334277382",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT May 1860",
+   "birth_md": null,
+   "birth_place": "New Gloucester, Cumberland, Maine, USA",
+   "birth_year": 1860,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, New Gloucester, Cumberland County, Maine, p. 25 - household of John Jumper, dwelling 203, family 216 (FamilySearch, ARK 1:1:MDCM-F1Q, read from the sheet Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29334277384",
@@ -15050,7 +15315,7 @@
    ],
    "children": [
     "I29334276485",
-    "I18109010273",
+    "I29338000613",
     "I29334276323",
     "I29334276324",
     "I29334276484",
@@ -15337,6 +15602,42 @@
    "burial_place": null
   },
   {
+   "id": "I29338000607",
+   "name": "Edward Mayberry",
+   "surname": "Mayberry",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000608"
+   ],
+   "children": [
+    "I29338000609",
+    "I18109010273",
+    "I29338000610"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1827",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1827,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000608",
+     "date": null,
+     "place": null
+    }
+   ]
+  },
+  {
    "id": "I29338000291",
    "name": "Edwin B. Mayberry",
    "surname": "Mayberry",
@@ -15406,6 +15707,34 @@
    "burial_place": null
   },
   {
+   "id": "I29338000609",
+   "name": "Franklin Holden Mayberry",
+   "surname": "Mayberry",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000607",
+   "mother": "I29338000608",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "9 APR 1859",
+   "birth_md": "04-09",
+   "birth_place": "Casco, Cumberland, Maine, USA",
+   "birth_year": 1859,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "Casco, Cumberland County, Maine, town birth register, pp. 28-29 (FamilySearch film 007595348, image 22; ARK 3:1:3QS7-L9N7-XTCL)"
+    ]
+   }
+  },
+  {
    "id": "I29334276324",
    "name": "Grace E. Mayberry",
    "surname": "Mayberry",
@@ -15440,42 +15769,73 @@
    }
   },
   {
-   "id": "I18109010273",
-   "name": "Hattie R Mayberry",
+   "id": "I29338000613",
+   "name": "Hattie Mayberry",
    "surname": "Mayberry",
    "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I29334276320",
    "mother": "I29334276321",
-   "spouses": [
-    "I18109010243"
-   ],
-   "children": [
-    "I18109010223",
-    "I18109010244",
-    "I18109010245"
-   ],
+   "spouses": [],
+   "children": [],
    "sex": "F",
    "birth_date": "MAY 1863",
    "birth_md": null,
-   "birth_place": "Maine",
+   "birth_place": "Yarmouth, Cumberland, Maine, USA",
    "birth_year": 1863,
    "death_date": null,
    "death_md": null,
    "death_place": null,
    "death_year": null,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": null
+  },
+  {
+   "id": "I18109010273",
+   "name": "Hattie R Mayberry",
+   "surname": "Mayberry",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000607",
+   "mother": "I29338000608",
+   "spouses": [
+    "I18109010243",
+    "I29338000611"
+   ],
+   "children": [
+    "I18109010223",
+    "I18109010244",
+    "I18109010245",
+    "I29338000612"
+   ],
+   "sex": "F",
+   "birth_date": "10 MAY 1861",
+   "birth_md": "05-10",
+   "birth_place": "Casco, Cumberland, Maine, USA",
+   "birth_year": 1861,
+   "death_date": "15 MAR 1937",
+   "death_md": "03-15",
+   "death_place": null,
+   "death_year": 1937,
+   "burial_date": null,
+   "burial_place": "Wabash Cemetery, Wabash, Cass County, Nebraska, USA",
    "marriages": [
     {
      "spouse": "I18109010243",
      "date": "23 Jun 1879",
      "place": "Casco, Maine, USA"
+    },
+    {
+     "spouse": "I29338000611",
+     "date": "ABT 1895",
+     "place": null
     }
    ],
    "sources": {
     "Born": [
+     "Casco, Cumberland County, Maine, town birth register, pp. 28-29 (FamilySearch film 007595348, image 22; ARK 3:1:3QS7-L9N7-XTCL)",
      "Nebraska, State Census Collection, 1860-1885",
      "1880 United States Federal Census"
     ],
@@ -15506,6 +15866,34 @@
    "death_year": 1904,
    "burial_date": null,
    "burial_place": null
+  },
+  {
+   "id": "I29338000610",
+   "name": "Mary A. Mayberry",
+   "surname": "Mayberry",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000607",
+   "mother": "I29338000608",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1868",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1868,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Casco, Cumberland County, Maine, p. 9 - household of Edward Mayberry (FamilySearch, Mayberry batch Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29334276997",
@@ -15913,6 +16301,49 @@
    "children": [
     "I29336319986",
     "I29336320008"
+   ]
+  },
+  {
+   "id": "I29338000571",
+   "name": "Clarkey Lucy McDaniel",
+   "surname": "McDaniel",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000570"
+   ],
+   "children": [
+    "I29338000582",
+    "I29338000544",
+    "I29338000583",
+    "I29338000584",
+    "I29338000585",
+    "I29338000586",
+    "I29338000587",
+    "I29338000588",
+    "I29338000590",
+    "I29338000589"
+   ],
+   "sex": "F",
+   "birth_date": "7 APR 1845",
+   "birth_md": "04-07",
+   "birth_place": "Decatur County, Georgia, United States",
+   "birth_year": 1845,
+   "death_date": "21 MAR 1906",
+   "death_md": "03-21",
+   "death_place": "Montgomery County, Texas, United States",
+   "death_year": 1906,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000570",
+     "date": "27 SEP 1866",
+     "place": "Jackson County, Florida, United States"
+    }
    ]
   },
   {
@@ -19439,6 +19870,73 @@
    }
   },
   {
+   "id": "I29338000611",
+   "name": "George A. Mills",
+   "surname": "Mills",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I18109010273"
+   ],
+   "children": [
+    "I29338000612"
+   ],
+   "sex": "M",
+   "birth_date": "AUG 1853",
+   "birth_md": null,
+   "birth_place": "Illinois, USA",
+   "birth_year": 1853,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I18109010273",
+     "date": "ABT 1895",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Elmwood Precinct, Cass County, Nebraska, ED 4, Sheet 7A - household of George A. Mills (FamilySearch ARK 3:1:S3HY-6X3W-4LY)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000612",
+   "name": "James Forrest Mills",
+   "surname": "Mills",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000611",
+   "mother": "I18109010273",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "JUN 1897",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1897,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Elmwood Precinct, Cass County, Nebraska, ED 4, Sheet 7A - household of George A. Mills (FamilySearch ARK 3:1:S3HY-6X3W-4LY)"
+    ]
+   }
+  },
+  {
    "id": "I250154199915",
    "name": "Betty Ann Moon",
    "surname": "Moon",
@@ -19470,6 +19968,34 @@
     ],
     "Buried": [
      "U.S., Find A Grave Index, 1600s-Current"
+    ]
+   }
+  },
+  {
+   "id": "I29338000601",
+   "name": "Charles E. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1860",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1860,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
     ]
    }
   },
@@ -19685,6 +20211,84 @@
    }
   },
   {
+   "id": "I29338000604",
+   "name": "Edna E. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I18109010228",
+   "mother": "I18109010227",
+   "spouses": [
+    "I29338000605"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "APR 1876",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1876,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000605",
+     "date": null,
+     "place": null
+    }
+   ]
+  },
+  {
+   "id": "I29338000593",
+   "name": "George Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000594"
+   ],
+   "children": [
+    "I29338000595",
+    "I29338000596",
+    "I18109010228",
+    "I29338000597",
+    "I29338000598",
+    "I29338000599",
+    "I29338000600",
+    "I29338000601"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1809",
+   "birth_md": null,
+   "birth_place": "Ohio, USA",
+   "birth_year": 1809,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000594",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I18109010231",
    "name": "Georgia J Moon",
    "surname": "Moon",
@@ -19695,11 +20299,11 @@
    "mother": "I18109010227",
    "spouses": [],
    "children": [],
-   "sex": "U",
-   "birth_date": "1886",
+   "sex": "F",
+   "birth_date": "OCT 1885",
    "birth_md": null,
    "birth_place": "Nebraska",
-   "birth_year": 1886,
+   "birth_year": 1885,
    "death_date": "1970",
    "death_md": null,
    "death_place": null,
@@ -19709,6 +20313,77 @@
    "sources": {
     "Born": [
      "1910 United States Federal Census"
+    ]
+   }
+  },
+  {
+   "id": "I29338000603",
+   "name": "Hattie Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I18109010228",
+   "mother": "I18109010227",
+   "spouses": [
+    "I29338000606"
+   ],
+   "children": [
+    "I29338000618"
+   ],
+   "sex": "F",
+   "birth_date": "APR 1871",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1871,
+   "death_date": "ABT 1903",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1903,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000606",
+     "date": "15 APR 1891",
+     "place": "Valley, Saunders County, Nebraska, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Elmwood, Cass County, Nebraska, ED 270, p. 261C - household of Jesse M. Moon (FamilySearch, read from the sheet Dec 2026)",
+     "United States Census, 1900, South Bend Precinct, Cass County, Nebraska, Sheet 1A - household of Hattie Brownell (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Nebraska marriage record indexes (FamilySearch, Nebraska Marriage Records Index 1855-1995 and related indexes, consulted Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000596",
+   "name": "Jeremiah G. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1845",
+   "birth_md": null,
+   "birth_place": "Indiana, USA",
+   "birth_year": 1845,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
     ]
    }
   },
@@ -19735,12 +20410,15 @@
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
+   "father": "I29338000593",
+   "mother": "I29338000594",
    "spouses": [
     "I18109010227"
    ],
    "children": [
+    "I29338000602",
+    "I29338000603",
+    "I29338000604",
     "I18109010224",
     "I18109010231",
     "I18109010230"
@@ -19766,6 +20444,90 @@
    "sources": {
     "Born": [
      "1910 United States Federal Census"
+    ]
+   }
+  },
+  {
+   "id": "I29338000599",
+   "name": "John W. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1856",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1856,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000598",
+   "name": "Margaret J. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1853",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1853,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000600",
+   "name": "Mark M. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1858",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1858,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
     ]
    }
   },
@@ -19816,6 +20578,110 @@
     ],
     "Buried": [
      "U.S., Find A Grave Index, 1600s-Current"
+    ]
+   }
+  },
+  {
+   "id": "I29338000597",
+   "name": "Rachel A. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1850",
+   "birth_md": null,
+   "birth_place": "Indiana, USA",
+   "birth_year": 1850,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000595",
+   "name": "Thomas O. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1844",
+   "birth_md": null,
+   "birth_place": "Indiana, USA",
+   "birth_year": 1844,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000602",
+   "name": "Zelma Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I18109010228",
+   "mother": "I18109010227",
+   "spouses": [
+    "I29338000614"
+   ],
+   "children": [
+    "I29338000615",
+    "I29338000616",
+    "I29338000617"
+   ],
+   "sex": "F",
+   "birth_date": "AUG 1869",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1869,
+   "death_date": "BET 1901 AND APR 1910",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1901,
+   "burial_date": null,
+   "burial_place": "Ashland Cemetery, Ashland, Saunders County, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000614",
+     "date": "27 DEC 1893",
+     "place": "Valley, Saunders County, Nebraska, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Elmwood, Cass County, Nebraska, ED 270, p. 261C - household of Jesse M. Moon (FamilySearch, read from the sheet Dec 2026)",
+     "United States Census, 1900, Clear Creek Precinct, Saunders County, Nebraska, ED 127, Sheet 3A - household of Andrew W. Morris (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Nebraska marriage record indexes (FamilySearch, Nebraska Marriage Records Index 1855-1995 and related indexes, consulted Dec 2026)"
+    ],
+    "Buried": [
+     "Death indexes consulted Dec 2026: Social Security Death Index and Find a Grave Index (FamilySearch)"
     ]
    }
   },
@@ -19894,15 +20760,18 @@
     "I29338000544"
    ],
    "children": [
+    "I29338000579",
+    "I29338000580",
+    "I29338000581",
     "I29338000545"
    ],
    "sex": "F",
-   "birth_date": "1878",
-   "birth_md": null,
+   "birth_date": "27 JAN 1879",
+   "birth_md": "01-27",
    "birth_place": null,
-   "birth_year": 1878,
-   "death_date": "1944",
-   "death_md": null,
+   "birth_year": 1879,
+   "death_date": "8 NOV 1944",
+   "death_md": "11-08",
    "death_place": null,
    "death_year": 1944,
    "burial_date": null,
@@ -19910,7 +20779,8 @@
    "marriages": [
     {
      "spouse": "I29338000544",
-     "withheld": true
+     "date": "ABT 1898",
+     "place": null
     }
    ]
   },
@@ -19992,6 +20862,134 @@
     "I250164117400"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000614",
+   "name": "Andrew White Morris",
+   "surname": "Morris",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000602"
+   ],
+   "children": [
+    "I29338000615",
+    "I29338000616",
+    "I29338000617"
+   ],
+   "sex": "M",
+   "birth_date": "JAN 1869",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1869,
+   "death_date": "1916",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1916,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000602",
+     "date": "27 DEC 1893",
+     "place": "Valley, Saunders County, Nebraska, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Clear Creek Precinct, Saunders County, Nebraska, ED 127, Sheet 3A - household of Andrew W. Morris (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Nebraska marriage record indexes (FamilySearch, Nebraska Marriage Records Index 1855-1995 and related indexes, consulted Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000617",
+   "name": "Eleanor Morris",
+   "surname": "Morris",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000614",
+   "mother": "I29338000602",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1901",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1901,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1910, Mariposa Precinct, Saunders County, Nebraska, ED 147, Sheet 2A - household of Andrew W. Morris (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000615",
+   "name": "Jessie J. Morris",
+   "surname": "Morris",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000614",
+   "mother": "I29338000602",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "JAN 1895",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1895,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Clear Creek Precinct, Saunders County, Nebraska, ED 127, Sheet 3A - household of Andrew W. Morris (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000616",
+   "name": "Ollive H. Morris",
+   "surname": "Morris",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000614",
+   "mother": "I29338000602",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "SEP 1896",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1896,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Clear Creek Precinct, Saunders County, Nebraska, ED 127, Sheet 3A - household of Andrew W. Morris (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29338000211",
@@ -20359,7 +21357,8 @@
    ],
    "children": [
     "I29334277383",
-    "I29334277384"
+    "I29334277384",
+    "I29338000619"
    ],
    "sex": "F",
    "birth_date": "16 JAN 1813",
@@ -21313,6 +22312,40 @@
    "children": []
   },
   {
+   "id": "I29338000573",
+   "name": "Elizabeth Parker",
+   "surname": "Parker",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000572"
+   ],
+   "children": [
+    "I29338000570"
+   ],
+   "sex": "F",
+   "birth_date": "1815",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1815,
+   "death_date": "1879",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1879,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000572",
+     "date": null,
+     "place": null
+    }
+   ]
+  },
+  {
    "id": "I29338000120",
    "name": "Sharon Kay Parker",
    "surname": "Parker",
@@ -21345,19 +22378,96 @@
    "children": []
   },
   {
+   "id": "I29338000583",
+   "name": "Aletha Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "6 MAR 1868",
+   "birth_md": "03-06",
+   "birth_place": "Florida, United States",
+   "birth_year": 1868,
+   "death_date": "19 MAR 1927",
+   "death_md": "03-19",
+   "death_place": null,
+   "death_year": 1927,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000582",
+   "name": "Allen Lee Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1 NOV 1866",
+   "birth_md": "11-01",
+   "birth_place": "Jackson County, Florida, United States",
+   "birth_year": 1866,
+   "death_date": "13 JAN 1910",
+   "death_md": "01-13",
+   "death_place": null,
+   "death_year": 1910,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
    "id": "I29338000544",
    "name": "Andrew Lidden Pate",
    "surname": "Pate",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
+   "father": "I29338000570",
+   "mother": "I29338000571",
    "spouses": [
-    "I29338000543"
+    "I29338000543",
+    "I29338000574"
    ],
    "children": [
-    "I29338000545"
+    "I29338000579",
+    "I29338000580",
+    "I29338000581",
+    "I29338000545",
+    "I29338000575",
+    "I29338000576",
+    "I29338000577",
+    "I29338000578"
+   ],
+   "sex": "M",
+   "birth_date": "1 NOV 1866",
+   "birth_md": "11-01",
+   "birth_place": "Jackson County, Florida, United States",
+   "birth_year": 1866,
+   "death_date": "1 SEP 1905",
+   "death_md": "09-01",
+   "death_place": "Montgomery County, Texas, United States",
+   "death_year": 1905,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000543",
+     "date": "ABT 1898",
+     "place": null
+    },
+    {
+     "spouse": "I29338000574",
+     "date": "ABT 1886",
+     "place": "Texas, United States"
+    }
    ]
   },
   {
@@ -21373,25 +22483,304 @@
     "I29338000546"
    ],
    "children": [
-    "I29338000547"
+    "I29338000547",
+    "I29338000591",
+    "I29338000592"
    ],
    "sex": "M",
-   "birth_date": "1906",
-   "birth_md": null,
-   "birth_place": null,
+   "birth_date": "22 FEB 1906",
+   "birth_md": "02-22",
+   "birth_place": "Montgomery County, Texas, United States",
    "birth_year": 1906,
-   "death_date": "1982",
+   "death_date": "12 SEP 1982",
+   "death_md": "09-12",
+   "death_place": "Refugio County, Texas, United States",
+   "death_year": 1982,
+   "burial_date": null,
+   "burial_place": "Forest Park Lawndale Cemetery, Houston, Harris County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000546",
+     "date": "11 SEP 1931",
+     "place": null
+    }
+   ]
+  },
+  {
+   "id": "I29338000591",
+   "name": "Andrew Lidden Pate",
+   "surname": "Pate",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000545",
+   "mother": "I29338000546",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000572",
+   "name": "Benagy Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000573"
+   ],
+   "children": [
+    "I29338000570"
+   ],
+   "sex": "M",
+   "birth_date": "9 NOV 1813",
+   "birth_md": "11-09",
+   "birth_place": "Richmond County, North Carolina, United States",
+   "birth_year": 1813,
+   "death_date": "ABT 1870",
    "death_md": null,
    "death_place": null,
-   "death_year": 1982,
+   "death_year": 1870,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
     {
-     "spouse": "I29338000546",
-     "withheld": true
+     "spouse": "I29338000573",
+     "date": null,
+     "place": null
     }
    ]
+  },
+  {
+   "id": "I29338000579",
+   "name": "Clara Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000543",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "9 SEP 1900",
+   "birth_md": "09-09",
+   "birth_place": "Texas, United States",
+   "birth_year": 1900,
+   "death_date": "9 JAN 1986",
+   "death_md": "01-09",
+   "death_place": null,
+   "death_year": 1986,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000581",
+   "name": "Clarkie Mabeline Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000543",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "28 JUL 1904",
+   "birth_md": "07-28",
+   "birth_place": "Texas, United States",
+   "birth_year": 1904,
+   "death_date": "28 JUN 1933",
+   "death_md": "06-28",
+   "death_place": "Austin, Travis County, Texas, United States",
+   "death_year": 1933,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000578",
+   "name": "Edna Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000574",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "FEB 1896",
+   "birth_md": null,
+   "birth_place": "Texas, United States",
+   "birth_year": 1896,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000585",
+   "name": "Elizabeth Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "1872",
+   "birth_md": null,
+   "birth_place": "Texas, United States",
+   "birth_year": 1872,
+   "death_date": "18 MAR 1877",
+   "death_md": "03-18",
+   "death_place": null,
+   "death_year": 1877,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000587",
+   "name": "Eugenia Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "25 MAR 1877",
+   "birth_md": "03-25",
+   "birth_place": "Texas, United States",
+   "birth_year": 1877,
+   "death_date": "22 APR 1956",
+   "death_md": "04-22",
+   "death_place": null,
+   "death_year": 1956,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
+   "id": "I29338000584",
+   "name": "Frances Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "18 SEP 1869",
+   "birth_md": "09-18",
+   "birth_place": "Florida, United States",
+   "birth_year": 1869,
+   "death_date": "29 JUL 1938",
+   "death_md": "07-29",
+   "death_place": null,
+   "death_year": 1938,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
+   "id": "I29338000577",
+   "name": "Grover Jackson Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000574",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "12 SEP 1892",
+   "birth_md": "09-12",
+   "birth_place": "Montgomery County, Texas, United States",
+   "birth_year": 1892,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000586",
+   "name": "James Willis Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1 APR 1875",
+   "birth_md": "04-01",
+   "birth_place": "Texas, United States",
+   "birth_year": 1875,
+   "death_date": "10 APR 1932",
+   "death_md": "04-10",
+   "death_place": null,
+   "death_year": 1932,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
+   "id": "I29338000576",
+   "name": "Jessie M. Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000574",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "JAN 1890",
+   "birth_md": null,
+   "birth_place": "Texas, United States",
+   "birth_year": 1890,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000590",
+   "name": "Lewis Nelson Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "8 JAN 1880",
+   "birth_md": "01-08",
+   "birth_place": "Texas, United States",
+   "birth_year": 1880,
+   "death_date": "15 FEB 1947",
+   "death_md": "02-15",
+   "death_place": null,
+   "death_year": 1947,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
   },
   {
    "id": "I29338000547",
@@ -21423,6 +22812,164 @@
      "withheld": true
     }
    ]
+  },
+  {
+   "id": "I29338000580",
+   "name": "Mary Ina Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000543",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "31 JUL 1902",
+   "birth_md": "07-31",
+   "birth_place": "Texas, United States",
+   "birth_year": 1902,
+   "death_date": "8 JUN 1978",
+   "death_md": "06-08",
+   "death_place": null,
+   "death_year": 1978,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000588",
+   "name": "Osie Omie Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "14 OCT 1878",
+   "birth_md": "10-14",
+   "birth_place": "Texas, United States",
+   "birth_year": 1878,
+   "death_date": "19 APR 1942",
+   "death_md": "04-19",
+   "death_place": null,
+   "death_year": 1942,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
+   "id": "I29338000589",
+   "name": "Tassie Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000570",
+   "mother": "I29338000571",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "5 DEC 1880",
+   "birth_md": "12-05",
+   "birth_place": "Texas, United States",
+   "birth_year": 1880,
+   "death_date": "28 MAR 1910",
+   "death_md": "03-28",
+   "death_place": null,
+   "death_year": 1910,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
+   "id": "I29338000575",
+   "name": "William Miles Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000544",
+   "mother": "I29338000574",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "7 OCT 1887",
+   "birth_md": "10-07",
+   "birth_place": "Texas, United States",
+   "birth_year": 1887,
+   "death_date": "15 JUN 1961",
+   "death_md": "06-15",
+   "death_place": null,
+   "death_year": 1961,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States"
+  },
+  {
+   "id": "I29338000570",
+   "name": "William Nelson Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000572",
+   "mother": "I29338000573",
+   "spouses": [
+    "I29338000571"
+   ],
+   "children": [
+    "I29338000582",
+    "I29338000544",
+    "I29338000583",
+    "I29338000584",
+    "I29338000585",
+    "I29338000586",
+    "I29338000587",
+    "I29338000588",
+    "I29338000590",
+    "I29338000589"
+   ],
+   "sex": "M",
+   "birth_date": "22 SEP 1843",
+   "birth_md": "09-22",
+   "birth_place": null,
+   "birth_year": 1843,
+   "death_date": "5 SEP 1905",
+   "death_md": "09-05",
+   "death_place": "Montgomery County, Texas, United States",
+   "death_year": 1905,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000571",
+     "date": "27 SEP 1866",
+     "place": "Jackson County, Florida, United States"
+    }
+   ]
+  },
+  {
+   "id": "I29338000592",
+   "name": "William Robert Pate",
+   "surname": "Pate",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000545",
+   "mother": "I29338000546",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "26 SEP 1943",
+   "birth_md": "09-26",
+   "birth_place": null,
+   "birth_year": 1943,
+   "death_date": "27 SEP 1943",
+   "death_md": "09-27",
+   "death_place": null,
+   "death_year": 1943,
+   "burial_date": null,
+   "burial_place": null
   },
   {
    "id": "I18109016209",
@@ -23541,10 +25088,10 @@
    "birth_md": "03-02",
    "birth_place": "Bridgton, Maine",
    "birth_year": 1839,
-   "death_date": "1853",
+   "death_date": "BEF 1867",
    "death_md": null,
    "death_place": null,
-   "death_year": 1853,
+   "death_year": 1867,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
@@ -29637,6 +31184,43 @@
    "mother": "I29338000042",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000574",
+   "name": "Ella Marie Scott",
+   "surname": "Scott",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000544"
+   ],
+   "children": [
+    "I29338000575",
+    "I29338000576",
+    "I29338000577",
+    "I29338000578"
+   ],
+   "sex": "F",
+   "birth_date": "1867",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1867,
+   "death_date": "1897",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1897,
+   "burial_date": null,
+   "burial_place": "Pate Cemetery, Montgomery County, Texas, United States",
+   "marriages": [
+    {
+     "spouse": "I29338000544",
+     "date": "ABT 1886",
+     "place": "Texas, United States"
+    }
+   ]
   },
   {
    "id": "I29338000052",
