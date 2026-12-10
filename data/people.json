@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1218,
-  "family_count": 413,
-  "tree_people_count": 1267,
-  "tree_family_count": 431,
-  "living_count": 570,
+  "people_count": 1230,
+  "family_count": 420,
+  "tree_people_count": 1279,
+  "tree_family_count": 438,
+  "living_count": 580,
   "lines": [
    {
     "key": "jehu",
@@ -763,67 +763,6 @@
     ],
     "Died": [
      "Web: Netherlands, GenealogieOnline Trees Index, 1000-2015"
-    ]
-   }
-  },
-  {
-   "id": "I29333582094",
-   "name": "Myrtle Esta Allen",
-   "surname": "Allen",
-   "living": false,
-   "line": "Thomas J. Sanders",
-   "lines": [
-    "Thomas J. Sanders"
-   ],
-   "father": "I29333995819",
-   "mother": "I29333995820",
-   "spouses": [
-    "I29333256639",
-    "I29333995824"
-   ],
-   "children": [
-    "I29333412908",
-    "I29333412909",
-    "I29333412910",
-    "I29333412911",
-    "I29338000452"
-   ],
-   "sex": "F",
-   "birth_date": "01 Jan 1914",
-   "birth_md": "01-01",
-   "birth_place": "Bay Minette, Bald. Co. Al.",
-   "birth_year": 1914,
-   "death_date": "10 Jan 2004",
-   "death_md": "01-10",
-   "death_place": "Marietta, Cobb Co. GA.",
-   "death_year": 2004,
-   "burial_date": null,
-   "burial_place": null,
-   "marriages": [
-    {
-     "spouse": "I29333256639",
-     "date": "28 Mar 1931",
-     "place": "Escambia, Florida"
-    },
-    {
-     "spouse": "I29333995824",
-     "date": "9 Jan 1929",
-     "place": "Baldwin County, Alabama, USA"
-    }
-   ],
-   "sources": {
-    "Born": [
-     "1940 United States Federal Census",
-     "U.S., Social Security Death Index, 1935-2014",
-     "1930 United States Federal Census"
-    ],
-    "Married": [
-     "Florida Marriage Collection, 1822-1875 and 1927-2001",
-     "Florida, County Marriages, 1823-1982",
-     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
-    ],
-    "Died": [
-     "U.S., Social Security Death Index, 1935-2014"
     ]
    }
   },
@@ -2836,10 +2775,10 @@
    "birth_md": null,
    "birth_place": "Mississippi, USA",
    "birth_year": 1850,
-   "death_date": "c/a1915",
+   "death_date": "1917",
    "death_md": null,
-   "death_place": "Mississippi, USA",
-   "death_year": 1915,
+   "death_place": "Perry County, Mississippi, USA",
+   "death_year": 1917,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
@@ -3798,6 +3737,25 @@
    "children": []
   },
   {
+   "id": "I29338000644",
+   "name": "Rachel Nicole Bevis",
+   "surname": "Bevis",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000232",
+   "mother": "I29338000098",
+   "spouses": [
+    "I29338000645"
+   ],
+   "children": [
+    "I29338000646",
+    "I29338000647"
+   ]
+  },
+  {
    "id": "I29338000233",
    "name": "Roy Eldon Bevis",
    "surname": "Bevis",
@@ -3817,7 +3775,7 @@
    "id": "I29338000232",
    "name": "Samuel Lee Bevis",
    "surname": "Bevis",
-   "living": true,
+   "living": false,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
@@ -3828,7 +3786,25 @@
     "I29338000098"
    ],
    "children": [
-    "I29338000244"
+    "I29338000244",
+    "I29338000644"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1961",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1961,
+   "death_date": "30 Oct 2022",
+   "death_md": "10-30",
+   "death_place": null,
+   "death_year": 2022,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000098",
+     "withheld": true
+    }
    ]
   },
   {
@@ -5609,7 +5585,7 @@
    "lines": [
     "Jehu Barry Sanders"
    ],
-   "father": null,
+   "father": "I29338000643",
    "mother": null,
    "spouses": [
     "I18109010282"
@@ -5649,6 +5625,20 @@
      "1940 United States Federal Census"
     ]
    }
+  },
+  {
+   "id": "I29338000643",
+   "name": "William Martin Brownlee",
+   "surname": "Brownlee",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [
+    "I29333122278"
+   ]
   },
   {
    "id": "I29338000230",
@@ -7611,6 +7601,56 @@
    "children": []
   },
   {
+   "id": "I29338000641",
+   "name": "Riley W. Ellis",
+   "surname": "Ellis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000642"
+   ],
+   "children": [
+    "I29338000640"
+   ]
+  },
+  {
+   "id": "I29338000640",
+   "name": "Velma Albertic Ellis",
+   "surname": "Ellis",
+   "living": false,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000641",
+   "mother": "I29338000642",
+   "spouses": [
+    "I29333255683"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "21 Aug 1930",
+   "birth_md": "08-21",
+   "birth_place": "Santa Rosa County, Florida, USA",
+   "birth_year": 1930,
+   "death_date": "9 Feb 1994",
+   "death_md": "02-09",
+   "death_place": null,
+   "death_year": 1994,
+   "burial_date": null,
+   "burial_place": "Spruell Memorial Cemetery, Cantonment, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29333255683",
+     "date": "21 Aug 1946",
+     "place": "Bay Minette, Baldwin County, Alabama, USA"
+    }
+   ]
+  },
+  {
    "id": "I29335293723",
    "name": "Annie Elizabeth Elsperman",
    "surname": "Elsperman",
@@ -9565,6 +9605,22 @@
      "place": "Falmouth, Cumberland, Maine, United States"
     }
    ]
+  },
+  {
+   "id": "I29338000634",
+   "name": "Rose Inez Fuqua",
+   "surname": "Fuqua",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I18109010275"
+   ],
+   "children": []
   },
   {
    "id": "I29338000470",
@@ -11574,7 +11630,7 @@
   },
   {
    "id": "I29338000307",
-   "name": "David L. Howton",
+   "name": "David Lewis Howton",
    "surname": "Howton",
    "living": true,
    "line": "Connected family",
@@ -11585,7 +11641,8 @@
     "I29338000308"
    ],
    "children": [
-    "I29334914024"
+    "I29334914024",
+    "I29335086340"
    ]
   },
   {
@@ -11597,8 +11654,8 @@
    "lines": [
     "Jehu Barry Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000307",
+   "mother": "I29338000308",
    "spouses": [
     "I29333255682"
    ],
@@ -12282,62 +12339,6 @@
    "mother": "I250164760221",
    "spouses": [],
    "children": []
-  },
-  {
-   "id": "I18109010248",
-   "name": "Connie Mae Jones",
-   "surname": "Jones",
-   "living": false,
-   "line": "Jehu Barry Sanders",
-   "lines": [
-    "Jehu Barry Sanders"
-   ],
-   "father": "I29338000299",
-   "mother": "I29338000300",
-   "spouses": [
-    "I18109010290"
-   ],
-   "children": [
-    "I29334886156",
-    "I29333478665",
-    "I29333478666",
-    "I18109010286"
-   ],
-   "sex": "F",
-   "birth_date": "27 Jan 1924",
-   "birth_md": "01-27",
-   "birth_place": "Florida",
-   "birth_year": 1924,
-   "death_date": "9 Jun 2014",
-   "death_md": "06-09",
-   "death_place": "Escambia County, Florida, USA",
-   "death_year": 2014,
-   "burial_date": null,
-   "burial_place": "Eastern Gate Memorial Gardens, Pensacola, Escambia County, Florida, USA",
-   "marriages": [
-    {
-     "spouse": "I18109010290",
-     "date": "19 Feb 1938",
-     "place": "Escambia County, Alabama, USA"
-    }
-   ],
-   "sources": {
-    "Born": [
-     "United States Obituary Collection",
-     "Find a Grave Index (FamilySearch collection 2221801)"
-    ],
-    "Married": [
-     "Alabama County Marriages, 1711-1992 (FamilySearch collection 1743384)"
-    ],
-    "Died": [
-     "United States Obituary Collection",
-     "Find a Grave Index (FamilySearch collection 2221801)"
-    ],
-    "Buried": [
-     "U.S., Find A Grave Index, 1600s-Current",
-     "Find a Grave Index (FamilySearch collection 2221801)"
-    ]
-   }
   },
   {
    "id": "I250164057465",
@@ -15233,6 +15234,38 @@
      "date": "22 Nov 2026"
     }
    ]
+  },
+  {
+   "id": "I29338000636",
+   "name": "Griffin W. Mashburn",
+   "surname": "Mashburn",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000637"
+   ],
+   "children": [
+    "I29338000635"
+   ]
+  },
+  {
+   "id": "I29338000635",
+   "name": "John Wesley Mashburn",
+   "surname": "Mashburn",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000636",
+   "mother": "I29338000637",
+   "spouses": [
+    "I18109010277"
+   ],
+   "children": []
   },
   {
    "id": "I29338000403",
@@ -18913,7 +18946,8 @@
      "Mississippi Marriages, 1776-1935"
     ],
     "Died": [
-     "U.S., Find A Grave Index, 1600s-Current"
+     "U.S., Find A Grave Index, 1600s-Current",
+     "Jehu Berry Sanders - leftovers round, 8 Dec 2026 (FamilySearch signed-in session)"
     ],
     "Buried": [
      "U.S., Find A Grave Index, 1600s-Current",
@@ -20012,7 +20046,8 @@
     "I29338000307"
    ],
    "children": [
-    "I29334914024"
+    "I29334914024",
+    "I29335086340"
    ]
   },
   {
@@ -21743,6 +21778,62 @@
    "children": []
   },
   {
+   "id": "I18109010248",
+   "name": "Connie Mae Nobles",
+   "surname": "Nobles",
+   "living": false,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000299",
+   "mother": "I29338000300",
+   "spouses": [
+    "I18109010290"
+   ],
+   "children": [
+    "I29334886156",
+    "I29333478665",
+    "I29333478666",
+    "I18109010286"
+   ],
+   "sex": "F",
+   "birth_date": "27 Jan 1924",
+   "birth_md": "01-27",
+   "birth_place": "Florida",
+   "birth_year": 1924,
+   "death_date": "9 Jun 2014",
+   "death_md": "06-09",
+   "death_place": "Escambia County, Florida, USA",
+   "death_year": 2014,
+   "burial_date": null,
+   "burial_place": "Eastern Gate Memorial Gardens, Pensacola, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I18109010290",
+     "date": "19 Feb 1938",
+     "place": "Brewton, Escambia County, Alabama, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Obituary Collection",
+     "Find a Grave Index (FamilySearch collection 2221801)"
+    ],
+    "Married": [
+     "Alabama County Marriages, 1711-1992 (FamilySearch collection 1743384)"
+    ],
+    "Died": [
+     "United States Obituary Collection",
+     "Find a Grave Index (FamilySearch collection 2221801)"
+    ],
+    "Buried": [
+     "U.S., Find A Grave Index, 1600s-Current",
+     "Find a Grave Index (FamilySearch collection 2221801)"
+    ]
+   }
+  },
+  {
    "id": "I252465971482",
    "name": "Elaine Nobles",
    "surname": "Nobles",
@@ -22445,6 +22536,67 @@
    "mother": "I29333582094",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29333582094",
+   "name": "Myrtle Esta Oglesby",
+   "surname": "Oglesby",
+   "living": false,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": "I29333995819",
+   "mother": "I29333995820",
+   "spouses": [
+    "I29333256639",
+    "I29333995824"
+   ],
+   "children": [
+    "I29333412908",
+    "I29333412909",
+    "I29333412910",
+    "I29333412911",
+    "I29338000452"
+   ],
+   "sex": "F",
+   "birth_date": "01 Jan 1914",
+   "birth_md": "01-01",
+   "birth_place": "Bay Minette, Bald. Co. Al.",
+   "birth_year": 1914,
+   "death_date": "10 Jan 2004",
+   "death_md": "01-10",
+   "death_place": "Marietta, Cobb Co. GA.",
+   "death_year": 2004,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29333256639",
+     "date": "28 Mar 1931",
+     "place": "Escambia, Florida"
+    },
+    {
+     "spouse": "I29333995824",
+     "date": "9 Jan 1929",
+     "place": "Baldwin County, Alabama, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1940 United States Federal Census",
+     "U.S., Social Security Death Index, 1935-2014",
+     "1930 United States Federal Census"
+    ],
+    "Married": [
+     "Florida Marriage Collection, 1822-1875 and 1927-2001",
+     "Florida, County Marriages, 1823-1982",
+     "Aaron Franklin Sanders research - signed-in FamilySearch session and open web, 29 Nov 2026"
+    ],
+    "Died": [
+     "U.S., Social Security Death Index, 1935-2014"
+    ]
+   }
   },
   {
    "id": "I29333995824",
@@ -25158,6 +25310,22 @@
    ]
   },
   {
+   "id": "I29338000642",
+   "name": "Fannie Inez Purvis",
+   "surname": "Purvis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000641"
+   ],
+   "children": [
+    "I29338000640"
+   ]
+  },
+  {
    "id": "I29338000365",
    "name": "George Wesley Rabon",
    "surname": "Rabon",
@@ -26722,7 +26890,8 @@
     "I29338000232"
    ],
    "children": [
-    "I29338000244"
+    "I29338000244",
+    "I29338000644"
    ]
   },
   {
@@ -26736,7 +26905,9 @@
    ],
    "father": "I18109010233",
    "mother": "I18109010234",
-   "spouses": [],
+   "spouses": [
+    "I29338000640"
+   ],
    "children": [],
    "sex": "M",
    "birth_date": "5 Mar 1919",
@@ -26749,6 +26920,13 @@
    "death_year": 1991,
    "burial_date": null,
    "burial_place": "Eastern Gate Memorial Gardens, Pensacola, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000640",
+     "date": "21 Aug 1946",
+     "place": "Bay Minette, Baldwin County, Alabama, USA"
+    }
+   ],
    "sources": {
     "Born": [
      "1940 United States Federal Census",
@@ -27239,7 +27417,8 @@
    "spouses": [
     "I29333123629",
     "I29337205254",
-    "I29337205973"
+    "I29337205973",
+    "I29338000634"
    ],
    "children": [
     "I29337205263"
@@ -27269,6 +27448,10 @@
      "spouse": "I29337205973",
      "date": null,
      "place": null
+    },
+    {
+     "spouse": "I29338000634",
+     "withheld": true
     }
    ],
    "sources": {
@@ -27868,7 +28051,8 @@
    "spouses": [
     "I29333994077",
     "I29335160444",
-    "I29335160611"
+    "I29335160611",
+    "I29338000635"
    ],
    "children": [
     "I29335160685"
@@ -27891,13 +28075,17 @@
     },
     {
      "spouse": "I29335160444",
-     "date": "after 1942",
+     "date": "BET 1951 AND 1961",
      "place": null
     },
     {
      "spouse": "I29335160611",
      "date": "1941",
      "place": null
+    },
+    {
+     "spouse": "I29338000635",
+     "withheld": true
     }
    ],
    "sources": {
@@ -28372,7 +28560,7 @@
    "death_place": "Richton, Perry, Mississippi, USA",
    "death_year": 1917,
    "burial_date": "after 27 Sep 1917",
-   "burial_place": "Richton , Perry County, Mississippi",
+   "burial_place": "Burch Cemetery, Richton, Perry County, Mississippi, USA",
    "marriages": [
     {
      "spouse": "I18109010263",
@@ -29233,7 +29421,7 @@
   },
   {
    "id": "I18109010286",
-   "name": "Lloyd Yvonne Sanders",
+   "name": "Lloyd Yvaughn Sanders",
    "surname": "Sanders",
    "living": false,
    "line": "Jehu Barry Sanders",
@@ -29995,7 +30183,7 @@
     {
      "spouse": "I18109010248",
      "date": "19 Feb 1938",
-     "place": "Escambia County, Alabama, USA"
+     "place": "Brewton, Escambia County, Alabama, USA"
     },
     {
      "spouse": "I29333478664",
@@ -30331,7 +30519,7 @@
   },
   {
    "id": "I29338000097",
-   "name": "Stan K Sanders",
+   "name": "Stanley K Sanders",
    "surname": "Sanders",
    "living": true,
    "line": "Jehu Barry Sanders",
@@ -30827,7 +31015,7 @@
    "death_place": "Tuscaloosa, Tuscaloosa County, Alabama, United States of America",
    "death_year": 1958,
    "burial_date": null,
-   "burial_place": "Tuscaloosa Memorial Park, Tuscaloosa, Tuscaloosa County, Alabama, United States of America",
+   "burial_place": "Big Hurricane Cemetery, Brookwood, Tuscaloosa County, Alabama, USA",
    "marriages": [
     {
      "spouse": "I18109010234",
@@ -31393,7 +31581,7 @@
    "marriages": [
     {
      "spouse": "I18109010277",
-     "date": "after 1942",
+     "date": "BET 1951 AND 1961",
      "place": null
     }
    ],
@@ -31720,6 +31908,53 @@
    ],
    "children": [
     "I29338000146"
+   ]
+  },
+  {
+   "id": "I29338000647",
+   "name": "Holden Knox Skeen",
+   "surname": "Skeen",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000645",
+   "mother": "I29338000644",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000646",
+   "name": "Jonathan Porter Skeen",
+   "surname": "Skeen",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338000645",
+   "mother": "I29338000644",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000645",
+   "name": "Jonathan Skeen",
+   "surname": "Skeen",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000644"
+   ],
+   "children": [
+    "I29338000646",
+    "I29338000647"
    ]
   },
   {
@@ -32916,6 +33151,22 @@
      "spouse": "I29334277802",
      "withheld": true
     }
+   ]
+  },
+  {
+   "id": "I29338000637",
+   "name": "Martha Turner",
+   "surname": "Turner",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000636"
+   ],
+   "children": [
+    "I29338000635"
    ]
   },
   {
