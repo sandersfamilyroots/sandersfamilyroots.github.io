@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1204,
-  "family_count": 409,
-  "tree_people_count": 1253,
-  "tree_family_count": 427,
-  "living_count": 561,
+  "people_count": 1218,
+  "family_count": 413,
+  "tree_people_count": 1267,
+  "tree_family_count": 431,
+  "living_count": 570,
   "lines": [
    {
     "key": "jehu",
@@ -120,7 +120,9 @@
    "spouses": [
     "I29338000550"
    ],
-   "children": []
+   "children": [
+    "I29338000632"
+   ]
   },
   {
    "id": "I29338000451",
@@ -485,7 +487,15 @@
    "spouses": [
     "I29338000552"
    ],
-   "children": []
+   "children": [
+    "I29338000622",
+    "I29338000623",
+    "I29338000625",
+    "I29338000627",
+    "I29338000628",
+    "I29338000629",
+    "I29338000631"
+   ]
   },
   {
    "id": "I250164117451",
@@ -4335,6 +4345,18 @@
    ]
   },
   {
+   "id": "I29338000632",
+   "name": "Andrew Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000550",
+   "mother": "I29338000557",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000556",
    "name": "Anne Bridger",
    "surname": "Bridger",
@@ -4349,6 +4371,18 @@
    "children": []
   },
   {
+   "id": "I29338000631",
+   "name": "Anne Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000552",
    "name": "Arthur Bridger",
    "surname": "Bridger",
@@ -4360,7 +4394,15 @@
    "spouses": [
     "I29338000558"
    ],
-   "children": [],
+   "children": [
+    "I29338000622",
+    "I29338000623",
+    "I29338000625",
+    "I29338000627",
+    "I29338000628",
+    "I29338000629",
+    "I29338000631"
+   ],
    "sex": "M",
    "birth_date": null,
    "birth_md": null,
@@ -4388,6 +4430,18 @@
    "lines": [],
    "father": "I29338000507",
    "mother": "I29338000508",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000628",
+   "name": "Edith Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
    "spouses": [],
    "children": []
   },
@@ -4744,7 +4798,9 @@
    "spouses": [
     "I29338000557"
    ],
-   "children": [],
+   "children": [
+    "I29338000632"
+   ],
    "sex": "M",
    "birth_date": null,
    "birth_md": null,
@@ -4762,6 +4818,18 @@
      "withheld": true
     }
    ]
+  },
+  {
+   "id": "I29338000624",
+   "name": "Joseph Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000623",
+   "mother": null,
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29338000537",
@@ -4842,6 +4910,29 @@
    "burial_place": null
   },
   {
+   "id": "I29338000622",
+   "name": "Lawrence Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "2 APR 1672",
+   "death_md": "04-02",
+   "death_place": null,
+   "death_year": 1672,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
    "id": "I29338000500",
    "name": "Martha Bridger",
    "surname": "Bridger",
@@ -4905,7 +4996,9 @@
    "spouses": [
     "I29338000569"
    ],
-   "children": [],
+   "children": [
+    "I29338000633"
+   ],
    "sex": "F",
    "birth_date": null,
    "birth_md": null,
@@ -4925,6 +5018,18 @@
    ]
   },
   {
+   "id": "I29338000627",
+   "name": "Paul Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I250164941008",
    "name": "Rebecca Bridger",
    "surname": "Bridger",
@@ -4939,6 +5044,37 @@
    "children": [
     "I250164760187",
     "I29338000488"
+   ]
+  },
+  {
+   "id": "I29338000629",
+   "name": "Richard Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
+   "spouses": [
+    "I29338000630"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 11 FEB 1679 AND 8 MAY 1680",
+   "death_md": null,
+   "death_place": "Slimbridge, Gloucestershire, England",
+   "death_year": 1679,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000630",
+     "withheld": true
+    }
    ]
   },
   {
@@ -5060,6 +5196,45 @@
    "father": "I29338000506",
    "mother": "I29338000509",
    "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000623",
+   "name": "Samuel Bridger",
+   "surname": "Bridger",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
+   "spouses": [],
+   "children": [
+    "I29338000624"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 1 JAN 1671 AND 24 JUN 1678",
+   "death_md": null,
+   "death_place": "Slimbridge, Gloucestershire, England",
+   "death_year": 1671,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000625",
+   "name": "Sarah Bridger",
+   "surname": "Bridger",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000552",
+   "mother": "I29338000558",
+   "spouses": [
+    "I29338000626"
+   ],
    "children": []
   },
   {
@@ -8656,7 +8831,7 @@
    "marriages": [
     {
      "spouse": "I18109010281",
-     "date": "1864",
+     "date": "ABT 1865",
      "place": null
     }
    ],
@@ -11016,6 +11191,20 @@
    }
   },
   {
+   "id": "I29338000626",
+   "name": "Benedict Hicks",
+   "surname": "Hicks",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000625"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000426",
    "name": "Bob Higbee",
    "surname": "Higbee",
@@ -13170,6 +13359,18 @@
    "children": []
   },
   {
+   "id": "I29338000633",
+   "name": "Bazill Kem",
+   "surname": "Kem",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000569",
+   "mother": "I29338000565",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000569",
    "name": "Samuel Kem",
    "surname": "Kem",
@@ -13181,7 +13382,9 @@
    "spouses": [
     "I29338000565"
    ],
-   "children": []
+   "children": [
+    "I29338000633"
+   ]
   },
   {
    "id": "I29338000252",
@@ -16837,7 +17040,7 @@
   },
   {
    "id": "I29333685479",
-   "name": "Wilbern Gene McFarland",
+   "name": "Wilburn Gene McFarland",
    "surname": "McFarland",
    "living": true,
    "line": "Thomas J. Sanders",
@@ -23761,6 +23964,20 @@
    "burial_place": null
   },
   {
+   "id": "I29338000630",
+   "name": "Elizabeth Philpot",
+   "surname": "Philpot",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000629"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000298",
    "name": "Carrie Lynn Pierce",
    "surname": "Pierce",
@@ -23905,8 +24122,8 @@
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
+   "father": "I29338000620",
+   "mother": "I29338000621",
    "spouses": [
     "I250164941243"
    ],
@@ -23940,6 +24157,45 @@
    "sources": {
     "Born": [
      "Born-1916 Tier C fold, 19 Nov 2026"
+    ]
+   }
+  },
+  {
+   "id": "I29338000620",
+   "name": "Robert Pitt",
+   "surname": "Pitt",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000621"
+   ],
+   "children": [
+    "I250164941258"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BET 6 JUN 1672 AND 9 JAN 1674",
+   "death_md": null,
+   "death_place": "Isle of Wight County, Virginia",
+   "death_year": 1672,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000621",
+     "date": "2 JUN 1629",
+     "place": "All Saints, Bristol, England"
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Will of Robert Pitt, Isle of Wight County, Virginia, Will Book 2, p. 128 (made 6 Jun 1672, proved 9 Jan 1673/4) - manuscript read from the FamilySearch image (DGS 007645159, image 66), Dec 2026"
     ]
    }
   },
@@ -28445,7 +28701,7 @@
    "marriages": [
     {
      "spouse": "I18109010239",
-     "date": "1864",
+     "date": "ABT 1865",
      "place": null
     }
    ],
@@ -32133,6 +32389,45 @@
     "I29338000555",
     "I29338000556"
    ]
+  },
+  {
+   "id": "I29338000621",
+   "name": "Martha Tomlinson",
+   "surname": "Tomlinson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000620"
+   ],
+   "children": [
+    "I250164941258"
+   ],
+   "sex": "F",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 6 JUN 1672",
+   "death_md": null,
+   "death_place": "Isle of Wight County, Virginia",
+   "death_year": 1672,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000620",
+     "date": "2 JUN 1629",
+     "place": "All Saints, Bristol, England"
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Will of Robert Pitt, Isle of Wight County, Virginia, Will Book 2, p. 128 (made 6 Jun 1672, proved 9 Jan 1673/4) - manuscript read from the FamilySearch image (DGS 007645159, image 66), Dec 2026"
+    ]
+   }
   },
   {
    "id": "I29338000300",
