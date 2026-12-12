@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1230,
-  "family_count": 420,
-  "tree_people_count": 1279,
-  "tree_family_count": 438,
-  "living_count": 580,
+  "people_count": 1269,
+  "family_count": 444,
+  "tree_people_count": 1318,
+  "tree_family_count": 462,
+  "living_count": 610,
   "lines": [
    {
     "key": "jehu",
@@ -1037,7 +1037,8 @@
     "I29338000123"
    ],
    "children": [
-    "I29338000117"
+    "I29338000117",
+    "I29338000128"
    ],
    "sex": "M",
    "birth_date": "11 JUL 1892",
@@ -1104,8 +1105,8 @@
    "lines": [
     "Thorough Good Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000122",
+   "mother": "I29338000123",
    "spouses": [
     "I29333121484",
     "I29338000204"
@@ -1147,6 +1148,40 @@
      "Next top-10 fold - individual searches of 17 November 2026 (web + FamilySearch), merges approved 18 November 2026"
     ]
    }
+  },
+  {
+   "id": "I29338000662",
+   "name": "Richard Edward Armstrong",
+   "surname": "Armstrong",
+   "living": false,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000107"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1921",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1921,
+   "death_date": "2010",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 2010,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000107",
+     "date": null,
+     "place": null
+    }
+   ]
   },
   {
    "id": "I29338000177",
@@ -2551,6 +2586,31 @@
    "children": []
   },
   {
+   "id": "I29338000678",
+   "name": "Billy Randolph Bates",
+   "surname": "Bates",
+   "living": false,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000279",
+   "mother": "I29338000356",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "29 Dec 1958",
+   "birth_md": "12-29",
+   "birth_place": null,
+   "birth_year": 1958,
+   "death_date": "18 Jul 2001",
+   "death_md": "07-18",
+   "death_place": null,
+   "death_year": 2001,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
    "id": "I29338000278",
    "name": "Caroline Bates",
    "surname": "Bates",
@@ -2561,19 +2621,27 @@
    ],
    "father": "I29333612145",
    "mother": "I29338000277",
-   "spouses": [],
+   "spouses": [
+    "I29338000675"
+   ],
    "children": [],
    "sex": "F",
-   "birth_date": "ABT 1911",
+   "birth_date": "ABT 1912",
    "birth_md": null,
    "birth_place": null,
-   "birth_year": 1911,
+   "birth_year": 1912,
    "death_date": null,
    "death_md": null,
    "death_place": null,
    "death_year": null,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000675",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29333612145",
@@ -2662,6 +2730,20 @@
    ]
   },
   {
+   "id": "I29338000651",
+   "name": "Herman Bates",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29333612146",
+   "mother": "I29338000088",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000086",
    "name": "J T Bates",
    "surname": "Bates",
@@ -2705,19 +2787,27 @@
    ],
    "father": "I29333612145",
    "mother": "I29338000277",
-   "spouses": [],
+   "spouses": [
+    "I29338000676"
+   ],
    "children": [],
    "sex": "M",
-   "birth_date": "ABT 1917",
-   "birth_md": null,
+   "birth_date": "11 Feb 1917",
+   "birth_md": "02-11",
    "birth_place": null,
    "birth_year": 1917,
-   "death_date": null,
-   "death_md": null,
+   "death_date": "14 Aug 1988",
+   "death_md": "08-14",
    "death_place": null,
-   "death_year": null,
+   "death_year": 1988,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Bethel Baptist Church Cemetery, Seminary, Covington County, Mississippi, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000676",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29333653036",
@@ -2934,7 +3024,7 @@
   },
   {
    "id": "I29333653037",
-   "name": "Lulu M Bates",
+   "name": "Lula Mae Bates",
    "surname": "Bates",
    "living": true,
    "line": "Lucy Ophelia Sanders",
@@ -2957,7 +3047,9 @@
    ],
    "father": "I29333612143",
    "mother": "I29337433263",
-   "spouses": [],
+   "spouses": [
+    "I29338000681"
+   ],
    "children": [],
    "sex": "F",
    "birth_date": "8 Apr 1928",
@@ -2970,6 +3062,12 @@
    "death_year": 2009,
    "burial_date": null,
    "burial_place": "Wolf River Cemetery, Gulfport, Harrison County, Mississippi, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000681",
+     "withheld": true
+    }
+   ],
    "sources": {
     "Born": [
      "Bates children session, FamilySearch (signed-in) + open web, 15 Nov 2026"
@@ -3087,6 +3185,20 @@
    }
   },
   {
+   "id": "I29338000652",
+   "name": "Norma Jeane Bates",
+   "surname": "Bates",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29333612146",
+   "mother": "I29338000088",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000041",
    "name": "Otha L. Bates",
    "surname": "Bates",
@@ -3197,7 +3309,8 @@
    "mother": "I18109010287",
    "spouses": [
     "I29337433263",
-    "I252465971465"
+    "I252465971465",
+    "I29338000648"
    ],
    "children": [
     "I29337433269",
@@ -3228,6 +3341,11 @@
      "spouse": "I252465971465",
      "date": "23 Feb 1946",
      "place": "Hancock County, Mississippi, USA"
+    },
+    {
+     "spouse": "I29338000648",
+     "date": "1 May 1944",
+     "place": "Harrison County, Mississippi, USA"
     }
    ],
    "sources": {
@@ -3315,7 +3433,7 @@
    "death_place": "Long Beach, Harrison, Mississippi",
    "death_year": 2010,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Biloxi National Cemetery, Biloxi, Harrison County, Mississippi, USA",
    "sources": {
     "Born": [
      "U.S., Social Security Death Index, 1935-2014"
@@ -3337,19 +3455,30 @@
    ],
    "father": "I29333612145",
    "mother": "I29338000277",
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "I29338000677"
+   ],
+   "children": [
+    "I29338000679",
+    "I29338000680"
+   ],
    "sex": "F",
-   "birth_date": "ABT 1919",
-   "birth_md": null,
-   "birth_place": null,
+   "birth_date": "3 May 1919",
+   "birth_md": "05-03",
+   "birth_place": "Richton, Perry County, Mississippi, USA",
    "birth_year": 1919,
-   "death_date": null,
-   "death_md": null,
+   "death_date": "4 Apr 1995",
+   "death_md": "04-04",
    "death_place": null,
-   "death_year": null,
+   "death_year": 1995,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Bethel Baptist Church Cemetery, Seminary, Covington County, Mississippi, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000677",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29338000449",
@@ -3420,7 +3549,8 @@
     "I29338000356"
    ],
    "children": [
-    "I29338000357"
+    "I29338000357",
+    "I29338000678"
    ],
    "sex": "M",
    "birth_date": "12 DEC 1913",
@@ -3625,6 +3755,8 @@
    ],
    "children": [
     "I29338000089",
+    "I29338000651",
+    "I29338000652",
     "I29338000086"
    ],
    "sex": "M",
@@ -3705,6 +3837,22 @@
    "mother": "I29338000370",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000655",
+   "name": "Andrew Bennett",
+   "surname": "Bennett",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000656"
+   ],
+   "children": [
+    "I252465971465"
+   ]
   },
   {
    "id": "I29338000459",
@@ -5456,6 +5604,22 @@
    }
   },
   {
+   "id": "I29338000663",
+   "name": "James Eddie Brown",
+   "surname": "Brown",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971460"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000024",
    "name": "Jim M. Brown",
    "surname": "Brown",
@@ -5947,6 +6111,22 @@
    }
   },
   {
+   "id": "I29338000667",
+   "name": "Charlotte Irene Cain",
+   "surname": "Cain",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000130"
+   ],
+   "children": []
+  },
+  {
    "id": "I29333145314",
    "name": "Daniel Cain",
    "surname": "Cain",
@@ -6420,6 +6600,22 @@
    ]
   },
   {
+   "id": "I29338000660",
+   "name": "Delphine Clark",
+   "surname": "Clark",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000659"
+   ],
+   "children": [
+    "I29338000088"
+   ]
+  },
+  {
    "id": "I29338000206",
    "name": "Arsand Clifton",
    "surname": "Clifton",
@@ -6558,6 +6754,22 @@
    "mother": null,
    "spouses": [
     "I29338000166"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000675",
+   "name": "James E. Cook",
+   "surname": "Cook",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000278"
    ],
    "children": []
   },
@@ -9862,6 +10074,40 @@
    "children": []
   },
   {
+   "id": "I29338000661",
+   "name": "Marie Goodin",
+   "surname": "Goodin",
+   "living": false,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000106"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "abt 1929",
+   "birth_md": null,
+   "birth_place": "Valdosta, Georgia, USA",
+   "birth_year": 1929,
+   "death_date": "17 Jan 2014",
+   "death_md": "01-17",
+   "death_place": "Jacksonville, Duval, Florida, USA",
+   "death_year": 2014,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000106",
+     "date": null,
+     "place": null
+    }
+   ]
+  },
+  {
    "id": "I29338000474",
    "name": "Mark L Goodman",
    "surname": "Goodman",
@@ -10508,7 +10754,8 @@
     "I29338000122"
    ],
    "children": [
-    "I29338000117"
+    "I29338000117",
+    "I29338000128"
    ],
    "sex": "F",
    "birth_date": "5 SEP 1898",
@@ -11496,7 +11743,7 @@
    "marriages": [
     {
      "spouse": "I29335667183",
-     "date": "1 Aug 1903",
+     "date": "1 Apr 1903",
      "place": null
     }
    ],
@@ -11819,8 +12066,8 @@
    "lines": [
     "Lucy Ophelia Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000657",
+   "mother": "I29338000658",
    "spouses": [
     "I29333612146"
    ],
@@ -11850,6 +12097,22 @@
      "Lucy Ophelia Sanders Bates research - signed-in FamilySearch session and open web, 15 Nov 2026"
     ]
    }
+  },
+  {
+   "id": "I29338000657",
+   "name": "Richard Hudson",
+   "surname": "Hudson",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000658"
+   ],
+   "children": [
+    "I29338000026"
+   ]
   },
   {
    "id": "I252465971474",
@@ -12198,7 +12461,7 @@
    "marriages": [
     {
      "spouse": "I29338000111",
-     "date": "1935",
+     "date": "18 Mar 1935",
      "place": "Duval County, Florida, USA"
     }
    ]
@@ -13617,6 +13880,69 @@
    "children": []
   },
   {
+   "id": "I29338000680",
+   "name": "Carl Knotts",
+   "surname": "Knotts",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000677",
+   "mother": "I29338000281",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000679",
+   "name": "Doris Knotts",
+   "surname": "Knotts",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000677",
+   "mother": "I29338000281",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000676",
+   "name": "Hattie Knotts",
+   "surname": "Knotts",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000280"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000677",
+   "name": "Julius W. Knotts",
+   "surname": "Knotts",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000281"
+   ],
+   "children": [
+    "I29338000679",
+    "I29338000680"
+   ]
+  },
+  {
    "id": "I29338000384",
    "name": "Marcella V. Krosch",
    "surname": "Krosch",
@@ -13660,6 +13986,22 @@
      "Obituary - Marcella V. (Krosch) Jacobsen, Freeborn County newspaper, 27 Jul 2016"
     ]
    }
+  },
+  {
+   "id": "I29338000681",
+   "name": "Horace Lee Ladner",
+   "surname": "Ladner",
+   "living": true,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000039"
+   ],
+   "children": []
   },
   {
    "id": "I29333576670",
@@ -17094,6 +17436,31 @@
    ]
   },
   {
+   "id": "I29338000687",
+   "name": "Willard McFarland",
+   "surname": "McFarland",
+   "living": false,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": "I29333582388",
+   "mother": "I29333256640",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "23 Oct 1926",
+   "birth_md": "10-23",
+   "birth_place": "Pensacola, Escambia County, Florida, USA",
+   "birth_year": 1926,
+   "death_date": "1 Jul 1927",
+   "death_md": "07-01",
+   "death_place": "Pensacola, Escambia County, Florida, USA",
+   "death_year": 1927,
+   "burial_date": "3 Jul 1927",
+   "burial_place": null
+  },
+  {
    "id": "I29338000001",
    "name": "William J McFarland",
    "surname": "McFarland",
@@ -17158,7 +17525,8 @@
     "I29333685476",
     "I29333685477",
     "I29333685479",
-    "I29333685478"
+    "I29333685478",
+    "I29338000687"
    ],
    "sex": "M",
    "birth_date": "17 Sep 1903",
@@ -17295,6 +17663,22 @@
    ]
   },
   {
+   "id": "I29338000669",
+   "name": "Ozell McHenry",
+   "surname": "McHenry",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000668"
+   ],
+   "children": [
+    "I29338000118"
+   ]
+  },
+  {
    "id": "I29333256638",
    "name": "Emma McKenzie",
    "surname": "McKenzie",
@@ -17408,6 +17792,25 @@
    "mother": "I29333412911",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000682",
+   "name": "Linda Nell McMurray",
+   "surname": "McMurray",
+   "living": true,
+   "line": "George Lionel Sanders",
+   "lines": [
+    "George Lionel Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000197"
+   ],
+   "children": [
+    "I29338000683",
+    "I29338000684"
+   ]
   },
   {
    "id": "I29333964476",
@@ -21230,6 +21633,22 @@
    }
   },
   {
+   "id": "I29338000685",
+   "name": "Ossie Victor Morris",
+   "surname": "Morris",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333412908"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000211",
    "name": "Cora C. Morse",
    "surname": "Morse",
@@ -21405,6 +21824,22 @@
      "spouse": "I29338000250",
      "withheld": true
     }
+   ]
+  },
+  {
+   "id": "I29338000658",
+   "name": "Mary Jane Napier",
+   "surname": "Napier",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000657"
+   ],
+   "children": [
+    "I29338000026"
    ]
   },
   {
@@ -21763,9 +22198,9 @@
   },
   {
    "id": "I252465971488",
-   "name": "Buddy Nobles",
+   "name": "Bruce Steve Nobles",
    "surname": "Nobles",
-   "living": true,
+   "living": false,
    "line": "Thorough Good Sanders",
    "lines": [
     "Thorough Good Sanders"
@@ -21773,9 +22208,31 @@
    "father": "I29333121715",
    "mother": "I29333121665",
    "spouses": [
-    "I252465971489"
+    "I252465971489",
+    "I29338000672"
    ],
-   "children": []
+   "children": [],
+   "sex": "M",
+   "birth_date": "18 Sep 1946",
+   "birth_md": "09-18",
+   "birth_place": "Florida, USA",
+   "birth_year": 1946,
+   "death_date": "24 Jul 2010",
+   "death_md": "07-24",
+   "death_place": "Pensacola, Escambia County, Florida, USA",
+   "death_year": 2010,
+   "burial_date": null,
+   "burial_place": "Roberts Cemetery, Pensacola, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I252465971489",
+     "withheld": true
+    },
+    {
+     "spouse": "I29338000672",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I18109010248",
@@ -21832,22 +22289,6 @@
      "Find a Grave Index (FamilySearch collection 2221801)"
     ]
    }
-  },
-  {
-   "id": "I252465971482",
-   "name": "Elaine Nobles",
-   "surname": "Nobles",
-   "living": true,
-   "line": "Thorough Good Sanders",
-   "lines": [
-    "Thorough Good Sanders"
-   ],
-   "father": "I29333121715",
-   "mother": "I29333121665",
-   "spouses": [
-    "I252465971483"
-   ],
-   "children": []
   },
   {
    "id": "I252465971481",
@@ -22022,6 +22463,23 @@
    }
   },
   {
+   "id": "I252465971482",
+   "name": "Marjorie Elaine Nobles",
+   "surname": "Nobles",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": "I29333121715",
+   "mother": "I29333121665",
+   "spouses": [
+    "I252465971483",
+    "I29338000673"
+   ],
+   "children": []
+  },
+  {
    "id": "I29333477267",
    "name": "Marjorie Nobles",
    "surname": "Nobles",
@@ -22060,17 +22518,17 @@
    "birth_md": "03-28",
    "birth_place": "Pensacola, Escambia County, Florida, USA",
    "birth_year": 1916,
-   "death_date": "4-2-1985",
-   "death_md": null,
+   "death_date": "2 Apr 1985",
+   "death_md": "04-02",
    "death_place": "Pensacola, Escambia County, Florida, USA",
    "death_year": 1985,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Roberts Cemetery, Pensacola, Escambia County, Florida, USA",
    "marriages": [
     {
      "spouse": "I29333121497",
-     "date": null,
-     "place": null
+     "date": "23 Nov 1935",
+     "place": "Pensacola, Escambia County, Florida, USA"
     }
    ],
    "sources": {
@@ -22094,6 +22552,34 @@
    ],
    "father": "I29333121715",
    "mother": "I29333121665",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000684",
+   "name": "Charles Ralph Norris",
+   "surname": "Norris",
+   "living": true,
+   "line": "George Lionel Sanders",
+   "lines": [
+    "George Lionel Sanders"
+   ],
+   "father": "I29338000197",
+   "mother": "I29338000682",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000683",
+   "name": "Doniver Lynn Norris",
+   "surname": "Norris",
+   "living": true,
+   "line": "George Lionel Sanders",
+   "lines": [
+    "George Lionel Sanders"
+   ],
+   "father": "I29338000197",
+   "mother": "I29338000682",
    "spouses": [],
    "children": []
   },
@@ -22281,12 +22767,17 @@
    ],
    "father": "I29338000085",
    "mother": "I29335655044",
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "I29338000682"
+   ],
+   "children": [
+    "I29338000683",
+    "I29338000684"
+   ],
    "sex": "M",
    "birth_date": "28 Jun 1934",
    "birth_md": "06-28",
-   "birth_place": null,
+   "birth_place": "Stone County, Mississippi, USA",
    "birth_year": 1934,
    "death_date": "9 Apr 1998",
    "death_md": "04-09",
@@ -22294,6 +22785,12 @@
    "death_year": 1998,
    "burial_date": null,
    "burial_place": "Moselle Memorial Gardens, Moselle, Jones County, Mississippi",
+   "marriages": [
+    {
+     "spouse": "I29338000682",
+     "withheld": true
+    }
+   ],
    "sources": {
     "Born": [
      "George Lionel Sanders line top-10 fold - individual searches of 17 November 2026 (web + FamilySearch)",
@@ -22557,7 +23054,8 @@
     "I29333412909",
     "I29333412910",
     "I29333412911",
-    "I29338000452"
+    "I29338000452",
+    "I29338000686"
    ],
    "sex": "F",
    "birth_date": "01 Jan 1914",
@@ -23600,7 +24098,7 @@
     },
     {
      "spouse": "I29338000180",
-     "date": "1 Aug 1903",
+     "date": "1 Apr 1903",
      "place": null
     }
    ],
@@ -23960,6 +24458,40 @@
    "children": []
   },
   {
+   "id": "I29338000648",
+   "name": "Mary Perronne",
+   "surname": "Perronne",
+   "living": false,
+   "line": "Lucy Ophelia Sanders",
+   "lines": [
+    "Lucy Ophelia Sanders"
+   ],
+   "father": "I29338000649",
+   "mother": "I29338000650",
+   "spouses": [
+    "I29333612143"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1915",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1915,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29333612143",
+     "date": "1 May 1944",
+     "place": "Harrison County, Mississippi, USA"
+    }
+   ]
+  },
+  {
    "id": "I29338000364",
    "name": "Kymble Perryman",
    "surname": "Perryman",
@@ -23977,6 +24509,22 @@
      "name": "Angie McFarland",
      "date": "23 Nov 2026"
     }
+   ]
+  },
+  {
+   "id": "I29338000656",
+   "name": "Lucretia Peterson",
+   "surname": "Peterson",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000655"
+   ],
+   "children": [
+    "I252465971465"
    ]
   },
   {
@@ -24680,7 +25228,7 @@
     },
     {
      "spouse": "I29338000268",
-     "date": "1935",
+     "date": "18 Mar 1935",
      "place": "Duval County, Florida, USA"
     },
     {
@@ -25408,7 +25956,7 @@
    "death_place": "Pensacola, Escambia, Florida, USA",
    "death_year": 2009,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Bayview Memorial Park, Pensacola, Escambia County, Florida, USA",
    "marriages": [
     {
      "spouse": "I29333121539",
@@ -25429,6 +25977,22 @@
      "Social Security Death Index - Margaret R Sanders (1920-2009)"
     ]
    }
+  },
+  {
+   "id": "I29338000671",
+   "name": "Michael Eugene Redden",
+   "surname": "Redden",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000121"
+   ],
+   "children": []
   },
   {
    "id": "I29338000065",
@@ -26742,7 +27306,8 @@
     "I29333412909",
     "I29333412910",
     "I29333412911",
-    "I29338000452"
+    "I29338000452",
+    "I29338000686"
    ],
    "sex": "M",
    "birth_date": "19 March 1904",
@@ -26973,7 +27538,10 @@
    ],
    "father": "I250159783908",
    "mother": "I29338000119",
-   "spouses": [],
+   "spouses": [
+    "I29338000670",
+    "I29338000671"
+   ],
    "children": []
   },
   {
@@ -27008,8 +27576,8 @@
    "marriages": [
     {
      "spouse": "I252465971480",
-     "date": null,
-     "place": null
+     "date": "12 Dec 1970",
+     "place": "Livingston, Sumter County, Alabama, USA"
     }
    ],
    "sources": {
@@ -27081,7 +27649,9 @@
    ],
    "father": "I29333121470",
    "mother": "I29338000104",
-   "spouses": [],
+   "spouses": [
+    "I29338000662"
+   ],
    "children": [],
    "sex": "F",
    "birth_date": "29 Nov 1934",
@@ -27090,10 +27660,17 @@
    "birth_year": 1934,
    "death_date": "8 Apr 2004",
    "death_md": "04-08",
-   "death_place": null,
+   "death_place": "Jacksonville, Duval, Florida, USA",
    "death_year": 2004,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Holly Hill Memorial Park, Middleburg, Clay County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000662",
+     "date": null,
+     "place": null
+    }
+   ]
   },
   {
    "id": "I29338000100",
@@ -27602,7 +28179,8 @@
    "father": "I29333121484",
    "mother": "I29338000128",
    "spouses": [
-    "I29338000134"
+    "I29338000134",
+    "I29338000667"
    ],
    "children": []
   },
@@ -27684,7 +28262,7 @@
   },
   {
    "id": "I29338000113",
-   "name": "Don C Sanders",
+   "name": "Don Carlos Sanders",
    "surname": "Sanders",
    "living": true,
    "line": "Thorough Good Sanders",
@@ -28329,7 +28907,7 @@
    "sex": "M",
    "birth_date": "7 JAN 1922",
    "birth_md": "01-07",
-   "birth_place": null,
+   "birth_place": "Ellisville, Jones County, Mississippi, USA",
    "birth_year": 1922,
    "death_date": "7 APR 2012",
    "death_md": "04-07",
@@ -28370,7 +28948,7 @@
    "sex": "M",
    "birth_date": "24 Apr 1918",
    "birth_md": "04-24",
-   "birth_place": "Escambia, Florida, USA",
+   "birth_place": "Gull Point, Escambia County, Florida, USA",
    "birth_year": 1918,
    "death_date": "2 Sep 1979",
    "death_md": "09-02",
@@ -28939,15 +29517,34 @@
    "id": "I252465971463",
    "name": "Joseph S. Sanders",
    "surname": "Sanders",
-   "living": true,
+   "living": false,
    "line": "Thorough Good Sanders",
    "lines": [
     "Thorough Good Sanders"
    ],
    "father": "I29333121497",
    "mother": "I29333122618",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000664"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1940",
+   "birth_md": null,
+   "birth_place": "Pensacola, Escambia County, Florida, USA",
+   "birth_year": 1940,
+   "death_date": "6 Dec 2020",
+   "death_md": "12-06",
+   "death_place": "Jonesboro, Jackson County, Louisiana, USA",
+   "death_year": 2020,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000664",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29333121497",
@@ -28974,19 +29571,19 @@
    "sex": "M",
    "birth_date": "7 Nov 1913",
    "birth_md": "11-07",
-   "birth_place": "Florida",
+   "birth_place": "Gull Point, Escambia County, Florida, USA",
    "birth_year": 1913,
    "death_date": "27 Oct 1989",
    "death_md": "10-27",
    "death_place": "Pensacola, Escambia, Florida, USA",
    "death_year": 1989,
    "burial_date": null,
-   "burial_place": "Pensacola, Escambia County, Florida",
+   "burial_place": "Roberts Cemetery, Pensacola, Escambia County, Florida",
    "marriages": [
     {
      "spouse": "I29333122618",
-     "date": null,
-     "place": null
+     "date": "23 Nov 1935",
+     "place": "Pensacola, Escambia County, Florida, USA"
     }
    ],
    "sources": {
@@ -29251,11 +29848,11 @@
    "sex": "M",
    "birth_date": "10 Nov 1946",
    "birth_md": "11-10",
-   "birth_place": "Florida, USA",
+   "birth_place": "Pensacola, Escambia County, Florida, USA",
    "birth_year": 1946,
    "death_date": "4 Sep 1986",
    "death_md": "09-04",
-   "death_place": null,
+   "death_place": "Daphne, Baldwin County, Alabama, USA",
    "death_year": 1986,
    "burial_date": null,
    "burial_place": "Memory Gardens of Fairhope, Fairhope, Baldwin, Alabama, USA",
@@ -29420,6 +30017,22 @@
    "children": []
   },
   {
+   "id": "I29338000665",
+   "name": "Linda Jean Sanders",
+   "surname": "Sanders",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971462"
+   ],
+   "children": []
+  },
+  {
    "id": "I18109010286",
    "name": "Lloyd Yvaughn Sanders",
    "surname": "Sanders",
@@ -29472,6 +30085,20 @@
      "Family group sheet shared by Katelyn Martorana · 22 Nov 2026"
     ]
    }
+  },
+  {
+   "id": "I29338000686",
+   "name": "Louise Sanders",
+   "surname": "Sanders",
+   "living": true,
+   "line": "Thomas J. Sanders",
+   "lines": [
+    "Thomas J. Sanders"
+   ],
+   "father": "I29333256639",
+   "mother": "I29333582094",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I18109010287",
@@ -29765,7 +30392,8 @@
     "I29333685476",
     "I29333685477",
     "I29333685479",
-    "I29333685478"
+    "I29333685478",
+    "I29338000687"
    ],
    "sex": "F",
    "birth_date": "27 Oct 1906",
@@ -29809,7 +30437,7 @@
   },
   {
    "id": "I252465971460",
-   "name": "Miriam G. Sanders",
+   "name": "Miriam Genevieve Sanders",
    "surname": "Sanders",
    "living": false,
    "line": "Thorough Good Sanders",
@@ -29818,19 +30446,27 @@
    ],
    "father": "I29333121497",
    "mother": "I29333122618",
-   "spouses": [],
+   "spouses": [
+    "I29338000663"
+   ],
    "children": [],
    "sex": "F",
-   "birth_date": "1936",
-   "birth_md": null,
-   "birth_place": null,
+   "birth_date": "9 Nov 1936",
+   "birth_md": "11-09",
+   "birth_place": "Pensacola, Escambia County, Florida, USA",
    "birth_year": 1936,
-   "death_date": "2016",
-   "death_md": null,
-   "death_place": null,
+   "death_date": "18 Oct 2016",
+   "death_md": "10-18",
+   "death_place": "Pensacola, Escambia County, Florida, USA",
    "death_year": 2016,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Roberts Cemetery, Pensacola, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000663",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29334833761",
@@ -30065,10 +30701,10 @@
    "spouses": [],
    "children": [],
    "sex": "M",
-   "birth_date": "abt 1945",
-   "birth_md": null,
-   "birth_place": "Florida, USA",
-   "birth_year": 1945,
+   "birth_date": "4 Dec 1944",
+   "birth_md": "12-04",
+   "birth_place": "Jacksonville, Duval, Florida, USA",
+   "birth_year": 1944,
    "death_date": "Jan 2024",
    "death_md": null,
    "death_place": "Jacksonville, Duval, Florida, USA",
@@ -30230,19 +30866,32 @@
    ],
    "father": "I29333121497",
    "mother": "I29333122618",
-   "spouses": [],
+   "spouses": [
+    "I29338000665",
+    "I29338000666"
+   ],
    "children": [],
    "sex": "M",
-   "birth_date": "1947",
-   "birth_md": null,
-   "birth_place": null,
+   "birth_date": "16 Nov 1947",
+   "birth_md": "11-16",
+   "birth_place": "Florida, USA",
    "birth_year": 1947,
-   "death_date": "1993",
-   "death_md": null,
-   "death_place": null,
+   "death_date": "2 Aug 1993",
+   "death_md": "08-02",
+   "death_place": "Santa Rosa County, Florida, USA",
    "death_year": 1993,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Pensacola, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000665",
+     "withheld": true
+    },
+    {
+     "spouse": "I29338000666",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29333121470",
@@ -30268,7 +30917,7 @@
    "sex": "M",
    "birth_date": "13 Feb 1907",
    "birth_md": "02-13",
-   "birth_place": "Florida, USA",
+   "birth_place": "Bellview, Escambia County, Florida, USA",
    "birth_year": 1907,
    "death_date": "8 Feb 1974",
    "death_md": "02-08",
@@ -30803,7 +31452,9 @@
    ],
    "father": "I29333256639",
    "mother": "I29333582094",
-   "spouses": [],
+   "spouses": [
+    "I29338000685"
+   ],
    "children": [],
    "sex": "F",
    "birth_date": "9 Mar 1924",
@@ -30816,6 +31467,12 @@
    "death_year": 2014,
    "burial_date": null,
    "burial_place": "Hamilton Baptist Church Cemetery, Gateswood, Baldwin, Alabama, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000685",
+     "withheld": true
+    }
+   ],
    "sources": {
     "Born": [
      "1940 United States Federal Census",
@@ -30852,7 +31509,7 @@
    "death_place": null,
    "death_year": 2000,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Greenlawn Cemetery, Jacksonville, Duval, Florida, USA"
   },
   {
    "id": "I18109010274",
@@ -31179,7 +31836,7 @@
    "death_place": "Jacksonville, Duval, Florida, USA",
    "death_year": 2002,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Riverside Memorial Park, Jacksonville, Duval, Florida, USA"
   },
   {
    "id": "I29338000106",
@@ -31192,7 +31849,9 @@
    ],
    "father": "I29333121470",
    "mother": "I29338000104",
-   "spouses": [],
+   "spouses": [
+    "I29338000661"
+   ],
    "children": [],
    "sex": "M",
    "birth_date": "14 Mar 1931",
@@ -31204,7 +31863,14 @@
    "death_place": null,
    "death_year": 2003,
    "burial_date": null,
-   "burial_place": "Mandarin Cemetery, Jacksonville, Duval, Florida, USA"
+   "burial_place": "Mandarin Cemetery, Jacksonville, Duval, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000661",
+     "date": null,
+     "place": null
+    }
+   ]
   },
   {
    "id": "I18109010216",
@@ -31859,6 +32525,22 @@
    }
   },
   {
+   "id": "I29338000672",
+   "name": "Judy Ann Simerly",
+   "surname": "Simerly",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971488"
+   ],
+   "children": []
+  },
+  {
    "id": "I18109010299",
    "name": "Louisa Simmons",
    "surname": "Simmons",
@@ -32004,7 +32686,8 @@
     "I29338000279"
    ],
    "children": [
-    "I29338000357"
+    "I29338000357",
+    "I29338000678"
    ],
    "sex": "F",
    "birth_date": "31 AUG 1922",
@@ -32210,13 +32893,17 @@
    "lines": [
     "Lucy Ophelia Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000659",
+   "mother": "I29338000660",
    "spouses": [
-    "I29333612146"
+    "I29333612146",
+    "I29338000653"
    ],
    "children": [
-    "I29338000089"
+    "I29338000089",
+    "I29338000651",
+    "I29338000652",
+    "I29338000654"
    ],
    "sex": "F",
    "birth_date": "26 FEB 1912",
@@ -32234,7 +32921,28 @@
      "spouse": "I29333612146",
      "date": "11 JAN 1938",
      "place": "Covington County, Mississippi, USA"
+    },
+    {
+     "spouse": "I29338000653",
+     "date": "14 Sep 1929",
+     "place": "Covington County, Mississippi, USA"
     }
+   ]
+  },
+  {
+   "id": "I29338000659",
+   "name": "Edward M Stevison",
+   "surname": "Stevison",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000660"
+   ],
+   "children": [
+    "I29338000088"
    ]
   },
   {
@@ -32378,8 +33086,8 @@
    "lines": [
     "Thorough Good Sanders"
    ],
-   "father": "I29338000124",
-   "mother": "I29338000125",
+   "father": "I29338000668",
+   "mother": "I29338000669",
    "spouses": [
     "I29333121520",
     "I29338000199",
@@ -32471,6 +33179,22 @@
      "Next top-10 fold - individual searches of 17 November 2026 (web + FamilySearch), merges approved 18 November 2026"
     ]
    }
+  },
+  {
+   "id": "I29338000668",
+   "name": "Frank Strickland",
+   "surname": "Strickland",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000669"
+   ],
+   "children": [
+    "I29338000118"
+   ]
   },
   {
    "id": "I29338000126",
@@ -32624,6 +33348,127 @@
     "I29338000555",
     "I29338000556"
    ]
+  },
+  {
+   "id": "I29338000664",
+   "name": "Sandra A. Thayer",
+   "surname": "Thayer",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971463"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000650",
+   "name": "Bessie Thomas",
+   "surname": "Thomas",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000649"
+   ],
+   "children": [
+    "I29338000648"
+   ]
+  },
+  {
+   "id": "I29338000649",
+   "name": "William Thomas",
+   "surname": "Thomas",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000650"
+   ],
+   "children": [
+    "I29338000648"
+   ]
+  },
+  {
+   "id": "I29338000666",
+   "name": "Marsha Janine Thomason",
+   "surname": "Thomason",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971462"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000653",
+   "name": "John Willis Thompson",
+   "surname": "Thompson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000088"
+   ],
+   "children": [
+    "I29338000654"
+   ],
+   "sex": "M",
+   "birth_date": "1901",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1901,
+   "death_date": "1937",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1937,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000088",
+     "date": "14 Sep 1929",
+     "place": "Covington County, Mississippi, USA"
+    }
+   ]
+  },
+  {
+   "id": "I29338000654",
+   "name": "Luther Thompson",
+   "surname": "Thompson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000653",
+   "mother": "I29338000088",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1931",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1931,
+   "death_date": "2013",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 2013,
+   "burial_date": null,
+   "burial_place": null
   },
   {
    "id": "I29338000621",
@@ -33341,6 +34186,22 @@
    "children": [
     "I29338000148"
    ]
+  },
+  {
+   "id": "I29338000670",
+   "name": "Michael Earl Vidrine",
+   "surname": "Vidrine",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000121"
+   ],
+   "children": []
   },
   {
    "id": "I29338000334",
@@ -34159,8 +35020,8 @@
    "marriages": [
     {
      "spouse": "I252465971479",
-     "date": null,
-     "place": null
+     "date": "12 Dec 1970",
+     "place": "Livingston, Sumter County, Alabama, USA"
     },
     {
      "spouse": "I29338000492",
@@ -34748,8 +35609,8 @@
    "lines": [
     "Lucy Ophelia Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000655",
+   "mother": "I29338000656",
    "spouses": [
     "I29333612143"
    ],
@@ -34856,6 +35717,22 @@
    "father": "I29338000079",
    "mother": "I29333685477",
    "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000673",
+   "name": "Marvin Hudson Wyatt",
+   "surname": "Wyatt",
+   "living": true,
+   "line": "Thorough Good Sanders",
+   "lines": [
+    "Thorough Good Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I252465971482"
+   ],
    "children": []
   }
  ]
