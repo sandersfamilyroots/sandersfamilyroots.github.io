@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1361,
-  "family_count": 493,
-  "tree_people_count": 1410,
-  "tree_family_count": 511,
-  "living_count": 694,
+  "people_count": 1478,
+  "family_count": 533,
+  "tree_people_count": 1533,
+  "tree_family_count": 554,
+  "living_count": 723,
   "lines": [
    {
     "key": "jehu",
@@ -89,6 +89,20 @@
    "children": []
   },
   {
+   "id": "I29338000888",
+   "name": "Charlotte",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000879"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000608",
    "name": "Clara A.",
    "surname": "",
@@ -123,6 +137,45 @@
      "place": null
     }
    ]
+  },
+  {
+   "id": "I29338000895",
+   "name": "Eileen E.",
+   "surname": "",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000894"
+   ],
+   "children": [
+    "I29338000896"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1923",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1923,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000894",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1950 U.S. Census, Kearney, Buffalo County, Nebraska - Warren E. Paine household"
+    ]
+   }
   },
   {
    "id": "I29338000557",
@@ -610,6 +663,22 @@
    "children": []
   },
   {
+   "id": "I29338000858",
+   "name": "Sabra",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000857"
+   ],
+   "children": [
+    "I29338000856"
+   ]
+  },
+  {
    "id": "I29333612147",
    "name": "sarah",
    "surname": "",
@@ -741,52 +810,6 @@
    "sources": {
     "Died": [
      "North America, Family Histories, 1500-2000"
-    ]
-   }
-  },
-  {
-   "id": "I29338000594",
-   "name": "Susannah",
-   "surname": "",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": null,
-   "mother": null,
-   "spouses": [
-    "I29338000593"
-   ],
-   "children": [
-    "I29338000595",
-    "I29338000596",
-    "I18109010228",
-    "I29338000597",
-    "I29338000598",
-    "I29338000599",
-    "I29338000600",
-    "I29338000601"
-   ],
-   "sex": "F",
-   "birth_date": "ABT 1809",
-   "birth_md": null,
-   "birth_place": "Ohio, USA",
-   "birth_year": 1809,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
-   "burial_date": null,
-   "burial_place": null,
-   "marriages": [
-    {
-     "spouse": "I29338000593",
-     "date": null,
-     "place": null
-    }
-   ],
-   "sources": {
-    "Born": [
-     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
     ]
    }
   },
@@ -1842,6 +1865,46 @@
    ]
   },
   {
+   "id": "I29338000796",
+   "name": "George Backus",
+   "surname": "Backus",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000597"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "JUL 1845",
+   "birth_md": null,
+   "birth_place": "Illinois, USA",
+   "birth_year": 1845,
+   "death_date": "3 DEC 1928",
+   "death_md": "12-03",
+   "death_place": "Modesto, Stanislaus County, California, USA",
+   "death_year": 1928,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000597",
+     "date": "ABT 1899",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Wakefield Township, Dixon County, Nebraska - Geo Bachus, 55, b. Jul 1845 Illinois, household: wife Racheal A. Bachus, 48, b. Jun 1852 Indiana, married 1 year, 0 children, both her parents born in Ohio (FamilySearch, ARK 1:1:M3YG-7P7, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "GenealogyBank Obituaries - George Backus, died 3 Dec 1928, age 83; obituary in the Modesto Bee, 5 Dec 1928, naming his wife Mrs Rachael A. Backus (FamilySearch, ARK 1:1:Q5Q5-53G1, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I29338000538",
    "name": "Richard Baker",
    "surname": "Baker",
@@ -1882,6 +1945,106 @@
     "I252465971480"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000875",
+   "name": "Isaac Hart Barcus",
+   "surname": "Barcus",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000869"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000790",
+   "name": "Don L. Bare",
+   "surname": "Bare",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000787",
+   "mother": "I29338000782",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1889",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1889,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Spirit Lake, Dickinson County, Iowa - Elmer A. Bare household: wife Emma M. Bare, b. Mar 1867, Iowa, married 12 years, one child living; son Don L. Bare, 11 (FamilySearch, ARK 1:1:M9K6-VZW, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000787",
+   "name": "Elmer A. Bare",
+   "surname": "Bare",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000788",
+   "mother": "I29338000789",
+   "spouses": [
+    "I29338000782"
+   ],
+   "children": [
+    "I29338000790"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1863",
+   "birth_md": null,
+   "birth_place": "Marion County, Iowa, USA",
+   "birth_year": 1863,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000782",
+     "date": "1 MAR 1888",
+     "place": "Ackworth, Warren County, Iowa, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Iowa, County Marriages, 1838-1934 - Elmer A. Bare and Emma M. Moon, married 1 Mar 1888, Ackworth, Warren County, Iowa; record names her parents as George H. Moon and Susannah B. Osburn and his as Robert Bare and Tryphena Davis (FamilySearch, ARK 1:1:XJFG-R86, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Iowa, County Marriages, 1838-1934 - Elmer A. Bare and Emma M. Moon, married 1 Mar 1888, Ackworth, Warren County, Iowa; record names her parents as George H. Moon and Susannah B. Osburn and his as Robert Bare and Tryphena Davis (FamilySearch, ARK 1:1:XJFG-R86, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000788",
+   "name": "Robert Bare",
+   "surname": "Bare",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000789"
+   ],
+   "children": [
+    "I29338000787"
+   ]
   },
   {
    "id": "I29338000204",
@@ -4202,6 +4365,464 @@
    "children": []
   },
   {
+   "id": "I29338000824",
+   "name": "Anna M. Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1874",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1874,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000823",
+   "name": "Cora Eva Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1872",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1872,
+   "death_date": "1958",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1958,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000821",
+   "name": "Fred D. Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1866",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1866,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Providence, Hardin County, Iowa - George Beckner household: wife Ruth, children Jennie 9, John 6, Fred 4, Guy 1 (FamilySearch, ARK 1:1:MDV7-7N8, read 15 Dec 2026)",
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000812",
+   "name": "George Beckner",
+   "surname": "Beckner",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000804"
+   ],
+   "children": [
+    "I29338000819",
+    "I29338000820",
+    "I29338000821",
+    "I29338000822",
+    "I29338000823",
+    "I29338000824",
+    "I29338000825",
+    "I29338000826"
+   ]
+  },
+  {
+   "id": "I29338000822",
+   "name": "Guy M. Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1869",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1869,
+   "death_date": "1924",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1924,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Providence, Hardin County, Iowa - George Beckner household: wife Ruth, children Jennie 9, John 6, Fred 4, Guy 1 (FamilySearch, ARK 1:1:MDV7-7N8, read 15 Dec 2026)",
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000826",
+   "name": "Jessie Evelyn Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1880",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1880,
+   "death_date": "1972",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1972,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000820",
+   "name": "John W. Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1863",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1863,
+   "death_date": "1938",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1938,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Providence, Hardin County, Iowa - George Beckner household: wife Ruth, children Jennie 9, John 6, Fred 4, Guy 1 (FamilySearch, ARK 1:1:MDV7-7N8, read 15 Dec 2026)",
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000825",
+   "name": "Mary Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1878",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1878,
+   "death_date": "1964",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1964,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000819",
+   "name": "Melinda Jane Beckner",
+   "surname": "Beckner",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000812",
+   "mother": "I29338000804",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1861",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1861,
+   "death_date": "1948",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1948,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Providence, Hardin County, Iowa - George Beckner household: wife Ruth, children Jennie 9, John 6, Fred 4, Guy 1 (FamilySearch, ARK 1:1:MDV7-7N8, read 15 Dec 2026)",
+     "United States Census, 1880, Providence, Hardin County, Iowa - George Beckner household: wife Ruth M., children Jennie 19, John 17, Fred 14, Guy M. 11, Cora E. 8, Anna M. 6, Mary 2, Jessie 3 months (FamilySearch, ARK 1:1:MD2N-RYB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000848",
+   "name": "Albert Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000808",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1848",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1848,
+   "death_date": "1913",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1913,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Liberty Township, Clarke County, Iowa - Harvey Beeson household: wife Elizabeth, children Albert 11, J. 9, A. 6, J. 4, J. 2 (FamilySearch, ARK 1:1:M82F-BSS, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000850",
+   "name": "Alva Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000808",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1853",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1853,
+   "death_date": "1915",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1915,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Liberty Township, Clarke County, Iowa - Harvey Beeson household: wife Elizabeth, children Albert 11, J. 9, A. 6, J. 4, J. 2 (FamilySearch, ARK 1:1:M82F-BSS, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000854",
+   "name": "Clarinda Jane Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000808",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "30 DEC 1861",
+   "birth_md": "12-30",
+   "birth_place": null,
+   "birth_year": 1861,
+   "death_date": "1939",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1939,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
+   "id": "I29338000808",
+   "name": "Harvey H. Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000799"
+   ],
+   "children": [
+    "I29338000848",
+    "I29338000849",
+    "I29338000850",
+    "I29338000851",
+    "I29338000852",
+    "I29338000854"
+   ],
+   "sex": "M",
+   "birth_date": "18 FEB 1828",
+   "birth_md": "02-18",
+   "birth_place": "Randolph County, Indiana, USA",
+   "birth_year": 1828,
+   "death_date": "26 OCT 1866",
+   "death_md": "10-26",
+   "death_place": "Polk County, Iowa, USA",
+   "death_year": 1866,
+   "burial_date": null,
+   "burial_place": "Hopkins Grove Cemetery, Polk City, Polk County, Iowa, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000799",
+     "date": "27 NOV 1847",
+     "place": "Polk County, Iowa, USA"
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Iowa, Polk County, Cemetery and Gravestone Records - Harvey Beason (died 26 Oct 1866), Hopkins Grove Cemetery, Polk City"
+    ]
+   }
+  },
+  {
+   "id": "I29338000852",
+   "name": "Jeremiah Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000808",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1858",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1858,
+   "death_date": "1898",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1898,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Liberty Township, Clarke County, Iowa - Harvey Beeson household: wife Elizabeth, children Albert 11, J. 9, A. 6, J. 4, J. 2 (FamilySearch, ARK 1:1:M82F-BSS, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000851",
+   "name": "Jonathan Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000808",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1856",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1856,
+   "death_date": "1898",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1898,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Liberty Township, Clarke County, Iowa - Harvey Beeson household: wife Elizabeth, children Albert 11, J. 9, A. 6, J. 4, J. 2 (FamilySearch, ARK 1:1:M82F-BSS, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000849",
+   "name": "Julia Esther Beeson",
+   "surname": "Beeson",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000808",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1851",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1851,
+   "death_date": "1930",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1930,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Liberty Township, Clarke County, Iowa - Harvey Beeson household: wife Elizabeth, children Albert 11, J. 9, A. 6, J. 4, J. 2 (FamilySearch, ARK 1:1:M82F-BSS, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I29338000655",
    "name": "Andrew Bennett",
    "surname": "Bennett",
@@ -4331,6 +4952,420 @@
     "I29338000370"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000845",
+   "name": "Amos Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1855",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1855,
+   "death_date": "1922",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1922,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000807",
+   "name": "Benajah Binford",
+   "surname": "Binford",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000798"
+   ],
+   "children": [
+    "I29338000840",
+    "I29338000841",
+    "I29338000842",
+    "I29338000843",
+    "I29338000844",
+    "I29338000845",
+    "I29338000846",
+    "I29338000847"
+   ]
+  },
+  {
+   "id": "I29338000844",
+   "name": "Eliza Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1853",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1853,
+   "death_date": "1916",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1916,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000841",
+   "name": "Emeline Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1846",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1846,
+   "death_date": "1924",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1924,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000847",
+   "name": "Eva Ann Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1865",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1865,
+   "death_date": "1892",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1892,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000837",
+   "name": "George H. Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000806",
+   "mother": "I29338000797",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1845",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1845,
+   "death_date": "1916",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1916,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Jackson Township, Henry County, Iowa - John H. Binford household: wife Mary, children Ruth 20, Hannah 18, George 15, Mary 7, Judith 4 (FamilySearch, ARK 1:1:M822-D4Y, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000836",
+   "name": "Hannah O. Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000806",
+   "mother": "I29338000797",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1842",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1842,
+   "death_date": "1925",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1925,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Jackson Township, Henry County, Iowa - John H. Binford household: wife Mary, children Ruth 20, Hannah 18, George 15, Mary 7, Judith 4 (FamilySearch, ARK 1:1:M822-D4Y, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000840",
+   "name": "Isaac B. Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1845",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1845,
+   "death_date": "1904",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1904,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000846",
+   "name": "Jasper Newton Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1859",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1859,
+   "death_date": "1945",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1945,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000806",
+   "name": "John H. Binford",
+   "surname": "Binford",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000797"
+   ],
+   "children": [
+    "I29338000835",
+    "I29338000836",
+    "I29338000837",
+    "I29338000838",
+    "I29338000839"
+   ]
+  },
+  {
+   "id": "I29338000843",
+   "name": "Judith Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1851",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1851,
+   "death_date": "1902",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1902,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000839",
+   "name": "Judith M. Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000806",
+   "mother": "I29338000797",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1856",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1856,
+   "death_date": "1928",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1928,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Jackson Township, Henry County, Iowa - John H. Binford household: wife Mary, children Ruth 20, Hannah 18, George 15, Mary 7, Judith 4 (FamilySearch, ARK 1:1:M822-D4Y, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000838",
+   "name": "Mary Angelina Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000806",
+   "mother": "I29338000797",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1852",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1852,
+   "death_date": "1931",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1931,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Jackson Township, Henry County, Iowa - John H. Binford household: wife Mary, children Ruth 20, Hannah 18, George 15, Mary 7, Judith 4 (FamilySearch, ARK 1:1:M822-D4Y, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000842",
+   "name": "Rachel M. Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000807",
+   "mother": "I29338000798",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1849",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1849,
+   "death_date": "1877",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1877,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Isaac 14, Emeline 13, Rachel 11, Judith 9, Eliza 7, Amos 4, Jasper 1 (FamilySearch, ARK 1:1:M8LM-VRV, read 15 Dec 2026)",
+     "United States Census, 1870, Pleasant Ridge, Lee County, Iowa - Benajah Binford household: wife Ann, children Rachel 21, Judith 19, Eliza 16, Amos 14, Jasper 10, Eva 5 (FamilySearch, ARK 1:1:MDVX-71Q, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000835",
+   "name": "Ruth A. Binford",
+   "surname": "Binford",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000806",
+   "mother": "I29338000797",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1840",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1840,
+   "death_date": "1885",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1885,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Jackson Township, Henry County, Iowa - John H. Binford household: wife Mary, children Ruth 20, Hannah 18, George 15, Mary 7, Judith 4 (FamilySearch, ARK 1:1:M822-D4Y, read 15 Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29338000060",
@@ -6292,6 +7327,20 @@
    ]
   },
   {
+   "id": "I29338000891",
+   "name": "Margaret Kathryn Brundige",
+   "surname": "Brundige",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000886"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000058",
    "name": "Diane Generia Bullock",
    "surname": "Bullock",
@@ -6940,6 +7989,106 @@
    }
   },
   {
+   "id": "I29338000857",
+   "name": "Joseph Chase",
+   "surname": "Chase",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000858"
+   ],
+   "children": [
+    "I29338000856"
+   ]
+  },
+  {
+   "id": "I29338000856",
+   "name": "Paulena Hazen Chase",
+   "surname": "Chase",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000857",
+   "mother": "I29338000858",
+   "spouses": [
+    "I29333262607"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "12 NOV 1816",
+   "birth_md": "11-12",
+   "birth_place": "Bridgton, Cumberland, Maine, USA",
+   "birth_year": 1816,
+   "death_date": "18 NOV 1897",
+   "death_md": "11-18",
+   "death_place": "Minden, Kearney, Nebraska, USA",
+   "death_year": 1897,
+   "burial_date": null,
+   "burial_place": "Minden Cemetery, Minden, Kearney, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29333262607",
+     "date": "15 NOV 1836",
+     "place": null
+    }
+   ]
+  },
+  {
+   "id": "I29338000874",
+   "name": "Alice Lucinda Cheesebrough",
+   "surname": "Cheesebrough",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000868"
+   ],
+   "children": [
+    "I29338000879",
+    "I29338000880",
+    "I29338000881",
+    "I29338000882",
+    "I29338000883",
+    "I29338000884",
+    "I29338000885",
+    "I29338000886"
+   ],
+   "sex": "F",
+   "birth_date": "29 DEC 1860",
+   "birth_md": "12-29",
+   "birth_place": null,
+   "birth_year": 1860,
+   "death_date": "14 MAR 1933",
+   "death_md": "03-14",
+   "death_place": null,
+   "death_year": 1933,
+   "burial_date": null,
+   "burial_place": "Ansley Cemetery, Ansley, Custer, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000868",
+     "date": "24 FEB 1887",
+     "place": "Westerville, Custer, Nebraska, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Find a Grave Index - Alice Annette Cheesebrough Paine (1860-1933), Ansley Cemetery"
+    ],
+    "Died": [
+     "Find a Grave Index - Alice Annette Cheesebrough Paine (1860-1933), Ansley Cemetery"
+    ],
+    "Buried": [
+     "Find a Grave Index - Alice Annette Cheesebrough Paine (1860-1933), Ansley Cemetery"
+    ]
+   }
+  },
+  {
    "id": "I29338000424",
    "name": "Carl Chism",
    "surname": "Chism",
@@ -7241,6 +8390,22 @@
     "I29338000278"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000905",
+   "name": "Mary Cook",
+   "surname": "Cook",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000904"
+   ],
+   "children": [
+    "I29338000903"
+   ]
   },
   {
    "id": "I18109016211",
@@ -7628,6 +8793,48 @@
    "children": []
   },
   {
+   "id": "I29338000887",
+   "name": "Estella Myrtle Dady",
+   "surname": "Dady",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000879"
+   ],
+   "children": [
+    "I29338000892"
+   ],
+   "sex": "F",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 1920",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1920,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000879",
+     "date": "1909",
+     "place": "Ringgold, Iowa, USA"
+    }
+   ],
+   "sources": {
+    "Married": [
+     "Iowa Marriage Record, Ringgold County, 1909 - Jesse Lee Paine and Estella Myrtle Dady"
+    ],
+    "Died": [
+     "1920 U.S. Census, Wood River Township, Custer County, Nebraska - George E. Paine household"
+    ]
+   }
+  },
+  {
    "id": "I29334277234",
    "name": "Mary Tufts Damon",
    "surname": "Damon",
@@ -7808,6 +9015,51 @@
    "children": []
   },
   {
+   "id": "I29338000903",
+   "name": "Eliza A. Davis",
+   "surname": "Davis",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000904",
+   "mother": "I29338000905",
+   "spouses": [
+    "I29338000901"
+   ],
+   "children": [
+    "I29338000908",
+    "I29338000909",
+    "I29338000910",
+    "I29338000911"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1822",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1822,
+   "death_date": "18 APR 1907",
+   "death_md": "04-18",
+   "death_place": "Sebago, Cumberland, Maine, USA",
+   "death_year": 1907,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000901",
+     "date": "4 OCT 1849",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ],
+    "Died": [
+     "Maine, Vital Records, 1670-1921 - Eliza A. Paine death record, Sebago, 1907"
+    ]
+   }
+  },
+  {
    "id": "I29338000262",
    "name": "Gordon Francis Davis",
    "surname": "Davis",
@@ -7824,6 +9076,62 @@
    ]
   },
   {
+   "id": "I29338000907",
+   "name": "Mary Davis",
+   "surname": "Davis",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000897"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1797",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1797,
+   "death_date": "17 FEB 1865",
+   "death_md": "02-17",
+   "death_place": null,
+   "death_year": 1865,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000897",
+     "date": "22 OCT 1859",
+     "place": "Baldwin, Cumberland, Maine, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ],
+    "Married": [
+     "Maine, Vital Records, 1670-1921 - David Paine and Mary Davis marriage, Baldwin, 1859"
+    ]
+   }
+  },
+  {
+   "id": "I29338000904",
+   "name": "Robert Davis",
+   "surname": "Davis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000905"
+   ],
+   "children": [
+    "I29338000903"
+   ]
+  },
+  {
    "id": "I29338000263",
    "name": "Tonyia Elizabeth Davis",
    "surname": "Davis",
@@ -7836,6 +9144,22 @@
     "I29338000264"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000789",
+   "name": "Tryphena Davis",
+   "surname": "Davis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000788"
+   ],
+   "children": [
+    "I29338000787"
+   ]
   },
   {
    "id": "I18109016212",
@@ -9012,7 +10336,9 @@
     "Died": [
      "Family Data Collection - Individual Records",
      "Will of John Everett, Washington County, Alabama (7 Oct 1846; proven 8 Feb 1847)",
-     "Probate of John Everett estate, Washington County, Alabama, 1847-1849"
+     "Probate of John Everett estate, Washington County, Alabama, 1847-1849",
+     "Washington County, Alabama, Probate Record v. A, pp. 336-340 - John Everett estate, 1847",
+     "Washington County, Alabama, Will Record v. B, pp. 78-81 - will of Jehu (John) Everett, 1846"
     ]
    }
   },
@@ -9861,6 +11187,46 @@
    "sources": {
     "Born": [
      "1880 United States Federal Census"
+    ]
+   }
+  },
+  {
+   "id": "I29338000795",
+   "name": "William Fagan",
+   "surname": "Fagan",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000597"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1846",
+   "birth_md": null,
+   "birth_place": "Ohio, USA",
+   "birth_year": 1846,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000597",
+     "date": "18 APR 1867",
+     "place": "Lee County, Iowa, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Mount Pleasant, Henry County, Iowa - William Fagan, 34, b. Ohio, household: wife Rachel Fagan, 30, b. 1850 Indiana, dressmaker, both her parents born in Ohio (FamilySearch, ARK 1:1:MD2V-QHL, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Iowa, County Marriages, 1838-1934 - R.A. Moon and T.W. Fagan, married 18 Apr 1867, Lee County, Iowa, p. 47 (FamilySearch, ARK 1:1:XJW9-8NL, read 15 Dec 2026)"
     ]
    }
   },
@@ -11393,6 +12759,20 @@
    "children": []
   },
   {
+   "id": "I29338000872",
+   "name": "S. S. Guile",
+   "surname": "Guile",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000864"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000123",
    "name": "Carrie Ellis Guilford",
    "surname": "Guilford",
@@ -12081,6 +13461,43 @@
    ]
   },
   {
+   "id": "I29338000876",
+   "name": "Sylvester C. Hathaway",
+   "surname": "Hathaway",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000870"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1858",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1858,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000870",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1920 U.S. Census, Lincoln, Lancaster, Nebraska - Sylvester C. Hathaway household"
+    ]
+   }
+  },
+  {
    "id": "I29338000285",
    "name": "Zana Hawkins",
    "surname": "Hawkins",
@@ -12224,6 +13641,20 @@
    "mother": null,
    "spouses": [
     "I29338000263"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000863",
+   "name": "Levi S. Henisson",
+   "surname": "Henisson",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333262832"
    ],
    "children": []
   },
@@ -12926,6 +14357,22 @@
    ]
   },
   {
+   "id": "I29338000786",
+   "name": "Ruth Hudson",
+   "surname": "Hudson",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000785"
+   ],
+   "children": [
+    "I29338000783"
+   ]
+  },
+  {
    "id": "I252465971474",
    "name": "Jennifer Lee Hurley",
    "surname": "Hurley",
@@ -12991,6 +14438,34 @@
      "1900 United States Federal Census"
     ]
    }
+  },
+  {
+   "id": "I29338000855",
+   "name": "Harriet Newhall Ingalls",
+   "surname": "Ingalls",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333262608"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000877",
+   "name": "Grace May Isaacs",
+   "surname": "Isaacs",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000871"
+   ],
+   "children": []
   },
   {
    "id": "I29338000163",
@@ -13492,8 +14967,8 @@
    "marriages": [
     {
      "spouse": "I18109010228",
-     "date": null,
-     "place": null
+     "date": "4 DEC 1867",
+     "place": "Lee County, Iowa, USA"
     }
    ],
    "sources": {
@@ -13501,6 +14976,9 @@
      "1930 United States Federal Census",
      "1900 United States Federal Census",
      "1910 United States Federal Census"
+    ],
+    "Married": [
+     "Iowa, County Marriages, 1838-1934 - Jesse M. Moon and Emma R. Jones, married 4 Dec 1867, Lee County, Iowa; register p. 70 (FamilySearch, ARK 1:1:XJW9-6M2, read 15 Dec 2026)"
     ]
    }
   },
@@ -13826,8 +15304,8 @@
     "I18109010243"
    ],
    "sex": "M",
-   "birth_date": "24 July 1839",
-   "birth_md": "07-24",
+   "birth_date": "ABT JUL 1839",
+   "birth_md": null,
    "birth_place": "New Gloucester, Cumberland, Maine, USA",
    "birth_year": 1839,
    "death_date": "07 April 1919",
@@ -13844,13 +15322,16 @@
     },
     {
      "spouse": "I29334277242",
-     "date": "Apr 10, 1867",
-     "place": "Chelsea, Suffolk, MA"
+     "date": "6 APR 1867",
+     "place": "Portland, Cumberland, Maine, USA"
     }
    ],
    "sources": {
     "Born": [
      "Maine Vital Records, 1670-1921 - death record of David A. Jumper, died 7 Apr 1919, Portland, Maine (FamilySearch, ARK 1:1:Q24N-4YCX, read from the image Dec 2026)"
+    ],
+    "Married": [
+     "Maine Vital Records - marriage of David A. Jumper and Mary K. Little, 6 Apr 1867, Portland, Maine"
     ],
     "Died": [
      "Maine Vital Records, 1670-1921 - death record of David A. Jumper, died 7 Apr 1919, Portland, Maine (FamilySearch, ARK 1:1:Q24N-4YCX, read from the image Dec 2026)"
@@ -13927,6 +15408,7 @@
    ],
    "sources": {
     "Born": [
+     "Maine, Births and Christenings - Edward Mayberry Jumper, born 29 Sep 1882, Casco, Maine; parents Frank A. Jumper and Hattie R. (FamilySearch, ARK 1:1:F4Q6-JFW, read 15 Dec 2026)",
      "U.S., World War II Draft Registration Cards, 1942",
      "Nebraska, State Census Collection, 1860-1885",
      "1940 United States Federal Census",
@@ -13936,7 +15418,6 @@
      "U.S., Find A Grave Index, 1600s-Current",
      "U.S., Social Security Applications and Claims Index, 1936-2007",
      "U.S. Social Security Applications and Claims Index, 1936-2007 (NUMIDENT) (FamilySearch collection 5000016)",
-     "Find a Grave Index (FamilySearch collection 2221801)",
      "Ashland Cemetery Directory 2009 (Ashland, Saunders County, Nebraska)"
     ],
     "Married": [
@@ -14000,7 +15481,7 @@
    "marriages": [
     {
      "spouse": "I18109010273",
-     "date": "23 Jun 1879",
+     "date": "22 Jun 1879",
      "place": "Casco, Maine, USA"
     }
    ],
@@ -14011,6 +15492,7 @@
      "1870 United States Federal Census"
     ],
     "Married": [
+     "Maine, Marriages, 1771-1907 - Frank A. Jumper and Hattie R. Mayberry, married 22 Jun 1879, Casco, Maine (FamilySearch, ARK 1:1:F4F7-Q9X, read 15 Dec 2026)",
      "Maine, Marriage Records, 1713-1937"
     ]
    }
@@ -14203,7 +15685,8 @@
    ],
    "sources": {
     "Born": [
-     "Maine, Birth Records, 1621-1922"
+     "Maine, Birth Records, 1621-1922",
+     "Maine, Births and Christenings - John Jumper, born 19 Mar 1810, New Gloucester, Maine; parents John Jumper and Abigail Nash (FamilySearch, ARK 1:1:F4WY-39G, read 15 Dec 2026)"
     ]
    }
   },
@@ -14236,10 +15719,15 @@
    "marriages": [
     {
      "spouse": "I29334277381",
-     "date": "Oct 29 1809",
-     "place": "Minot, Androscoggin, ME"
+     "date": "28 Oct 1809",
+     "place": "New Gloucester, Maine, USA"
     }
-   ]
+   ],
+   "sources": {
+    "Married": [
+     "Maine, Marriages - marriage notice of John Jumper and Abigail Nash, 28 Oct 1809, New Gloucester, Maine (FamilySearch, ARK 1:1:F46Q-Z6D, read 15 Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29334277236",
@@ -14326,15 +15814,21 @@
    "birth_md": null,
    "birth_place": "Nebraska, USA",
    "birth_year": 1884,
-   "death_date": null,
-   "death_md": null,
+   "death_date": "12 MAY 1904",
+   "death_md": "05-12",
    "death_place": null,
-   "death_year": null,
+   "death_year": 1904,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Wabash Cemetery, Wabash, Cass County, Nebraska, USA",
    "sources": {
     "Born": [
      "United States Census, 1900, Elmwood Precinct, Cass County, Nebraska, ED 4, Sheet 7A - household of George A. Mills (FamilySearch ARK 3:1:S3HY-6X3W-4LY)"
+    ],
+    "Died": [
+     "Find a Grave Index - Samuel H. Jumper, born 6 Sep 1884, died 12 May 1904, burial Wabash Cemetery, Wabash, Cass County, Nebraska (FamilySearch, ARK 1:1:QV2M-9PR8, read 16 Dec 2026)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Samuel H. Jumper, born 6 Sep 1884, died 12 May 1904, burial Wabash Cemetery, Wabash, Cass County, Nebraska (FamilySearch, ARK 1:1:QV2M-9PR8, read 16 Dec 2026)"
     ]
    }
   },
@@ -14751,6 +16245,141 @@
    "children": []
   },
   {
+   "id": "I29338000815",
+   "name": "Havilah Newton Klinefelter",
+   "surname": "Klinefelter",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000811",
+   "mother": "I29338000803",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "APR 1861",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1861,
+   "death_date": "19 MAY 1927",
+   "death_md": "05-19",
+   "death_place": null,
+   "death_year": 1927,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Lynn Grove, Jasper County, Iowa - Isaac E. Klinefelter household: wife Rachel E., children Havilah W. 10, Noah A. 6, John M. 2 (FamilySearch, ARK 1:1:MDVC-W44, read 15 Dec 2026)",
+     "United States Census, 1880, Neola, Pottawattamie County, Iowa - Isaac E. Klinefelter household (indexed G. E. Klinefeth): wife Racheal, children Harilah 18, Norah 15, John M. 11, Mary 8 (FamilySearch, ARK 1:1:MDL8-SBP, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000811",
+   "name": "Isaac E. Klinefelter",
+   "surname": "Klinefelter",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000803"
+   ],
+   "children": [
+    "I29338000815",
+    "I29338000816",
+    "I29338000817",
+    "I29338000818"
+   ]
+  },
+  {
+   "id": "I29338000817",
+   "name": "John M. Klinefelter",
+   "surname": "Klinefelter",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000811",
+   "mother": "I29338000803",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1868",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1868,
+   "death_date": "17 APR 1915",
+   "death_md": "04-17",
+   "death_place": null,
+   "death_year": 1915,
+   "burial_date": null,
+   "burial_place": "Cherokee, Cherokee County, Iowa, USA",
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Lynn Grove, Jasper County, Iowa - Isaac E. Klinefelter household: wife Rachel E., children Havilah W. 10, Noah A. 6, John M. 2 (FamilySearch, ARK 1:1:MDVC-W44, read 15 Dec 2026)",
+     "United States Census, 1880, Neola, Pottawattamie County, Iowa - Isaac E. Klinefelter household (indexed G. E. Klinefeth): wife Racheal, children Harilah 18, Norah 15, John M. 11, Mary 8 (FamilySearch, ARK 1:1:MDL8-SBP, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000818",
+   "name": "Mary Klinefelter",
+   "surname": "Klinefelter",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000811",
+   "mother": "I29338000803",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1872",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1872,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Lynn Grove, Jasper County, Iowa - Isaac E. Klinefelter household: wife Rachel E., children Havilah W. 10, Noah A. 6, John M. 2 (FamilySearch, ARK 1:1:MDVC-W44, read 15 Dec 2026)",
+     "United States Census, 1880, Neola, Pottawattamie County, Iowa - Isaac E. Klinefelter household (indexed G. E. Klinefeth): wife Racheal, children Harilah 18, Norah 15, John M. 11, Mary 8 (FamilySearch, ARK 1:1:MDL8-SBP, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000816",
+   "name": "Nora A. Klinefelter",
+   "surname": "Klinefelter",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000811",
+   "mother": "I29338000803",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "OCT 1864",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1864,
+   "death_date": "1942",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1942,
+   "burial_date": null,
+   "burial_place": "Buffalo Cemetery, Cheektowaga, Erie County, New York, USA",
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Lynn Grove, Jasper County, Iowa - Isaac E. Klinefelter household: wife Rachel E., children Havilah W. 10, Noah A. 6, John M. 2 (FamilySearch, ARK 1:1:MDVC-W44, read 15 Dec 2026)",
+     "United States Census, 1880, Neola, Pottawattamie County, Iowa - Isaac E. Klinefelter household (indexed G. E. Klinefeth): wife Racheal, children Harilah 18, Norah 15, John M. 11, Mary 8 (FamilySearch, ARK 1:1:MDL8-SBP, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I29338000680",
    "name": "Carl Knotts",
    "surname": "Knotts",
@@ -15034,6 +16663,72 @@
     ],
     "Buried": [
      "Born-1916 Tier B fold, 19 Nov 2026"
+    ]
+   }
+  },
+  {
+   "id": "I29338000861",
+   "name": "Thomas O. Lakin",
+   "surname": "Lakin",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333262827"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000898",
+   "name": "Elizabeth Lamb",
+   "surname": "Lamb",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000897"
+   ],
+   "children": [
+    "I29338000899",
+    "I29338000900",
+    "I29338000862",
+    "I29338000901",
+    "I29338000902"
+   ],
+   "sex": "F",
+   "birth_date": "7 AUG 1786",
+   "birth_md": "08-07",
+   "birth_place": "Buxton, York, Maine, USA",
+   "birth_year": 1786,
+   "death_date": "2 JUL 1859",
+   "death_md": "07-02",
+   "death_place": "Baldwin, Cumberland, Maine, USA",
+   "death_year": 1859,
+   "burial_date": null,
+   "burial_place": "Paine Smith Larrabee Cemetery, Baldwin, Cumberland, Maine, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000897",
+     "date": "17 MAR 1808",
+     "place": "Buxton, York, Maine, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Maine, Births and Christenings, 1739-1900 - Elizabeth Lamb, Buxton, 1786 (index)"
+    ],
+    "Married": [
+     "Maine, Church Records, 1734-1907 - David Paine and Betsey Lamb marriage, Buxton, 1808"
+    ],
+    "Died": [
+     "Maine, Faylene Hutton Cemetery Collection - Betsie Paine burial, Baldwin, 1859"
+    ],
+    "Buried": [
+     "Maine, Faylene Hutton Cemetery Collection - Betsie Paine burial, Baldwin, 1859"
     ]
    }
   },
@@ -15475,14 +17170,22 @@
    "death_place": "Portland, ME",
    "death_year": 1935,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Evergreen Cemetery, Portland, Cumberland, Maine, USA",
    "marriages": [
     {
      "spouse": "I29333261590",
-     "date": "Apr 10, 1867",
-     "place": "Chelsea, Suffolk, MA"
+     "date": "6 APR 1867",
+     "place": "Portland, Cumberland, Maine, USA"
     }
-   ]
+   ],
+   "sources": {
+    "Married": [
+     "Maine Vital Records - marriage of David A. Jumper and Mary K. Little, 6 Apr 1867, Portland, Maine"
+    ],
+    "Buried": [
+     "Find a Grave index - Mary Kendall Little Jumper (died 18 Apr 1934), Evergreen Cemetery, Portland, Maine"
+    ]
+   }
   },
   {
    "id": "I29338000530",
@@ -16318,26 +18021,17 @@
     "I29333262605"
    ],
    "children": [
-    "I29333262834",
     "I29333262608",
     "I29333262607",
-    "I29333262828",
     "I29333262609",
-    "I29333262835",
     "I29333262610",
-    "I29333262830",
     "I29333262611",
-    "I29333262833",
     "I29333262612",
-    "I29333262613",
     "I29333262827",
-    "I29333262614",
     "I29333262829",
     "I29333262831",
     "I18109010241",
-    "I29333262826",
-    "I29333262832",
-    "I29333262615"
+    "I29333262832"
    ],
    "sex": "F",
    "birth_date": "29 September 1794",
@@ -16357,6 +18051,20 @@
      "place": "Standish, Cumberland, Maine, USA"
     }
    ]
+  },
+  {
+   "id": "I29338000859",
+   "name": "Martha R. Martin",
+   "surname": "Martin",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333262609"
+   ],
+   "children": []
   },
   {
    "id": "I29338000346",
@@ -17290,7 +18998,7 @@
    "marriages": [
     {
      "spouse": "I18109010243",
-     "date": "23 Jun 1879",
+     "date": "22 Jun 1879",
      "place": "Casco, Maine, USA"
     },
     {
@@ -17306,6 +19014,7 @@
      "1880 United States Federal Census"
     ],
     "Married": [
+     "Maine, Marriages, 1771-1907 - Frank A. Jumper and Hattie R. Mayberry, married 22 Jun 1879, Casco, Maine (FamilySearch, ARK 1:1:F4F7-Q9X, read 15 Dec 2026)",
      "Maine, Marriage Records, 1713-1937"
     ]
    }
@@ -17763,6 +19472,20 @@
    "mother": null,
    "spouses": [
     "I252465971455"
+   ],
+   "children": []
+  },
+  {
+   "id": "I29338000890",
+   "name": "Margie McClain",
+   "surname": "McClain",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000884"
    ],
    "children": []
   },
@@ -18717,6 +20440,20 @@
      "Emma McKenzie Dixon identification, 16 Nov 2026 (obituary clipping + Neely Cemetery transcription)"
     ]
    }
+  },
+  {
+   "id": "I29338000889",
+   "name": "Vonda McKibbin",
+   "surname": "McKibbin",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000884"
+   ],
+   "children": []
   },
   {
    "id": "I29338000457",
@@ -21580,6 +23317,94 @@
    }
   },
   {
+   "id": "I29338000798",
+   "name": "Ann Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000807"
+   ],
+   "children": [
+    "I29338000840",
+    "I29338000841",
+    "I29338000842",
+    "I29338000843",
+    "I29338000844",
+    "I29338000845",
+    "I29338000846",
+    "I29338000847"
+   ],
+   "sex": "F",
+   "birth_date": "28 APR 1826",
+   "birth_md": "04-28",
+   "birth_place": "Highland County, Ohio, USA",
+   "birth_year": 1826,
+   "death_date": "19 SEP 1906",
+   "death_md": "09-19",
+   "death_place": "Salem, Henry County, Iowa, USA",
+   "death_year": 1906,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000807",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000805",
+   "name": "Barbara Susanna Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000813"
+   ],
+   "children": [
+    "I29338000827",
+    "I29338000828",
+    "I29338000829",
+    "I29338000830",
+    "I29338000831",
+    "I29338000832",
+    "I29338000833",
+    "I29338000834"
+   ],
+   "sex": "F",
+   "birth_date": "7 MAY 1847",
+   "birth_md": "05-07",
+   "birth_place": "Iowa, USA",
+   "birth_year": 1847,
+   "death_date": "29 OCT 1922",
+   "death_md": "10-29",
+   "death_place": "New Sharon, Mahaska County, Iowa, USA",
+   "death_year": 1922,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000813",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1850, District 28, Lee County, Iowa, household 1020 - Jeremiah Moon (age read 51 or 57, b. Tennessee), wife indexed 'Roache' (Rachel), 48, and children Nixon 18, Havilah 15, Rachel 8, Ruth 6, Susannah B. 3 (FamilySearch, ARK 1:1:MZ4F-XLR, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Iowa, Death Records, 1904-1951 - Barbra Wimer (Barbara Susanna Moon), died 29 Oct 1922, New Sharon, Mahaska County, Iowa (FamilySearch, ARK 1:1:Q248-77QH, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I250154199915",
    "name": "Betty Ann Moon",
    "surname": "Moon",
@@ -21727,6 +23552,22 @@
      "U.S., Find A Grave Index, 1600s-Current"
     ]
    }
+  },
+  {
+   "id": "I29338000785",
+   "name": "Daniel Moon",
+   "surname": "Moon",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000786"
+   ],
+   "children": [
+    "I29338000783"
+   ]
   },
   {
    "id": "I29333257863",
@@ -21886,14 +23727,107 @@
    ]
   },
   {
-   "id": "I29338000593",
-   "name": "George Moon",
+   "id": "I29338000799",
+   "name": "Elizabeth Moon",
    "surname": "Moon",
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": null,
-   "mother": null,
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000808",
+    "I29338000809"
+   ],
+   "children": [
+    "I29338000848",
+    "I29338000849",
+    "I29338000850",
+    "I29338000851",
+    "I29338000852",
+    "I29338000854",
+    "I29338000853"
+   ],
+   "sex": "F",
+   "birth_date": "25 FEB 1831",
+   "birth_md": "02-25",
+   "birth_place": null,
+   "birth_year": 1831,
+   "death_date": "1 AUG 1908",
+   "death_md": "08-01",
+   "death_place": "Whatcom County, Washington, USA",
+   "death_year": 1908,
+   "burial_date": null,
+   "burial_place": "Lakeside Cemetery, Clearbrook, Whatcom County, Washington, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000808",
+     "date": "27 NOV 1847",
+     "place": "Polk County, Iowa, USA"
+    },
+    {
+     "spouse": "I29338000809",
+     "withheld": true
+    }
+   ]
+  },
+  {
+   "id": "I29338000782",
+   "name": "Emma Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000593",
+   "mother": "I29338000594",
+   "spouses": [
+    "I29338000787"
+   ],
+   "children": [
+    "I29338000790"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1867",
+   "birth_md": null,
+   "birth_place": "Iowa, USA",
+   "birth_year": 1867,
+   "death_date": "30 AUG 1901",
+   "death_md": "08-30",
+   "death_place": null,
+   "death_year": 1901,
+   "burial_date": null,
+   "burial_place": "Indianola, Warren County, Iowa, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000787",
+     "date": "1 MAR 1888",
+     "place": "Ackworth, Warren County, Iowa, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1870, Pleasant Ridge Township, Lee County, Iowa, p. 1 - household 6: G. H. Moon 47, Susanna 49, John 15, Mark 12, Emma 3; household 7: T. O. Moon 27 and family (FamilySearch, ARK 3:1:S3HT-6LF7-M2J, page image read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Iowa, County Marriages, 1838-1934 - Elmer A. Bare and Emma M. Moon, married 1 Mar 1888, Ackworth, Warren County, Iowa; record names her parents as George H. Moon and Susannah B. Osburn and his as Robert Bare and Tryphena Davis (FamilySearch, ARK 1:1:XJFG-R86, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Find a Grave memorial, Dr Emma Moon Bare (b. 28 Mar 1867, d. 30 Aug 1901, bur. Indianola, Warren County, Iowa), corroborated by a NewspaperArchive death notice of 6 Sep 1901 naming her parents George H. Moon and Mrs. Moon and her husband E. Bare (read 15 Dec 2026)"
+    ],
+    "Buried": [
+     "Find a Grave memorial, Dr Emma Moon Bare (b. 28 Mar 1867, d. 30 Aug 1901, bur. Indianola, Warren County, Iowa), corroborated by a NewspaperArchive death notice of 6 Sep 1901 naming her parents George H. Moon and Mrs. Moon and her husband E. Bare (read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000593",
+   "name": "George Hodgson Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
    "spouses": [
     "I29338000594"
    ],
@@ -21905,29 +23839,41 @@
     "I29338000598",
     "I29338000599",
     "I29338000600",
-    "I29338000601"
+    "I29338000601",
+    "I29338000782"
    ],
    "sex": "M",
-   "birth_date": "ABT 1809",
-   "birth_md": null,
-   "birth_place": "Ohio, USA",
-   "birth_year": 1809,
-   "death_date": null,
+   "birth_date": "18 APR 1823",
+   "birth_md": "04-18",
+   "birth_place": "Clear Creek Monthly Meeting, Clinton County, Ohio, USA",
+   "birth_year": 1823,
+   "death_date": "1916",
    "death_md": null,
    "death_place": null,
-   "death_year": null,
+   "death_year": 1916,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Ackworth Cemetery, Ackworth, Warren County, Iowa, USA",
    "marriages": [
     {
      "spouse": "I29338000594",
-     "date": null,
-     "place": null
+     "date": "18 MAY 1842",
+     "place": "Springfield Monthly Meeting, Clinton County, Ohio, USA"
     }
    ],
    "sources": {
     "Born": [
-     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)",
+     "Ohio, Births and Christenings, 1821-1962 - George Hodgson Moon, born 18 Apr 1823, Clear Creek Monthly Meeting, Clinton County, Ohio, son of Jeremiah Moon and Rachel Moon (FamilySearch, ARK 1:1:XX9C-KS6, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Springfield Monthly Meeting abstracts, Osburn section, pp. 590-591: \"1842, 5, 18. Susanna m George MOON\" (FamilySearch, DGS 8129311, image 342, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Find a Grave Index - George Hodgson Moon (18 Apr 1823 - 1916) and Susanna Barbara Osborn Moon (23 Apr 1821 - 23 Oct 1906), Ackworth Cemetery, Ackworth, Warren County, Iowa; memorial 20389832; the shared stone gives George's birth only, no death date carved (FamilySearch, ARK 1:1:QVVV-SY81, read 15 Dec 2026)",
+     "United States Census, 1910, South Omaha Ward 1, Douglas County, Nebraska, sheet 9B - George Moon, 87, widowed, in the household of his son Mark N. Moon (FamilySearch, ARK 1:1:ML4C-KWH, read 15 Dec 2026)"
+    ],
+    "Buried": [
+     "Find a Grave Index - George Hodgson Moon (18 Apr 1823 - 1916) and Susanna Barbara Osborn Moon (23 Apr 1821 - 23 Oct 1906), Ackworth Cemetery, Ackworth, Warren County, Iowa; memorial 20389832; the shared stone gives George's birth only, no death date carved (FamilySearch, ARK 1:1:QVVV-SY81, read 15 Dec 2026)"
     ]
    }
   },
@@ -22003,6 +23949,57 @@
    }
   },
   {
+   "id": "I29338000802",
+   "name": "Havilah Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1835",
+   "birth_md": null,
+   "birth_place": "Ohio, USA",
+   "birth_year": 1835,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1850, District 28, Lee County, Iowa, household 1020 - Jeremiah Moon (age read 51 or 57, b. Tennessee), wife indexed 'Roache' (Rachel), 48, and children Nixon 18, Havilah 15, Rachel 8, Ruth 6, Susannah B. 3 (FamilySearch, ARK 1:1:MZ4F-XLR, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000800",
+   "name": "Jane Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1826",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1826,
+   "death_date": "ABT 1838",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1838,
+   "burial_date": null,
+   "burial_place": null
+  },
+  {
    "id": "I29338000596",
    "name": "Jeremiah G. Moon",
    "surname": "Moon",
@@ -22027,6 +24024,64 @@
    "sources": {
     "Born": [
      "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000783",
+   "name": "Jeremiah Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000785",
+   "mother": "I29338000786",
+   "spouses": [
+    "I29338000784"
+   ],
+   "children": [
+    "I29338000593",
+    "I29338000797",
+    "I29338000798",
+    "I29338000799",
+    "I29338000800",
+    "I29338000801",
+    "I29338000802",
+    "I29338000803",
+    "I29338000804",
+    "I29338000805"
+   ],
+   "sex": "M",
+   "birth_date": "15 JAN 1800",
+   "birth_md": "01-15",
+   "birth_place": null,
+   "birth_year": 1800,
+   "death_date": "7 JUN 1869",
+   "death_md": "06-07",
+   "death_place": "Pleasant Ridge, Lee County, Iowa, USA",
+   "death_year": 1869,
+   "burial_date": null,
+   "burial_place": "New Garden Quaker Cemetery, Lee County, Iowa, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000784",
+     "date": "15 APR 1819",
+     "place": "Clear Creek Monthly Meeting, Clinton County, Ohio, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Find a Grave Index - Jeremiah Moon (15 Jan 1800 - 7 Jun 1869), New Garden Quaker Cemetery, Lee County, Iowa; memorial 107303672 (FamilySearch, ARK 1:1:QVL5-S9MK, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Clear Creek Monthly Meeting: MOON list (Jeremiah, son of Daniel & Ruth; the family received from Lost Creek MM, Tennessee, 30 Sep 1808) and NIXON list (Rachel, daughter of Mary, b. 5 Nov 1802, m. Jeremiah Moon 15 Apr 1819) (FamilySearch Digital Library item 202695, search-only OCR, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Iowa, Mortality Schedules, 1850-1880 - Jerimiah Moon, died June 1869, Pleasant Ridge, Lee County, Iowa, age 67, born Tennessee (FamilySearch, ARK 1:1:QL3C-2WBJ, read 15 Dec 2026)",
+     "Find a Grave Index - Jeremiah Moon (15 Jan 1800 - 7 Jun 1869), New Garden Quaker Cemetery, Lee County, Iowa; memorial 107303672 (FamilySearch, ARK 1:1:QVL5-S9MK, read 15 Dec 2026)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Jeremiah Moon (15 Jan 1800 - 7 Jun 1869), New Garden Quaker Cemetery, Lee County, Iowa; memorial 107303672 (FamilySearch, ARK 1:1:QVL5-S9MK, read 15 Dec 2026)"
     ]
    }
   },
@@ -22080,13 +24135,16 @@
    "marriages": [
     {
      "spouse": "I18109010227",
-     "date": null,
-     "place": null
+     "date": "4 DEC 1867",
+     "place": "Lee County, Iowa, USA"
     }
    ],
    "sources": {
     "Born": [
      "1910 United States Federal Census"
+    ],
+    "Married": [
+     "Iowa, County Marriages, 1838-1934 - Jesse M. Moon and Emma R. Jones, married 4 Dec 1867, Lee County, Iowa; register p. 70 (FamilySearch, ARK 1:1:XJW9-6M2, read 15 Dec 2026)"
     ]
    }
   },
@@ -22119,6 +24177,36 @@
    }
   },
   {
+   "id": "I29338000814",
+   "name": "Joseph Sherod Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000801",
+   "mother": "I29338000810",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "OCT 1858",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1858,
+   "death_date": "13 NOV 1916",
+   "death_md": "11-13",
+   "death_place": null,
+   "death_year": 1916,
+   "burial_date": null,
+   "burial_place": "Albia, Monroe County, Iowa, USA",
+   "sources": {
+    "Born": [
+     "United States Census, 1860, Providence, Hardin County, Iowa - W. N. Moon household: wife L. Moon, son J. S. Moon, 1 (FamilySearch, ARK 1:1:M82K-V9M, read 15 Dec 2026)",
+     "United States Census, 1870, Iowa - William Moon household: wife Lucinda, son Joseph S., 11 (FamilySearch, ARK 1:1:MDVL-VQV, read 15 Dec 2026)",
+     "United States Census, 1880, Iowa - W. N. Moon household: wife Lucinda, son J. S. Moon, 21 (FamilySearch, ARK 1:1:MDL7-XYW, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I29338000598",
    "name": "Margaret J. Moon",
    "surname": "Moon",
@@ -22127,22 +24215,45 @@
    "lines": [],
    "father": "I29338000593",
    "mother": "I29338000594",
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "I29338000791"
+   ],
+   "children": [
+    "I29338000792",
+    "I29338000793",
+    "I29338000794"
+   ],
    "sex": "F",
    "birth_date": "ABT 1853",
    "birth_md": null,
    "birth_place": "Iowa, USA",
    "birth_year": 1853,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
+   "death_date": "12 DEC 1880",
+   "death_md": "12-12",
+   "death_place": "Vienna, Johnson County, Illinois, USA",
+   "death_year": 1880,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Utley Cemetery, Vienna, Johnson County, Illinois, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000791",
+     "date": "2 DEC 1869",
+     "place": "Fort Madison, Lee County, Iowa, USA"
+    }
+   ],
    "sources": {
     "Born": [
      "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Iowa, Marriages, 1809-1992 - Benjamin L. Wiley and Margaret J. Moon, married 2 Dec 1869, Fort Madison, Lee County, Iowa (FamilySearch, ARK 1:1:KCWJ-11Q, read 15 Dec 2026; record image is FamilySearch-Center only)"
+    ],
+    "Died": [
+     "Illinois, Deaths and Burials, 1749-1999 - Jennie Wiley (Margaret Jane Moon Wiley), d. 12 Dec 1880, Vienna Township, Johnson County, Illinois, age 27, b. Iowa, buried 13 Dec 1880, Utley Cemetery (FamilySearch, ARK 1:1:HG1T-XBPZ, read 15 Dec 2026)"
+    ],
+    "Buried": [
+     "Illinois, Deaths and Burials, 1749-1999 - Jennie Wiley (Margaret Jane Moon Wiley), d. 12 Dec 1880, Vienna Township, Johnson County, Illinois, age 27, b. Iowa, buried 13 Dec 1880, Utley Cemetery (FamilySearch, ARK 1:1:HG1T-XBPZ, read 15 Dec 2026)",
+     "Find a Grave memorial 253081994 - Margaret Jane 'Jennie' Moon Wiley (b. 21 Mar 1852, Iowa, d. 12 Dec 1880, Vienna, Johnson County, Illinois), spouse Benjamin Ladd Wiley (1849-1892), children Maude, George Pembroke and John Benjamin (1879-1940) (read 15 Dec 2026)"
     ]
    }
   },
@@ -22173,6 +24284,43 @@
      "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
     ]
    }
+  },
+  {
+   "id": "I29338000797",
+   "name": "Mary Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000806"
+   ],
+   "children": [
+    "I29338000835",
+    "I29338000836",
+    "I29338000837",
+    "I29338000838",
+    "I29338000839"
+   ],
+   "sex": "F",
+   "birth_date": "26 MAR 1820",
+   "birth_md": "03-26",
+   "birth_place": "Clear Creek Monthly Meeting, Clinton County, Ohio, USA",
+   "birth_year": 1820,
+   "death_date": "10 SEP 1905",
+   "death_md": "09-10",
+   "death_place": "Henry County, Iowa, USA",
+   "death_year": 1905,
+   "burial_date": null,
+   "burial_place": "Salem South Cemetery, Salem, Henry County, Iowa, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000806",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I250154199813",
@@ -22233,24 +24381,129 @@
    "lines": [],
    "father": "I29338000593",
    "mother": "I29338000594",
-   "spouses": [],
+   "spouses": [
+    "I29338000795",
+    "I29338000796"
+   ],
    "children": [],
    "sex": "F",
    "birth_date": "ABT 1850",
    "birth_md": null,
    "birth_place": "Indiana, USA",
    "birth_year": 1850,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
+   "death_date": "24 SEP 1931",
+   "death_md": "09-24",
+   "death_place": "Ripon, San Joaquin County, California, USA",
+   "death_year": 1931,
    "burial_date": null,
    "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000795",
+     "date": "18 APR 1867",
+     "place": "Lee County, Iowa, USA"
+    },
+    {
+     "spouse": "I29338000796",
+     "date": "ABT 1899",
+     "place": null
+    }
+   ],
    "sources": {
     "Born": [
      "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Iowa, County Marriages, 1838-1934 - R.A. Moon and T.W. Fagan, married 18 Apr 1867, Lee County, Iowa, p. 47 (FamilySearch, ARK 1:1:XJW9-8NL, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "California Death Index - Rachel A. Backus, age 82, born about 1849, died 24 Sep 1931, Ripon, San Joaquin County, California, certificate 51715 (FamilySearch, ARK 1:1:QKSM-PMNS, read 15 Dec 2026)"
     ]
    }
+  },
+  {
+   "id": "I29338000803",
+   "name": "Rachel Emma Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000811"
+   ],
+   "children": [
+    "I29338000815",
+    "I29338000816",
+    "I29338000817",
+    "I29338000818"
+   ],
+   "sex": "F",
+   "birth_date": "16 OCT 1841",
+   "birth_md": "10-16",
+   "birth_place": null,
+   "birth_year": 1841,
+   "death_date": "11 AUG 1914",
+   "death_md": "08-11",
+   "death_place": "Van Buren, Van Buren County, Iowa, USA",
+   "death_year": 1914,
+   "burial_date": null,
+   "burial_place": "Cantril Cemetery, Van Buren County, Iowa, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000811",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Iowa, Death Records, 1904-1951 - Rachel E. Klinefelter-Pierce (Rachel Emma Moon), died 11 Aug 1914, Van Buren, Iowa, burial Cantril Cemetery (FamilySearch, ARK 1:1:QP82-5KQB, read 15 Dec 2026)"
+    ],
+    "Buried": [
+     "Iowa, Death Records, 1904-1951 - Rachel E. Klinefelter-Pierce (Rachel Emma Moon), died 11 Aug 1914, Van Buren, Iowa, burial Cantril Cemetery (FamilySearch, ARK 1:1:QP82-5KQB, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000804",
+   "name": "Ruth H. Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000812"
+   ],
+   "children": [
+    "I29338000819",
+    "I29338000820",
+    "I29338000821",
+    "I29338000822",
+    "I29338000823",
+    "I29338000824",
+    "I29338000825",
+    "I29338000826"
+   ],
+   "sex": "F",
+   "birth_date": "3 JUN 1843",
+   "birth_md": "06-03",
+   "birth_place": null,
+   "birth_year": 1843,
+   "death_date": "15 SEP 1911",
+   "death_md": "09-15",
+   "death_place": "Rawlins, Carbon County, Wyoming, USA",
+   "death_year": 1911,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000812",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29338000595",
@@ -22277,6 +24530,51 @@
    "sources": {
     "Born": [
      "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000801",
+   "name": "William Nixon Moon",
+   "surname": "Moon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000783",
+   "mother": "I29338000784",
+   "spouses": [
+    "I29338000810"
+   ],
+   "children": [
+    "I29338000814"
+   ],
+   "sex": "M",
+   "birth_date": "14 OCT 1833",
+   "birth_md": "10-14",
+   "birth_place": "Ohio, USA",
+   "birth_year": 1833,
+   "death_date": "2 JUL 1898",
+   "death_md": "07-02",
+   "death_place": "Iowa, USA",
+   "death_year": 1898,
+   "burial_date": null,
+   "burial_place": "Albia, Monroe County, Iowa, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000810",
+     "date": "ABT 1855",
+     "place": "Indiana, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1850, District 28, Lee County, Iowa, household 1020 - Jeremiah Moon (age read 51 or 57, b. Tennessee), wife indexed 'Roache' (Rachel), 48, and children Nixon 18, Havilah 15, Rachel 8, Ruth 6, Susannah B. 3 (FamilySearch, ARK 1:1:MZ4F-XLR, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Iowa, County Death Records, 1880-1992 - William Nixon Moon, died 2 Jul 1898, Iowa, burial Albia, Monroe County (FamilySearch, ARK 1:1:QVMF-B9QV, read 15 Dec 2026)"
+    ],
+    "Buried": [
+     "Iowa, County Death Records, 1880-1992 - William Nixon Moon, died 2 Jul 1898, Iowa, burial Albia, Monroe County (FamilySearch, ARK 1:1:QVMF-B9QV, read 15 Dec 2026)"
     ]
    }
   },
@@ -22873,10 +25171,15 @@
    "marriages": [
     {
      "spouse": "I29334277380",
-     "date": "Oct 29 1809",
-     "place": "Minot, Androscoggin, ME"
+     "date": "28 Oct 1809",
+     "place": "New Gloucester, Maine, USA"
     }
-   ]
+   ],
+   "sources": {
+    "Married": [
+     "Maine, Marriages - marriage notice of John Jumper and Abigail Nash, 28 Oct 1809, New Gloucester, Maine (FamilySearch, ARK 1:1:F46Q-Z6D, read 15 Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29338000050",
@@ -23074,6 +25377,57 @@
     "I18109010287"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000784",
+   "name": "Rachel Nixon",
+   "surname": "Nixon",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000783"
+   ],
+   "children": [
+    "I29338000593",
+    "I29338000797",
+    "I29338000798",
+    "I29338000799",
+    "I29338000800",
+    "I29338000801",
+    "I29338000802",
+    "I29338000803",
+    "I29338000804",
+    "I29338000805"
+   ],
+   "sex": "F",
+   "birth_date": "5 NOV 1802",
+   "birth_md": "11-05",
+   "birth_place": null,
+   "birth_year": 1802,
+   "death_date": "28 AUG 1859",
+   "death_md": "08-28",
+   "death_place": "Iowa, USA",
+   "death_year": 1859,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000783",
+     "date": "15 APR 1819",
+     "place": "Clear Creek Monthly Meeting, Clinton County, Ohio, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Clear Creek Monthly Meeting: MOON list (Jeremiah, son of Daniel & Ruth; the family received from Lost Creek MM, Tennessee, 30 Sep 1808) and NIXON list (Rachel, daughter of Mary, b. 5 Nov 1802, m. Jeremiah Moon 15 Apr 1819) (FamilySearch Digital Library item 202695, search-only OCR, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Clear Creek Monthly Meeting: MOON list (Jeremiah, son of Daniel & Ruth; the family received from Lost Creek MM, Tennessee, 30 Sep 1808) and NIXON list (Rachel, daughter of Mary, b. 5 Nov 1802, m. Jeremiah Moon 15 Apr 1819) (FamilySearch Digital Library item 202695, search-only OCR, read 15 Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29338000520",
@@ -24169,6 +26523,1200 @@
     "I29335895784"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000780",
+   "name": "Thomas Osborn",
+   "surname": "Osborn",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000781"
+   ],
+   "children": [
+    "I29338000594"
+   ],
+   "sex": "M",
+   "birth_date": "23 FEB 1800",
+   "birth_md": "02-23",
+   "birth_place": "Orange County, North Carolina, USA",
+   "birth_year": 1800,
+   "death_date": "18 JUL 1838",
+   "death_md": "07-18",
+   "death_place": null,
+   "death_year": 1838,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000781",
+     "date": "1817",
+     "place": "Wilmington, Union Township, Clinton County, Ohio, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Springfield Monthly Meeting, Osborn family list, pp. 590-591: Thomas Osborn (b. 1800) and his children William, Susanna, Adam, Peter, Katherine, Mary, Elisha B. and Margaret (FamilySearch, DGS 8129311, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Ohio, County Marriages, 1789-2016 - Thomas Osborn and Margaret Rinard, married 1817, Wilmington, Union Township, Clinton County, Ohio (FamilySearch, ARK 1:1:XD47-WJX, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Springfield Monthly Meeting, Osborn family list, pp. 590-591: Thomas Osborn (b. 1800) and his children William, Susanna, Adam, Peter, Katherine, Mary, Elisha B. and Margaret (FamilySearch, DGS 8129311, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000594",
+   "name": "Susannah Osburn",
+   "surname": "Osburn",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000780",
+   "mother": "I29338000781",
+   "spouses": [
+    "I29338000593"
+   ],
+   "children": [
+    "I29338000595",
+    "I29338000596",
+    "I18109010228",
+    "I29338000597",
+    "I29338000598",
+    "I29338000599",
+    "I29338000600",
+    "I29338000601",
+    "I29338000782"
+   ],
+   "sex": "F",
+   "birth_date": "23 APR 1821",
+   "birth_md": "04-23",
+   "birth_place": "Ohio, USA",
+   "birth_year": 1821,
+   "death_date": "23 OCT 1906",
+   "death_md": "10-23",
+   "death_place": "Ackworth, Warren County, Iowa, USA",
+   "death_year": 1906,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000593",
+     "date": "18 MAY 1842",
+     "place": "Springfield Monthly Meeting, Clinton County, Ohio, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Find a Grave Index - George Hodgson Moon (18 Apr 1823 - 1916) and Susanna Barbara Osborn Moon (23 Apr 1821 - 23 Oct 1906), Ackworth Cemetery, Ackworth, Warren County, Iowa; memorial 20389832; the shared stone gives George's birth only, no death date carved (FamilySearch, ARK 1:1:QVVV-SY81, read 15 Dec 2026)",
+     "United States Census, 1860, Pleasant Ridge Township, Lee County, Iowa, p. 10 - household of George Moon (FamilySearch, read from the sheet Dec 2026)"
+    ],
+    "Married": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Springfield Monthly Meeting abstracts, Osburn section, pp. 590-591: \"1842, 5, 18. Susanna m George MOON\" (FamilySearch, DGS 8129311, image 342, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Iowa, County Death Records, 1880-1992 - Susanna Moon, died 23 Oct 1906, Ackworth, Warren County, Iowa; father named as Thos Osborn; Certificate No. 47 (FamilySearch, ARK 1:1:QVMN-V6JX, read 15 Dec 2026)",
+     "Iowa, Death Records, 1904-1951 - Susanna Moon, died 23 Oct 1906, Ackworth, Warren County, Iowa; father named as Thomas Osborn; Document 910382 (FamilySearch, ARK 1:1:QPJG-V5J8, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000908",
+   "name": "Alice M. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000901",
+   "mother": "I29338000903",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1851",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1851,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000869",
+   "name": "Anna Belle Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [
+    "I29338000875"
+   ],
+   "children": [
+    "I29338000878"
+   ],
+   "sex": "F",
+   "birth_date": "14 JUN 1865",
+   "birth_md": "06-14",
+   "birth_place": "Seneca, Green Lake, Wisconsin, USA",
+   "birth_year": 1865,
+   "death_date": "13 JUN 1905",
+   "death_md": "06-13",
+   "death_place": null,
+   "death_year": 1905,
+   "burial_date": null,
+   "burial_place": "Westerville Cemetery, Westerville, Custer, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000875",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1880 U.S. Census, Precinct 7, Custer County, Nebraska - George F. Paine household"
+    ],
+    "Died": [
+     "Find a Grave Index - Anna Belle Paine Barcus (1865-1905), Westerville Cemetery"
+    ],
+    "Buried": [
+     "Find a Grave Index - Anna Belle Paine Barcus (1865-1905), Westerville Cemetery"
+    ]
+   }
+  },
+  {
+   "id": "I29338000909",
+   "name": "Arravesta O. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000901",
+   "mother": "I29338000903",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1853",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1853,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000900",
+   "name": "Betsey Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [
+    "I29338000906"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1817",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1817,
+   "death_date": "7 JUN 1851",
+   "death_md": "06-07",
+   "death_place": "Baldwin, Cumberland, Maine, USA",
+   "death_year": 1851,
+   "burial_date": null,
+   "burial_place": "Paine Smith Larrabee Cemetery, Baldwin, Cumberland, Maine, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000906",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ],
+    "Died": [
+     "Maine, Faylene Hutton Cemetery Collection - Betsey Sanborn burial, Baldwin, 1851"
+    ],
+    "Buried": [
+     "Maine, Faylene Hutton Cemetery Collection - Betsey Sanborn burial, Baldwin, 1851"
+    ]
+   }
+  },
+  {
+   "id": "I29338000910",
+   "name": "Charles H. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000901",
+   "mother": "I29338000903",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1855",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1855,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000892",
+   "name": "Clifton Alvon Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000879",
+   "mother": "I29338000887",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "8 OCT 1914",
+   "birth_md": "10-08",
+   "birth_place": "Custer, Nebraska, USA",
+   "birth_year": 1914,
+   "death_date": "10 APR 1929",
+   "death_md": "04-10",
+   "death_place": null,
+   "death_year": 1929,
+   "burial_date": null,
+   "burial_place": "Ansley Cemetery, Ansley, Custer, Nebraska, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave Memorial 40299201 - Clifton Alvon Paine (1914-1929), Ansley Cemetery"
+    ],
+    "Died": [
+     "Find a Grave Memorial 40299201 - Clifton Alvon Paine (1914-1929), Ansley Cemetery"
+    ],
+    "Buried": [
+     "Find a Grave Memorial 40299201 - Clifton Alvon Paine (1914-1929), Ansley Cemetery"
+    ]
+   }
+  },
+  {
+   "id": "I29338000897",
+   "name": "David Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000898",
+    "I29338000907"
+   ],
+   "children": [
+    "I29338000899",
+    "I29338000900",
+    "I29338000862",
+    "I29338000901",
+    "I29338000902"
+   ],
+   "sex": "M",
+   "birth_date": "20 MAY 1784",
+   "birth_md": "05-20",
+   "birth_place": "Gorham, Cumberland, Maine, USA",
+   "birth_year": 1784,
+   "death_date": "15 NOV 1864",
+   "death_md": "11-15",
+   "death_place": "Baldwin, Cumberland, Maine, USA",
+   "death_year": 1864,
+   "burial_date": null,
+   "burial_place": "Paine Smith Larrabee Cemetery, Baldwin, Cumberland, Maine, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000898",
+     "date": "17 MAR 1808",
+     "place": "Buxton, York, Maine, USA"
+    },
+    {
+     "spouse": "I29338000907",
+     "date": "22 OCT 1859",
+     "place": "Baldwin, Cumberland, Maine, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Maine, Births and Christenings, 1739-1900 - David Paine, Gorham, 1784 (index)"
+    ],
+    "Married": [
+     "Maine, Church Records, 1734-1907 - David Paine and Betsey Lamb marriage, Buxton, 1808",
+     "Maine, Vital Records, 1670-1921 - David Paine and Mary Davis marriage, Baldwin, 1859"
+    ],
+    "Died": [
+     "Maine, Vital Records, 1670-1921 - David Paine death, Baldwin, 1864 (index)",
+     "Maine, Faylene Hutton Cemetery Collection - David Paine burial, Baldwin"
+    ],
+    "Buried": [
+     "Maine, Faylene Hutton Cemetery Collection - David Paine burial, Baldwin"
+    ]
+   }
+  },
+  {
+   "id": "I29338000883",
+   "name": "Elsie Olive Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "27 APR 1895",
+   "birth_md": "04-27",
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1895,
+   "death_date": "5 FEB 1980",
+   "death_md": "02-05",
+   "death_place": null,
+   "death_year": 1980,
+   "burial_date": null,
+   "burial_place": "Cedar Memorial Park, Cedar Rapids, Linn, Iowa, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave Index - Elsie Olive Paine Pierce (1895-1980)"
+    ],
+    "Died": [
+     "Find a Grave Index - Elsie Olive Paine Pierce (1895-1980)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Elsie Olive Paine Pierce (1895-1980)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000870",
+   "name": "Emma Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [
+    "I29338000876"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1868",
+   "birth_md": null,
+   "birth_place": "Wisconsin, USA",
+   "birth_year": 1868,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000876",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1870 U.S. Census, Wisconsin - George F. Paine household (two enumerations)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000884",
+   "name": "George Clifford Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [
+    "I29338000889",
+    "I29338000890",
+    "I29338000893"
+   ],
+   "children": [
+    "I29338000894"
+   ],
+   "sex": "M",
+   "birth_date": "16 JUL 1897",
+   "birth_md": "07-16",
+   "birth_place": "Ansley, Custer, Nebraska, USA",
+   "birth_year": 1897,
+   "death_date": "17 JUN 1967",
+   "death_md": "06-17",
+   "death_place": "Los Angeles, California, USA",
+   "death_year": 1967,
+   "burial_date": null,
+   "burial_place": "Kearney Cemetery, Kearney, Buffalo, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000889",
+     "withheld": true
+    },
+    {
+     "spouse": "I29338000890",
+     "withheld": true
+    },
+    {
+     "spouse": "I29338000893",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1900 U.S. Census, Ansley, Custer County, Nebraska - George E. Paine household"
+    ],
+    "Died": [
+     "California Death Index and Find a Grave - George Clifford Paine (1897-1967)"
+    ],
+    "Buried": [
+     "California Death Index and Find a Grave - George Clifford Paine (1897-1967)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000868",
+   "name": "George Everett Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [
+    "I29338000874"
+   ],
+   "children": [
+    "I29338000879",
+    "I29338000880",
+    "I29338000881",
+    "I29338000882",
+    "I29338000883",
+    "I29338000884",
+    "I29338000885",
+    "I29338000886"
+   ],
+   "sex": "M",
+   "birth_date": "27 MAR 1862",
+   "birth_md": "03-27",
+   "birth_place": "Berlin, Green Lake, Wisconsin, USA",
+   "birth_year": 1862,
+   "death_date": "15 APR 1929",
+   "death_md": "04-15",
+   "death_place": null,
+   "death_year": 1929,
+   "burial_date": null,
+   "burial_place": "Ansley Cemetery, Ansley, Custer, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000874",
+     "date": "24 FEB 1887",
+     "place": "Westerville, Custer, Nebraska, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1880 U.S. Census, Precinct 7, Custer County, Nebraska - George F. Paine household"
+    ],
+    "Died": [
+     "BillionGraves Index - George Everett Paine (1862-1929), Ansley Cemetery"
+    ],
+    "Buried": [
+     "BillionGraves Index - George Everett Paine (1862-1929), Ansley Cemetery"
+    ]
+   }
+  },
+  {
+   "id": "I29338000862",
+   "name": "George Frederick Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [
+    "I29333262829"
+   ],
+   "children": [
+    "I29338000864",
+    "I29338000865",
+    "I29338000866",
+    "I29338000867",
+    "I29338000868",
+    "I29338000869",
+    "I29338000870",
+    "I29338000871"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1819",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1819,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29333262829",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000886",
+   "name": "Glen Elwyn Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [
+    "I29338000891"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "8 DEC 1903",
+   "birth_md": "12-08",
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1903,
+   "death_date": "15 MAR 1988",
+   "death_md": "03-15",
+   "death_place": null,
+   "death_year": 1988,
+   "burial_date": null,
+   "burial_place": "Rose Hill Cemetery, Callaway, Custer, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000891",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Find a Grave Index - Glen Elwyn Paine (1903-1988)"
+    ],
+    "Died": [
+     "Find a Grave Index - Glen Elwyn Paine (1903-1988)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Glen Elwyn Paine (1903-1988)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000866",
+   "name": "Harriet E. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1855",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1855,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000885",
+   "name": "Helen Elizabeth Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "2 JAN 1900",
+   "birth_md": "01-02",
+   "birth_place": "Ansley, Custer, Nebraska, USA",
+   "birth_year": 1900,
+   "death_date": "11 JUN 1996",
+   "death_md": "06-11",
+   "death_place": "Fort Collins, Larimer, Colorado, USA",
+   "death_year": 1996,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "SSDI / NUMIDENT / Find a Grave - Helen Elizabeth Paine (1900-1996)"
+    ],
+    "Died": [
+     "SSDI / NUMIDENT / Find a Grave - Helen Elizabeth Paine (1900-1996)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000879",
+   "name": "Jesse Lee Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [
+    "I29338000887",
+    "I29338000888"
+   ],
+   "children": [
+    "I29338000892"
+   ],
+   "sex": "M",
+   "birth_date": "13 DEC 1887",
+   "birth_md": "12-13",
+   "birth_place": "Ansley, Custer, Nebraska, USA",
+   "birth_year": 1887,
+   "death_date": "18 MAR 1936",
+   "death_md": "03-18",
+   "death_place": "Olympia, Thurston, Washington, USA",
+   "death_year": 1936,
+   "burial_date": "23 MAR 1936",
+   "burial_place": "Tacoma, Pierce, Washington, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000887",
+     "date": "1909",
+     "place": "Ringgold, Iowa, USA"
+    },
+    {
+     "spouse": "I29338000888",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "World War I Draft Registration - Jesse Lee Paine"
+    ],
+    "Married": [
+     "Iowa Marriage Record, Ringgold County, 1909 - Jesse Lee Paine and Estella Myrtle Dady"
+    ],
+    "Died": [
+     "Washington Death Certificate - Jesse Lee Paine (1936)"
+    ],
+    "Buried": [
+     "Washington Death Certificate - Jesse Lee Paine (1936)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000880",
+   "name": "Lynn Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "24 JUL 1889",
+   "birth_md": "07-24",
+   "birth_place": "Ansley, Custer, Nebraska, USA",
+   "birth_year": 1889,
+   "death_date": "20 NOV 1952",
+   "death_md": "11-20",
+   "death_place": null,
+   "death_year": 1952,
+   "burial_date": null,
+   "burial_place": "Broken Bow Cemetery, Broken Bow, Custer, Nebraska, USA",
+   "sources": {
+    "Born": [
+     "World War I Draft Registration - Lynn Paine"
+    ],
+    "Died": [
+     "Find a Grave / BillionGraves Indexes - Lynn Paine and Samuel J. Paine burials"
+    ],
+    "Buried": [
+     "Find a Grave / BillionGraves Indexes - Lynn Paine and Samuel J. Paine burials"
+    ]
+   }
+  },
+  {
+   "id": "I29338000865",
+   "name": "Margaret E. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [
+    "I29338000873"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1853",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1853,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000873",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000867",
+   "name": "Martha M. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1860",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1860,
+   "death_date": "BEF 1870",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1870,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household"
+    ],
+    "Died": [
+     "1870 U.S. Census, Wisconsin - George F. Paine household (two enumerations)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000864",
+   "name": "Mary Ette Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [
+    "I29338000872"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1852",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1852,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000872",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000878",
+   "name": "Merle Reuben Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": "I29338000869",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1891",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1891,
+   "death_date": "1945",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1945,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1900 U.S. Census, Westerville Township, Custer County, Nebraska - George F. Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000899",
+   "name": "Nancy Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1808",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1808,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000902",
+   "name": "Phebe L. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1828",
+   "birth_md": null,
+   "birth_place": "Maine, USA",
+   "birth_year": 1828,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000882",
+   "name": "Richard Oren Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "24 JUL 1892",
+   "birth_md": "07-24",
+   "birth_place": "Ansley, Custer, Nebraska, USA",
+   "birth_year": 1892,
+   "death_date": "1 MAY 1975",
+   "death_md": "05-01",
+   "death_place": "Jefferson, Colorado, USA",
+   "death_year": 1975,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "Find a Grave Index - Richard Oren Paine (1892-1975)"
+    ],
+    "Died": [
+     "Find a Grave Index - Richard Oren Paine (1892-1975)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000896",
+   "name": "Ronald W. Paine",
+   "surname": "Paine",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000894",
+   "mother": "I29338000895",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000911",
+   "name": "Rufus B. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000901",
+   "mother": "I29338000903",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1856",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1856,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ]
+   }
+  },
+  {
+   "id": "I29338000881",
+   "name": "Samuel J. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000868",
+   "mother": "I29338000874",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "25 SEP 1890",
+   "birth_md": "09-25",
+   "birth_place": "Ansley, Custer, Nebraska, USA",
+   "birth_year": 1890,
+   "death_date": "10 AUG 1963",
+   "death_md": "08-10",
+   "death_place": "Colorado, USA",
+   "death_year": 1963,
+   "burial_date": null,
+   "burial_place": "Ansley Cemetery, Ansley, Custer, Nebraska, USA",
+   "sources": {
+    "Born": [
+     "World War I Draft Registration - Samuel J. Paine"
+    ],
+    "Died": [
+     "Find a Grave / BillionGraves Indexes - Lynn Paine and Samuel J. Paine burials"
+    ],
+    "Buried": [
+     "Find a Grave / BillionGraves Indexes - Lynn Paine and Samuel J. Paine burials"
+    ]
+   }
+  },
+  {
+   "id": "I29338000901",
+   "name": "Samuel L. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [
+    "I29338000903"
+   ],
+   "children": [
+    "I29338000908",
+    "I29338000909",
+    "I29338000910",
+    "I29338000911"
+   ],
+   "sex": "M",
+   "birth_date": "28 MAR 1821",
+   "birth_md": "03-28",
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1821,
+   "death_date": "3 MAY 1907",
+   "death_md": "05-03",
+   "death_place": "Sebago, Cumberland, Maine, USA",
+   "death_year": 1907,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000903",
+     "date": "4 OCT 1849",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Maine, Vital Records, 1670-1921 - Samuel L. Paine death record, Sebago, 1907"
+    ],
+    "Died": [
+     "Maine, Vital Records, 1670-1921 - Samuel L. Paine death record, Sebago, 1907"
+    ]
+   }
+  },
+  {
+   "id": "I29338000894",
+   "name": "Warren Euclair Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000884",
+   "mother": "I29338000893",
+   "spouses": [
+    "I29338000895"
+   ],
+   "children": [
+    "I29338000896"
+   ],
+   "sex": "M",
+   "birth_date": "21 SEP 1920",
+   "birth_md": "09-21",
+   "birth_place": "Oconto, Custer, Nebraska, USA",
+   "birth_year": 1920,
+   "death_date": "25 JUN 1982",
+   "death_md": "06-25",
+   "death_place": null,
+   "death_year": 1982,
+   "burial_date": null,
+   "burial_place": "Kearney Cemetery, Kearney, Buffalo, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000895",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "U.S. Social Security NUMIDENT - Warren Euclair Paine"
+    ],
+    "Died": [
+     "U.S. Social Security NUMIDENT - Warren Euclair Paine"
+    ],
+    "Buried": [
+     "Find a Grave Memorial 55220689 - Warren E. Paine (1920-1982), Kearney Cemetery"
+    ]
+   }
+  },
+  {
+   "id": "I29338000871",
+   "name": "William B. Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000862",
+   "mother": "I29333262829",
+   "spouses": [
+    "I29338000877"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "JUL 1870",
+   "birth_md": null,
+   "birth_place": "Wisconsin, USA",
+   "birth_year": 1870,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000877",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1880 U.S. Census, Precinct 7, Custer County, Nebraska - George F. Paine household"
+    ]
+   }
   },
   {
    "id": "I29338000573",
@@ -25462,6 +29010,45 @@
    "mother": "I29334890218",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000809",
+   "name": "Abel Perkins",
+   "surname": "Perkins",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000799"
+   ],
+   "children": [
+    "I29338000853"
+   ]
+  },
+  {
+   "id": "I29338000853",
+   "name": "Oscar Perkins",
+   "surname": "Perkins",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000809",
+   "mother": "I29338000799",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "4 AUG 1876",
+   "birth_md": "08-04",
+   "birth_place": "Clifton, Washington County, Kansas, USA",
+   "birth_year": 1876,
+   "death_date": "8 JUL 1952",
+   "death_md": "07-08",
+   "death_place": "Bow, Skagit County, Washington, USA",
+   "death_year": 1952,
+   "burial_date": null,
+   "burial_place": null
   },
   {
    "id": "I29338000648",
@@ -27130,52 +30717,6 @@
    }
   },
   {
-   "id": "I29333262826",
-   "name": "Harriet Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "F",
-   "birth_date": "02 MAR 1839",
-   "birth_md": "03-02",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1839,
-   "death_date": "1853",
-   "death_md": null,
-   "death_place": null,
-   "death_year": 1853,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
-   "id": "I29333262613",
-   "name": "Isabella B Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "F",
-   "birth_date": "01 May 1829",
-   "birth_md": "05-01",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1829,
-   "death_date": "15 January 1914",
-   "death_md": "01-15",
-   "death_place": "Harrison, Cumberland, Maine, USA",
-   "death_year": 1914,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
    "id": "I29333262827",
    "name": "Isabella S Ridlon",
    "surname": "Ridlon",
@@ -27184,11 +30725,13 @@
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
+   "spouses": [
+    "I29338000861"
+   ],
    "children": [],
    "sex": "F",
-   "birth_date": "06 MAY 1829",
-   "birth_md": "05-06",
+   "birth_date": "11 MAY 1829",
+   "birth_md": "05-11",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1829,
    "death_date": "15 JAN 1914",
@@ -27196,7 +30739,18 @@
    "death_place": "Harrison, Cumberland, Maine, USA",
    "death_year": 1914,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000861",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Bridgton, Maine birth register (Vital records: Bridgton, Births 1794-1892), pages 52-53, image 34 - family of William Ridlon"
+    ]
+   }
   },
   {
    "id": "I29333262817",
@@ -27230,42 +30784,33 @@
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
+   "spouses": [
+    "I29338000859"
+   ],
    "children": [],
    "sex": "M",
    "birth_date": "10 December 1819",
    "birth_md": "12-10",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1819,
-   "death_date": "1836",
-   "death_md": null,
-   "death_place": null,
-   "death_year": 1836,
+   "death_date": "14 DEC 1891",
+   "death_md": "12-14",
+   "death_place": "Hollis, York, Maine, USA",
+   "death_year": 1891,
    "burial_date": null,
-   "burial_place": null
-  },
-  {
-   "id": "I29333262828",
-   "name": "John Mills Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "10 DEC 1819",
-   "birth_md": "12-10",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1819,
-   "death_date": "1836",
-   "death_md": null,
-   "death_place": null,
-   "death_year": 1836,
-   "burial_date": null,
-   "burial_place": null
+   "burial_place": "Bonny Eagle Cemetery, Hollis, York, Maine, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000859",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Bridgton, Maine birth register (Vital records: Bridgton, Births 1794-1892), pages 52-53, image 34 - family of William Ridlon",
+     "Maine Vital Records - birth of John Mills Ridlon, 10 Dec 1819, Bridgton"
+    ]
+   }
   },
   {
    "id": "I29333262815",
@@ -27291,29 +30836,6 @@
    "burial_place": null
   },
   {
-   "id": "I29333262614",
-   "name": "Lydia Ann C Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "F",
-   "birth_date": "04 February 1832",
-   "birth_md": "02-04",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1832,
-   "death_date": "1846",
-   "death_md": null,
-   "death_place": null,
-   "death_year": 1846,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
    "id": "I29333262829",
    "name": "Lydia Ann Ridlon",
    "surname": "Ridlon",
@@ -27322,65 +30844,79 @@
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "I29338000862"
+   ],
+   "children": [
+    "I29338000864",
+    "I29338000865",
+    "I29338000866",
+    "I29338000867",
+    "I29338000868",
+    "I29338000869",
+    "I29338000870",
+    "I29338000871"
+   ],
    "sex": "F",
-   "birth_date": "24 FEB 1832",
-   "birth_md": "02-24",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1832,
-   "death_date": "1846",
-   "death_md": null,
-   "death_place": "Bridgton, Cumberland, Maine, USA",
-   "death_year": 1846,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
-   "id": "I29333262830",
-   "name": "Margaret Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "F",
-   "birth_date": "04 FEB 1826",
+   "birth_date": "4 FEB 1832",
    "birth_md": "02-04",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1826,
-   "death_date": "1840",
+   "birth_year": 1832,
+   "death_date": "1890",
    "death_md": null,
-   "death_place": ", , California, USA",
-   "death_year": 1840,
+   "death_place": "Westerville, Custer, Nebraska, USA",
+   "death_year": 1890,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Westerville Cemetery, Westerville, Custer, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000862",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Bridgton, Maine birth register (Vital records: Bridgton, Births 1794-1892), pages 52-53, image 34 - family of William Ridlon"
+    ],
+    "Died": [
+     "BillionGraves Index - Lydia A. Paine (1832-1890), Westerville Cemetery"
+    ],
+    "Buried": [
+     "BillionGraves Index - Lydia A. Paine (1832-1890), Westerville Cemetery"
+    ]
+   }
   },
   {
    "id": "I29333262611",
-   "name": "Marguret C Ridlon",
+   "name": "Margaret C Ridlon",
    "surname": "Ridlon",
    "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
+   "spouses": [
+    "I29338000860"
+   ],
    "children": [],
    "sex": "F",
    "birth_date": "04 February 1826",
    "birth_md": "02-04",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1826,
-   "death_date": "1840",
+   "death_date": null,
    "death_md": null,
-   "death_place": ", , California, USA",
-   "death_year": 1840,
+   "death_place": null,
+   "death_year": null,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000860",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I29333262816",
@@ -27429,50 +30965,40 @@
    "burial_place": null
   },
   {
-   "id": "I29333262615",
-   "name": "Matida Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "F",
-   "birth_date": "10 July 1843",
-   "birth_md": "07-10",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1843,
-   "death_date": "1857",
-   "death_md": null,
-   "death_place": "Sebago, Cumberland, Maine, USA",
-   "death_year": 1857,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
    "id": "I29333262832",
-   "name": "Matilda Ridlon",
+   "name": "Matilda Ruth Ridlon",
    "surname": "Ridlon",
    "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
+   "spouses": [
+    "I29338000863"
+   ],
    "children": [],
    "sex": "F",
    "birth_date": "10 JUL 1843",
    "birth_md": "07-10",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1843,
-   "death_date": "1857",
-   "death_md": null,
+   "death_date": "11 JUN 1881",
+   "death_md": "06-11",
    "death_place": "Sebago, Cumberland, Maine, USA",
-   "death_year": 1857,
+   "death_year": 1881,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Sebago Center Cemetery, Sebago, Cumberland, Maine, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000863",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Find a Grave index - Matilda Ruth Ridlon Henisson, died 11 Jun 1881, Sebago Center Cemetery, Sebago, Maine"
+    ]
+   }
   },
   {
    "id": "I29333262819",
@@ -27499,7 +31025,7 @@
   },
   {
    "id": "I29333262612",
-   "name": "Osbone C Ridlon",
+   "name": "Osborn C Ridlon",
    "surname": "Ridlon",
    "living": false,
    "line": "Connected family",
@@ -27513,33 +31039,10 @@
    "birth_md": "02-15",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1828,
-   "death_date": "05 December 1890",
-   "death_md": "12-05",
-   "death_place": "Osborn, Hancock, Maine, USA",
-   "death_year": 1890,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
-   "id": "I29333262833",
-   "name": "Osborn G Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "15 FEB 1828",
-   "birth_md": "02-15",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1828,
-   "death_date": "05 DEC 1890",
-   "death_md": "12-05",
-   "death_place": "Osborn, Hancock, Maine, USA",
-   "death_year": 1890,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
    "burial_date": null,
    "burial_place": null
   },
@@ -27621,19 +31124,37 @@
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
+   "spouses": [
+    "I29338000856"
+   ],
    "children": [],
    "sex": "M",
-   "birth_date": "27 May 1816",
-   "birth_md": "05-27",
+   "birth_date": "27 Mar 1816",
+   "birth_md": "03-27",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1816,
-   "death_date": "Unknow",
-   "death_md": null,
-   "death_place": "Juanita, Nebraska, USA",
-   "death_year": null,
+   "death_date": "19 JAN 1886",
+   "death_md": "01-19",
+   "death_place": "Minden, Kearney, Nebraska, USA",
+   "death_year": 1886,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "Minden Cemetery, Minden, Kearney, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000856",
+     "date": "15 NOV 1836",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Bridgton, Maine birth register (Vital records: Bridgton, Births 1794-1892), pages 52-53, image 34 - family of William Ridlon",
+     "Maine Vital Records - birth of Robert Martin Ridlon, 27 Mar 1816, Bridgton"
+    ],
+    "Died": [
+     "Find a Grave - Robert Martin Ridlon (died 19 Jan 1886) and Paulena Hazen Chase Ridlon, Minden Cemetery, Minden, Nebraska"
+    ]
+   }
   },
   {
    "id": "I29333262820",
@@ -27682,29 +31203,6 @@
    "burial_place": null
   },
   {
-   "id": "I29333262834",
-   "name": "Thomas B Ridlon",
-   "surname": "Ridlon",
-   "living": false,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "01 JAN 1814",
-   "birth_md": "01-01",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1814,
-   "death_date": "1831",
-   "death_md": null,
-   "death_place": null,
-   "death_year": 1831,
-   "burial_date": null,
-   "burial_place": null
-  },
-  {
    "id": "I29333262608",
    "name": "Thomas D Ridlon",
    "surname": "Ridlon",
@@ -27713,19 +31211,36 @@
    "lines": [],
    "father": "I29333262605",
    "mother": "I29333262606",
-   "spouses": [],
+   "spouses": [
+    "I29338000855"
+   ],
    "children": [],
    "sex": "M",
    "birth_date": "01 January 1814",
    "birth_md": "01-01",
    "birth_place": "Bridgton, Cumberland, Maine, USA",
    "birth_year": 1814,
-   "death_date": "unknown",
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
+   "death_date": "8 DEC 1888",
+   "death_md": "12-08",
+   "death_place": "Bridgton, Cumberland, Maine, USA",
+   "death_year": 1888,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": "South Bridgton Cemetery, Bridgton, Cumberland, Maine, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000855",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Bridgton, Maine birth register (Vital records: Bridgton, Births 1794-1892), pages 52-53, image 34 - family of William Ridlon",
+     "Maine Vital Records - birth of Thomas Ridlon, 1 Jan 1814, Bridgton"
+    ],
+    "Died": [
+     "Find a Grave index - Thomas Ridlon, died 8 Dec 1888, South Bridgton Cemetery, Bridgton, Maine"
+    ]
+   }
   },
   {
    "id": "I29333262809",
@@ -27833,26 +31348,17 @@
     "I29333262825"
    ],
    "children": [
-    "I29333262834",
     "I29333262608",
     "I29333262607",
-    "I29333262828",
     "I29333262609",
-    "I29333262835",
     "I29333262610",
-    "I29333262830",
     "I29333262611",
-    "I29333262833",
     "I29333262612",
-    "I29333262613",
     "I29333262827",
-    "I29333262614",
     "I29333262829",
     "I29333262831",
     "I18109010241",
-    "I29333262826",
-    "I29333262832",
-    "I29333262615"
+    "I29333262832"
    ],
    "sex": "M",
    "birth_date": "26 February 1792",
@@ -27884,27 +31390,49 @@
    }
   },
   {
-   "id": "I29333262835",
-   "name": "William Ridlon",
-   "surname": "Ridlon",
+   "id": "I29338000781",
+   "name": "Margaret Rinard",
+   "surname": "Rinard",
    "living": false,
    "line": "Connected family",
    "lines": [],
-   "father": "I29333262605",
-   "mother": "I29333262606",
-   "spouses": [],
-   "children": [],
-   "sex": "M",
-   "birth_date": "22 NOV 1823",
-   "birth_md": "11-22",
-   "birth_place": "Bridgton, Cumberland, Maine, USA",
-   "birth_year": 1823,
-   "death_date": "02 NOV 1845",
-   "death_md": "11-02",
-   "death_place": "Bridgton, Cumberland, Maine, USA",
-   "death_year": 1845,
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000780"
+   ],
+   "children": [
+    "I29338000594"
+   ],
+   "sex": "F",
+   "birth_date": "10 MAR 1796",
+   "birth_md": "03-10",
+   "birth_place": null,
+   "birth_year": 1796,
+   "death_date": "15 DEC 1866",
+   "death_md": "12-15",
+   "death_place": "Blue River, Hancock County, Indiana, USA",
+   "death_year": 1866,
    "burial_date": null,
-   "burial_place": null
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000780",
+     "date": "1817",
+     "place": "Wilmington, Union Township, Clinton County, Ohio, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Springfield Monthly Meeting, Osborn family list, pp. 590-591: Thomas Osborn (b. 1800) and his children William, Susanna, Adam, Peter, Katherine, Mary, Elisha B. and Margaret (FamilySearch, DGS 8129311, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Ohio, County Marriages, 1789-2016 - Thomas Osborn and Margaret Rinard, married 1817, Wilmington, Union Township, Clinton County, Ohio (FamilySearch, ARK 1:1:XD47-WJX, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Hinshaw, Encyclopedia of American Quaker Genealogy, Vol. V (Ohio) - Springfield Monthly Meeting, Osborn family list, pp. 590-591: Thomas Osborn (b. 1800) and his children William, Susanna, Adam, Peter, Katherine, Mary, Elisha B. and Margaret (FamilySearch, DGS 8129311, read 15 Dec 2026)"
+    ]
+   }
   },
   {
    "id": "I29336320336",
@@ -28167,6 +31695,20 @@
      "place": null
     }
    ]
+  },
+  {
+   "id": "I29338000906",
+   "name": "Robert A. Sanborn",
+   "surname": "Sanborn",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000900"
+   ],
+   "children": []
   },
   {
    "id": "I29338000175",
@@ -31098,7 +34640,8 @@
    "sources": {
     "Born": [
      "Florida Death Index, 1877-1998",
-     "Web: Florida, Find A Grave Index, 1800-2012"
+     "Web: Florida, Find A Grave Index, 1800-2012",
+     "Pensacola News Journal, obituary of Kevin Earl Sanders, 26 February 1976"
     ],
     "Died": [
      "Florida Death Index, 1877-1998",
@@ -31109,7 +34652,8 @@
     "Buried": [
      "Web: Florida, Find A Grave Index, 1800-2012",
      "Kevin Earl Sanders - research session (FamilySearch + public web), 14 November 2026",
-     "Earl Moody Sanders's grandchildren - verification round (Earl group layer 2), 12 Dec 2026 (signed-in FamilySearch)"
+     "Earl Moody Sanders's grandchildren - verification round (Earl group layer 2), 12 Dec 2026 (signed-in FamilySearch)",
+     "Pensacola News Journal, obituary of Kevin Earl Sanders, 26 February 1976"
     ]
    }
   },
@@ -34152,6 +37696,40 @@
    }
   },
   {
+   "id": "I29338000810",
+   "name": "Lucinda Sherod",
+   "surname": "Sherod",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000801"
+   ],
+   "children": [
+    "I29338000814"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1839",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1839,
+   "death_date": "ABT 1904",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1904,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000801",
+     "date": "ABT 1855",
+     "place": "Indiana, USA"
+    }
+   ]
+  },
+  {
    "id": "I29338000764",
    "name": "Jennifer Shytle",
    "surname": "Shytle",
@@ -34528,6 +38106,20 @@
    "children": []
   },
   {
+   "id": "I29338000873",
+   "name": "George Snyder Jr",
+   "surname": "Snyder",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000865"
+   ],
+   "children": []
+  },
+  {
    "id": "I29338000013",
    "name": "Ernest Robert Stabler",
    "surname": "Stabler",
@@ -34577,6 +38169,51 @@
    "children": [
     "I18109010300"
    ]
+  },
+  {
+   "id": "I29338000893",
+   "name": "Ida M. Stairs",
+   "surname": "Stairs",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000884"
+   ],
+   "children": [
+    "I29338000894"
+   ],
+   "sex": "F",
+   "birth_date": "27 NOV 1896",
+   "birth_md": "11-27",
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1896,
+   "death_date": "25 MAR 1982",
+   "death_md": "03-25",
+   "death_place": null,
+   "death_year": 1982,
+   "burial_date": null,
+   "burial_place": "Kearney Cemetery, Kearney, Buffalo, Nebraska, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000884",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Find a Grave - Ida M. Stairs Paine (1896-1982), Kearney Cemetery"
+    ],
+    "Died": [
+     "Find a Grave - Ida M. Stairs Paine (1896-1982), Kearney Cemetery"
+    ],
+    "Buried": [
+     "Find a Grave - Ida M. Stairs Paine (1896-1982), Kearney Cemetery"
+    ]
+   }
   },
   {
    "id": "I29338000014",
@@ -34695,6 +38332,20 @@
      "date": "23 Nov 2026"
     }
    ]
+  },
+  {
+   "id": "I29338000860",
+   "name": "Josiah Stone",
+   "surname": "Stone",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333262611"
+   ],
+   "children": []
   },
   {
    "id": "I18109015289",
@@ -37252,6 +40903,140 @@
    ]
   },
   {
+   "id": "I29338000791",
+   "name": "Benjamin Ladd Wiley",
+   "surname": "Wiley",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000598"
+   ],
+   "children": [
+    "I29338000792",
+    "I29338000793",
+    "I29338000794"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1849",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1849,
+   "death_date": "1892",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1892,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000598",
+     "date": "2 DEC 1869",
+     "place": "Fort Madison, Lee County, Iowa, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Vienna, Johnson County, Illinois - Ben L. Wiley, 31, household: wife Jane (Margaret Jane Moon), 27, b. Iowa; children Maud 10 (b. Nebraska), Geo 4, Benj 11 months (FamilySearch, ARK 1:1:MXVM-VPW, read 15 Dec 2026)"
+    ],
+    "Married": [
+     "Iowa, Marriages, 1809-1992 - Benjamin L. Wiley and Margaret J. Moon, married 2 Dec 1869, Fort Madison, Lee County, Iowa (FamilySearch, ARK 1:1:KCWJ-11Q, read 15 Dec 2026; record image is FamilySearch-Center only)"
+    ],
+    "Died": [
+     "Find a Grave memorial 253081994 - Margaret Jane 'Jennie' Moon Wiley (b. 21 Mar 1852, Iowa, d. 12 Dec 1880, Vienna, Johnson County, Illinois), spouse Benjamin Ladd Wiley (1849-1892), children Maude, George Pembroke and John Benjamin (1879-1940) (read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000793",
+   "name": "George Pembroke Wiley",
+   "surname": "Wiley",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000791",
+   "mother": "I29338000598",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1877",
+   "birth_md": null,
+   "birth_place": "Illinois, USA",
+   "birth_year": 1877,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "Find a Grave memorial 253081994 - Margaret Jane 'Jennie' Moon Wiley (b. 21 Mar 1852, Iowa, d. 12 Dec 1880, Vienna, Johnson County, Illinois), spouse Benjamin Ladd Wiley (1849-1892), children Maude, George Pembroke and John Benjamin (1879-1940) (read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000794",
+   "name": "John Benjamin Wiley",
+   "surname": "Wiley",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000791",
+   "mother": "I29338000598",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "24 JUL 1879",
+   "birth_md": "07-24",
+   "birth_place": null,
+   "birth_year": 1879,
+   "death_date": "1940",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1940,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States World War I Draft Registration Cards - John Benjamin Wiley, born 24 Jul 1879, birthplace given as Des Moines, Polk County, Iowa (FamilySearch, ARK 1:1:7VBR-96ZM, read 15 Dec 2026)"
+    ],
+    "Died": [
+     "Find a Grave memorial 253081994 - Margaret Jane 'Jennie' Moon Wiley (b. 21 Mar 1852, Iowa, d. 12 Dec 1880, Vienna, Johnson County, Illinois), spouse Benjamin Ladd Wiley (1849-1892), children Maude, George Pembroke and John Benjamin (1879-1940) (read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000792",
+   "name": "Maude Wiley",
+   "surname": "Wiley",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000791",
+   "mother": "I29338000598",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1870",
+   "birth_md": null,
+   "birth_place": "Nebraska, USA",
+   "birth_year": 1870,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Vienna, Johnson County, Illinois - Ben L. Wiley, 31, household: wife Jane (Margaret Jane Moon), 27, b. Iowa; children Maud 10 (b. Nebraska), Geo 4, Benj 11 months (FamilySearch, ARK 1:1:MXVM-VPW, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
    "id": "I29336877835",
    "name": "Wallace Archie Wilkinson",
    "surname": "Wilkinson",
@@ -37309,6 +41094,256 @@
     "I29338000405"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000827",
+   "name": "Ana Roberta Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1870",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1870,
+   "death_date": "1953",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1953,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Lynn Grove, Jasper County, Iowa - Sylvester Wimer household: wife Barbra, children Robertie 10, Avis 7, Perry C. 1 (FamilySearch, ARK 1:1:MD2G-MSD, read 15 Dec 2026)",
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000828",
+   "name": "Avis F. Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1872",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1872,
+   "death_date": "1944",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1944,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Lynn Grove, Jasper County, Iowa - Sylvester Wimer household: wife Barbra, children Robertie 10, Avis 7, Perry C. 1 (FamilySearch, ARK 1:1:MD2G-MSD, read 15 Dec 2026)",
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000832",
+   "name": "Barclay J. Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1881",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1881,
+   "death_date": "1918",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1918,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000829",
+   "name": "George Sylvester Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1874",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1874,
+   "death_date": "ABT 1876",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1876,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000834",
+   "name": "Hoyt Sylvester Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1889",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1889,
+   "death_date": "1929",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1929,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000833",
+   "name": "Louva Marie Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1885",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1885,
+   "death_date": "1972",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1972,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000830",
+   "name": "Nizie Mabel Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1877",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1877,
+   "death_date": "ABT 1878",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1878,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000831",
+   "name": "Perry Castor Wimer",
+   "surname": "Wimer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000813",
+   "mother": "I29338000805",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1879",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1879,
+   "death_date": "1933",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1933,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "United States Census, 1880, Lynn Grove, Jasper County, Iowa - Sylvester Wimer household: wife Barbra, children Robertie 10, Avis 7, Perry C. 1 (FamilySearch, ARK 1:1:MD2G-MSD, read 15 Dec 2026)",
+     "United States Census, 1900, Mahaska County, Iowa - Barbara Wimer, married 30 years, 8 children born, 6 living, with Perry C. 21, Bartie 19, Louva 15, Hoyt 11 in the household (FamilySearch, ARK 1:1:M925-NW6, read 15 Dec 2026)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000813",
+   "name": "Sylvester Wimer",
+   "surname": "Wimer",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000805"
+   ],
+   "children": [
+    "I29338000827",
+    "I29338000828",
+    "I29338000829",
+    "I29338000830",
+    "I29338000831",
+    "I29338000832",
+    "I29338000833",
+    "I29338000834"
+   ]
   },
   {
    "id": "I29338000133",
