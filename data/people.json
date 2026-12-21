@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1478,
-  "family_count": 533,
-  "tree_people_count": 1533,
-  "tree_family_count": 554,
-  "living_count": 723,
+  "people_count": 1497,
+  "family_count": 541,
+  "tree_people_count": 1552,
+  "tree_family_count": 562,
+  "living_count": 727,
   "lines": [
    {
     "key": "jehu",
@@ -9095,7 +9095,7 @@
    "birth_year": 1797,
    "death_date": "17 FEB 1865",
    "death_md": "02-17",
-   "death_place": null,
+   "death_place": "Westbrook, Cumberland, Maine, USA",
    "death_year": 1865,
    "burial_date": null,
    "burial_place": null,
@@ -9112,6 +9112,9 @@
     ],
     "Married": [
      "Maine, Vital Records, 1670-1921 - David Paine and Mary Davis marriage, Baldwin, 1859"
+    ],
+    "Died": [
+     "Baldwin, Maine town book - Record of Deaths, year ending 31 Mar 1865 (image 718)"
     ]
    }
   },
@@ -9323,6 +9326,22 @@
      "Emma McKenzie Dixon identification, 16 Nov 2026 (obituary clipping + Neely Cemetery transcription)"
     ]
    }
+  },
+  {
+   "id": "I29338000922",
+   "name": "Laura Dixon",
+   "surname": "Dixon",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000921"
+   ],
+   "children": [
+    "I29338000634"
+   ]
   },
   {
    "id": "I29338000074",
@@ -9624,6 +9643,43 @@
     "I29334833777"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000929",
+   "name": "William Edward Edwards",
+   "surname": "Edwards",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29337205973"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1896",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1896,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29337205973",
+     "date": "21 APR 1924",
+     "place": "Mobile, Mobile County, Alabama, USA"
+    }
+   ],
+   "sources": {
+    "Married": [
+     "Alabama, County Marriages, 1711-1992 - William Edward Edwards and Lillian Lister, 21 April 1924, Mobile, Alabama (FamilySearch ark:/61903/1:1:VRVW-SNR)"
+    ]
+   }
   },
   {
    "id": "I29338000761",
@@ -11788,20 +11844,65 @@
    ]
   },
   {
+   "id": "I29338000921",
+   "name": "Jim Fuqua",
+   "surname": "Fuqua",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000922"
+   ],
+   "children": [
+    "I29338000634"
+   ]
+  },
+  {
    "id": "I29338000634",
    "name": "Rose Inez Fuqua",
    "surname": "Fuqua",
-   "living": true,
+   "living": false,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000921",
+   "mother": "I29338000922",
    "spouses": [
     "I18109010275"
    ],
-   "children": []
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1912",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1912,
+   "death_date": "1945",
+   "death_md": null,
+   "death_place": "Mobile, Mobile, Alabama, USA",
+   "death_year": 1945,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I18109010275",
+     "date": "23 Apr 1941",
+     "place": "Pensacola, Escambia County, Florida, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Alabama Deaths, 1908-1974 - Rosa Inez Saunders, 1945"
+    ],
+    "Married": [
+     "Florida marriage certificate - David Dewitt Sanders and Rose Inez Fuqua, 1941"
+    ],
+    "Died": [
+     "Alabama Deaths, 1908-1974 - Rosa Inez Saunders, 1945"
+    ]
+   }
   },
   {
    "id": "I29338000470",
@@ -12759,8 +12860,8 @@
    "children": []
   },
   {
-   "id": "I29338000872",
-   "name": "S. S. Guile",
+   "id": "I29338000914",
+   "name": "Epha Guile",
    "surname": "Guile",
    "living": true,
    "line": "Connected family",
@@ -12768,9 +12869,70 @@
    "father": null,
    "mother": null,
    "spouses": [
+    "I29338000913"
+   ],
+   "children": [
+    "I29338000872"
+   ]
+  },
+  {
+   "id": "I29338000872",
+   "name": "S. S. Guile",
+   "surname": "Guile",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000913",
+   "mother": "I29338000914",
+   "spouses": [
     "I29338000864"
    ],
-   "children": []
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 14 Nov 1901",
+   "death_md": null,
+   "death_place": "Brandon, Fond du Lac County, Wisconsin, USA",
+   "death_year": 1901,
+   "burial_date": null,
+   "burial_place": "Brandon Cemetery, Brandon, Fond du Lac County, Wisconsin, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000864",
+     "date": "14 SEP 1877",
+     "place": "Milwaukee, Milwaukee, Wisconsin, USA"
+    }
+   ],
+   "sources": {
+    "Married": [
+     "Wisconsin Marriage Record, Milwaukee, 14 Sep 1877 - S. S. Guile and Meltie Paine"
+    ],
+    "Died": [
+     "Brandon Times death notice for Dr. Samuel S. Guile, 14 Nov 1901 (NewspaperArchive index)"
+    ],
+    "Buried": [
+     "Brandon Times death notice for Dr. Samuel S. Guile, 14 Nov 1901 (NewspaperArchive index)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000913",
+   "name": "Walter Guile",
+   "surname": "Guile",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000914"
+   ],
+   "children": [
+    "I29338000872"
+   ]
   },
   {
    "id": "I29338000123",
@@ -14889,7 +15051,7 @@
    ],
    "sources": {
     "Died": [
-     "Will of Bridger Jones, Bulloch County, Georgia, 31 May 1819 (proved 1 Nov 1819)"
+     "Will of Bridger Jones, Bulloch County, Georgia, 1 May 1819 (proved 1 Nov 1819)"
     ]
    }
   },
@@ -16694,9 +16856,12 @@
    ],
    "children": [
     "I29338000899",
+    "I29338000915",
     "I29338000900",
+    "I29338000916",
     "I29338000862",
     "I29338000901",
+    "I29338000917",
     "I29338000902"
    ],
    "sex": "F",
@@ -17119,7 +17284,8 @@
    "mother": null,
    "spouses": [
     "I18109010275",
-    "I29338000262"
+    "I29338000262",
+    "I29338000929"
    ],
    "children": [
     "I29338000263"
@@ -17144,8 +17310,18 @@
     {
      "spouse": "I29338000262",
      "withheld": true
+    },
+    {
+     "spouse": "I29338000929",
+     "date": "21 APR 1924",
+     "place": "Mobile, Mobile County, Alabama, USA"
     }
-   ]
+   ],
+   "sources": {
+    "Married": [
+     "Alabama, County Marriages, 1711-1992 - William Edward Edwards and Lillian Lister, 21 April 1924, Mobile, Alabama (FamilySearch ark:/61903/1:1:VRVW-SNR)"
+    ]
+   }
   },
   {
    "id": "I29334277242",
@@ -18436,6 +18612,180 @@
    }
   },
   {
+   "id": "I29338000920",
+   "name": "Billie Mathews",
+   "surname": "Mathews",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000918",
+   "mother": "I29338000923",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000925",
+   "name": "James Russell Mathews",
+   "surname": "Mathews",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000918",
+   "mother": "I29337205254",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1942",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1942,
+   "death_date": "2023",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 2023,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1950 U.S. Census, Tensas Parish, Louisiana - John Mathews 59, Mary 37, John Pollard 9, James Russell 7, and Anna Ratcliff 16, whose identity is unresolved (Mary Ulmer round, 17 Dec 2026)."
+    ]
+   }
+  },
+  {
+   "id": "I29338000918",
+   "name": "John Henry Mathews",
+   "surname": "Mathews",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29337205254",
+    "I29338000923"
+   ],
+   "children": [
+    "I29338000924",
+    "I29338000925",
+    "I29338000919",
+    "I29338000920"
+   ],
+   "sex": "M",
+   "birth_date": "1890",
+   "birth_md": null,
+   "birth_place": "Arkansas, USA",
+   "birth_year": 1890,
+   "death_date": "1958",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1958,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29337205254",
+     "date": "29 JAN 1937",
+     "place": null
+    },
+    {
+     "spouse": "I29338000923",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1940 U.S. Census, Police Jury Ward 7, Tensas Parish, Louisiana, ED 54-15 - John Mathews 48, wife Mary 27, Quenton 21, Margie 15, John Henry 12, George Thomas 9, Billie 6 (Mary Ulmer round, 17 Dec 2026)."
+    ],
+    "Married": [
+     "Find a Grave, memorial 138275479, Mary Edna Ulmer Mathews (17 Sep 1912 - 4 Sep 1961), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - headstone photograph (inscription: 'MARRIED JAN. 29, 1937') and her obituary from the Monroe News-Star, 5 Sep 1961, naming sons Alfred Sanders Matthews of Arkadelphia, John Pollard Matthews and James Russell Matthews of Tallulah, daughter Mrs. Ann Spann of Vicksburg, sister Mrs. Mack Layfield, and brothers Hubert, Ferman, Shelley and Nollie Ulmer. FamilySearch Find a Grave Index, ARK 1:1:QK16-2FW7. Read from the memorial page in the Mary Ulmer round, 17 Dec 2026."
+    ],
+    "Died": [
+     "Find a Grave, memorial 138275479, Mary Edna Ulmer Mathews (17 Sep 1912 - 4 Sep 1961), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - headstone photograph (inscription: 'MARRIED JAN. 29, 1937') and her obituary from the Monroe News-Star, 5 Sep 1961, naming sons Alfred Sanders Matthews of Arkadelphia, John Pollard Matthews and James Russell Matthews of Tallulah, daughter Mrs. Ann Spann of Vicksburg, sister Mrs. Mack Layfield, and brothers Hubert, Ferman, Shelley and Nollie Ulmer. FamilySearch Find a Grave Index, ARK 1:1:QK16-2FW7. Read from the memorial page in the Mary Ulmer round, 17 Dec 2026."
+    ]
+   }
+  },
+  {
+   "id": "I29338000919",
+   "name": "John Henry Mathews",
+   "surname": "Mathews",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000918",
+   "mother": "I29338000923",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000924",
+   "name": "John Pollard Mathews",
+   "surname": "Mathews",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000918",
+   "mother": "I29337205254",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1940",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1940,
+   "death_date": "2010",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 2010,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1950 U.S. Census, Tensas Parish, Louisiana - John Mathews 59, Mary 37, John Pollard 9, James Russell 7, and Anna Ratcliff 16, whose identity is unresolved (Mary Ulmer round, 17 Dec 2026)."
+    ]
+   }
+  },
+  {
+   "id": "I29338000923",
+   "name": "Luela Mathews",
+   "surname": "Mathews",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000918"
+   ],
+   "children": [
+    "I29338000919",
+    "I29338000920"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1897",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1897,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000918",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1930 U.S. Census, Ward 4, Tensas Parish, Louisiana - John Mathews with wife Luela, 33, and children Winnie 14, Eugene Q. 12, Myrtle M. 8, Marjorie G. 5 and John 2 (Mary Ulmer round, 17 Dec 2026)."
+    ]
+   }
+  },
+  {
    "id": "I18109010249",
    "name": "Susanna Maxwell",
    "surname": "Maxwell",
@@ -19550,6 +19900,20 @@
      "place": "Jackson County, Florida, United States"
     }
    ]
+  },
+  {
+   "id": "I29338000930",
+   "name": "Oedia Louise McDonald",
+   "surname": "McDonald",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29337205742"
+   ],
+   "children": []
   },
   {
    "id": "I29338000770",
@@ -23230,7 +23594,8 @@
     },
     {
      "spouse": "I29337205742",
-     "withheld": true
+     "date": "BEF 1941",
+     "place": "Louisiana, USA"
     }
    ],
    "sources": {
@@ -23239,6 +23604,7 @@
      "U.S., Find A Grave Index, 1600s-Current"
     ],
     "Died": [
+     "GenealogyBank obituary index - Mrs. Vera M. Sanders, Mobile Register, 1972",
      "David Dewitt Sanders Mobile team search, 16 Nov 2026 (web + FamilySearch signed-in session)",
      "Alabama, Deaths  and Burials Index, 1881-1974",
      "U.S., Find A Grave Index, 1600s-Current"
@@ -24773,6 +25139,20 @@
      "withheld": true
     }
    ]
+  },
+  {
+   "id": "I29338000912",
+   "name": "William H. Moore",
+   "surname": "Moore",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000865"
+   ],
+   "children": []
   },
   {
    "id": "I29338000540",
@@ -26843,9 +27223,12 @@
    ],
    "children": [
     "I29338000899",
+    "I29338000915",
     "I29338000900",
+    "I29338000916",
     "I29338000862",
     "I29338000901",
+    "I29338000917",
     "I29338000902"
    ],
    "sex": "M",
@@ -26853,8 +27236,8 @@
    "birth_md": "05-20",
    "birth_place": "Gorham, Cumberland, Maine, USA",
    "birth_year": 1784,
-   "death_date": "15 NOV 1864",
-   "death_md": "11-15",
+   "death_date": "25 NOV 1864",
+   "death_md": "11-25",
    "death_place": "Baldwin, Cumberland, Maine, USA",
    "death_year": 1864,
    "burial_date": null,
@@ -26881,6 +27264,7 @@
     ],
     "Died": [
      "Maine, Vital Records, 1670-1921 - David Paine death, Baldwin, 1864 (index)",
+     "Baldwin, Maine town book - Record of Deaths, year ending 31 Mar 1865 (image 718)",
      "Maine, Faylene Hutton Cemetery Collection - David Paine burial, Baldwin"
     ],
     "Buried": [
@@ -26940,12 +27324,12 @@
    "birth_md": null,
    "birth_place": "Wisconsin, USA",
    "birth_year": 1868,
-   "death_date": null,
+   "death_date": "Feb 1921",
    "death_md": null,
-   "death_place": null,
-   "death_year": null,
+   "death_place": "Plattsmouth, Cass County, Nebraska, USA",
+   "death_year": 1921,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "East Union Cemetery, Union, Cass County, Nebraska, USA",
    "marriages": [
     {
      "spouse": "I29338000876",
@@ -26956,6 +27340,13 @@
    "sources": {
     "Born": [
      "1870 U.S. Census, Wisconsin - George F. Paine household (two enumerations)"
+    ],
+    "Died": [
+     "Plattsmouth Journal, will-probate notices for Emma Hathaway estate, Feb-Mar 1921",
+     "Find a Grave memorial 41556778 - Emma Hathaway, East Union Cemetery, Union, Nebraska"
+    ],
+    "Buried": [
+     "Find a Grave memorial 41556778 - Emma Hathaway, East Union Cemetery, Union, Nebraska"
     ]
    }
   },
@@ -27093,12 +27484,12 @@
    "birth_md": null,
    "birth_place": "Baldwin, Cumberland, Maine, USA",
    "birth_year": 1819,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
+   "death_date": "10 Mar 1901",
+   "death_md": "03-10",
+   "death_place": "Westerville, Custer County, Nebraska, USA",
+   "death_year": 1901,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Westerville Cemetery, Westerville, Custer County, Nebraska, USA",
    "marriages": [
     {
      "spouse": "I29333262829",
@@ -27109,6 +27500,12 @@
    "sources": {
     "Born": [
      "1850 U.S. Census, Baldwin, Cumberland, Maine - David Paine household"
+    ],
+    "Died": [
+     "Westerville Cemetery transcription, Custer County Historical Society (USGenWeb, Custer County NE)"
+    ],
+    "Buried": [
+     "Westerville Cemetery transcription, Custer County Historical Society (USGenWeb, Custer County NE)"
     ]
    }
   },
@@ -27166,19 +27563,26 @@
    "spouses": [],
    "children": [],
    "sex": "F",
-   "birth_date": "ABT 1855",
+   "birth_date": "ABT 1854",
    "birth_md": null,
    "birth_place": "Maine, USA",
-   "birth_year": 1855,
-   "death_date": null,
-   "death_md": null,
-   "death_place": null,
-   "death_year": null,
+   "birth_year": 1854,
+   "death_date": "22 Apr 1893",
+   "death_md": "04-22",
+   "death_place": "Westerville, Custer County, Nebraska, USA",
+   "death_year": 1893,
    "burial_date": null,
-   "burial_place": null,
+   "burial_place": "Westerville Cemetery, Westerville, Custer County, Nebraska, USA",
    "sources": {
     "Born": [
-     "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household"
+     "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household",
+     "Westerville Cemetery transcription, Custer County Historical Society (USGenWeb, Custer County NE)"
+    ],
+    "Died": [
+     "Westerville Cemetery transcription, Custer County Historical Society (USGenWeb, Custer County NE)"
+    ],
+    "Buried": [
+     "Westerville Cemetery transcription, Custer County Historical Society (USGenWeb, Custer County NE)"
     ]
    }
   },
@@ -27310,7 +27714,8 @@
    "father": "I29338000862",
    "mother": "I29333262829",
    "spouses": [
-    "I29338000873"
+    "I29338000873",
+    "I29338000912"
    ],
    "children": [],
    "sex": "F",
@@ -27327,6 +27732,10 @@
    "marriages": [
     {
      "spouse": "I29338000873",
+     "withheld": true
+    },
+    {
+     "spouse": "I29338000912",
      "withheld": true
     }
    ],
@@ -27394,12 +27803,52 @@
    "marriages": [
     {
      "spouse": "I29338000872",
-     "withheld": true
+     "date": "14 SEP 1877",
+     "place": "Milwaukee, Milwaukee, Wisconsin, USA"
     }
    ],
    "sources": {
     "Born": [
      "1860 U.S. Census, Sebago, Cumberland, Maine - George F. Paine household"
+    ],
+    "Married": [
+     "Wisconsin Marriage Record, Milwaukee, 14 Sep 1877 - S. S. Guile and Meltie Paine"
+    ]
+   }
+  },
+  {
+   "id": "I29338000916",
+   "name": "Mary Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1817",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1817,
+   "death_date": "25 SEP 1833",
+   "death_md": "09-25",
+   "death_place": "Baldwin, Cumberland, Maine, USA",
+   "death_year": 1833,
+   "burial_date": null,
+   "burial_place": "Paine Smith Larrabee Cemetery, Baldwin, Cumberland, Maine, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ],
+    "Died": [
+     "Maine, Faylene Hutton Cemetery Collection - Paine/Smith/Larrabee Cemetery cards",
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ],
+    "Buried": [
+     "Maine, Faylene Hutton Cemetery Collection - Paine/Smith/Larrabee Cemetery cards",
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
     ]
    }
   },
@@ -27460,6 +27909,42 @@
    }
   },
   {
+   "id": "I29338000917",
+   "name": "Olive Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1823",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1823,
+   "death_date": "26 SEP 1838",
+   "death_md": "09-26",
+   "death_place": null,
+   "death_year": 1838,
+   "burial_date": null,
+   "burial_place": "Paine Smith Larrabee Cemetery, Baldwin, Cumberland, Maine, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ],
+    "Died": [
+     "Maine, Faylene Hutton Cemetery Collection - Paine/Smith/Larrabee Cemetery cards",
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ],
+    "Buried": [
+     "Maine, Faylene Hutton Cemetery Collection - Paine/Smith/Larrabee Cemetery cards",
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ]
+   }
+  },
+  {
    "id": "I29338000902",
    "name": "Phebe L. Paine",
    "surname": "Paine",
@@ -27515,6 +28000,42 @@
     ],
     "Died": [
      "Find a Grave Index - Richard Oren Paine (1892-1975)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000915",
+   "name": "Richard Paine",
+   "surname": "Paine",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000897",
+   "mother": "I29338000898",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1809",
+   "birth_md": null,
+   "birth_place": "Baldwin, Cumberland, Maine, USA",
+   "birth_year": 1809,
+   "death_date": "15 JUL 1832",
+   "death_md": "07-15",
+   "death_place": "Baldwin, Cumberland, Maine, USA",
+   "death_year": 1832,
+   "burial_date": null,
+   "burial_place": "Paine Smith Larrabee Cemetery, Baldwin, Cumberland, Maine, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ],
+    "Died": [
+     "Maine, Faylene Hutton Cemetery Collection - Paine/Smith/Larrabee Cemetery cards",
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
+    ],
+    "Buried": [
+     "Maine, Faylene Hutton Cemetery Collection - Paine/Smith/Larrabee Cemetery cards",
+     "Find a Grave - Paine-Smith-Larrabee Cemetery, Baldwin, Maine (Paine memorials)"
     ]
    }
   },
@@ -32200,6 +32721,43 @@
    }
   },
   {
+   "id": "I29338000928",
+   "name": "Annie Sanders",
+   "surname": "Sanders",
+   "living": false,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I18109010275",
+   "mother": "I29337205254",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "14 AUG 1932",
+   "birth_md": "08-14",
+   "birth_place": "Louisiana, USA",
+   "birth_year": 1932,
+   "death_date": "26 SEP 1969",
+   "death_md": "09-26",
+   "death_place": null,
+   "death_year": 1969,
+   "burial_date": null,
+   "burial_place": "Monclova Cemetery, Waterproof, Tensas, Louisiana, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave, memorial 147351930, Annie Harris (14 Aug 1932 - 26 Sep 1969), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - gravestone photograph ('ANNIE HARRIS / BORN AUG 14 1932 / DIED SEPT 26 1969'); linked there as a child of Mary Edna Ulmer Mathews (a contributor-added link). Corroborated by her brother James Russell Mathews Sr.'s obituary, Madison Journal, 30 Mar 2023 (FamilySearch GenealogyBank, ARK 1:1:6KPL-SBZY), naming Annie Harris as his predeceased sister, and by the 1950 census (@S_20261939@), which lists her in John and Mary Mathews's household as John's stepdaughter. Anna verification round, 17 Dec 2026.",
+     "1950 U.S. Census, Tensas Parish, Louisiana - John Mathews 59, Mary 37, John Pollard 9, James Russell 7, and Anna Ratcliff 16, whose identity is unresolved (Mary Ulmer round, 17 Dec 2026)."
+    ],
+    "Died": [
+     "Find a Grave, memorial 147351930, Annie Harris (14 Aug 1932 - 26 Sep 1969), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - gravestone photograph ('ANNIE HARRIS / BORN AUG 14 1932 / DIED SEPT 26 1969'); linked there as a child of Mary Edna Ulmer Mathews (a contributor-added link). Corroborated by her brother James Russell Mathews Sr.'s obituary, Madison Journal, 30 Mar 2023 (FamilySearch GenealogyBank, ARK 1:1:6KPL-SBZY), naming Annie Harris as his predeceased sister, and by the 1950 census (@S_20261939@), which lists her in John and Mary Mathews's household as John's stepdaughter. Anna verification round, 17 Dec 2026."
+    ],
+    "Buried": [
+     "Find a Grave, memorial 147351930, Annie Harris (14 Aug 1932 - 26 Sep 1969), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - gravestone photograph ('ANNIE HARRIS / BORN AUG 14 1932 / DIED SEPT 26 1969'); linked there as a child of Mary Edna Ulmer Mathews (a contributor-added link). Corroborated by her brother James Russell Mathews Sr.'s obituary, Madison Journal, 30 Mar 2023 (FamilySearch GenealogyBank, ARK 1:1:6KPL-SBZY), naming Annie Harris as his predeceased sister, and by the 1950 census (@S_20261939@), which lists her in John and Mary Mathews's household as John's stepdaughter. Anna verification round, 17 Dec 2026."
+    ]
+   }
+  },
+  {
    "id": "I29338000063",
    "name": "April Carmen Sanders",
    "surname": "Sanders",
@@ -32674,7 +33232,8 @@
     "I29338000634"
    ],
    "children": [
-    "I29337205263"
+    "I29337205263",
+    "I29338000928"
    ],
    "sex": "M",
    "birth_date": "26 MAR 1908",
@@ -32695,7 +33254,8 @@
     },
     {
      "spouse": "I29337205254",
-     "withheld": true
+     "date": "26 DEC 1929",
+     "place": "Louisiana, USA"
     },
     {
      "spouse": "I29337205973",
@@ -32704,7 +33264,8 @@
     },
     {
      "spouse": "I29338000634",
-     "withheld": true
+     "date": "23 Apr 1941",
+     "place": "Pensacola, Escambia County, Florida, USA"
     }
    ],
    "sources": {
@@ -32715,6 +33276,9 @@
      "1930 United States Federal Census",
      "1910 United States Federal Census",
      "U.S., Find A Grave Index, 1600s-Current"
+    ],
+    "Married": [
+     "Florida marriage certificate - David Dewitt Sanders and Rose Inez Fuqua, 1941"
     ],
     "Died": [
      "David Dewitt Sanders Mobile team search, 16 Nov 2026 (web + FamilySearch signed-in session)",
@@ -37610,6 +38174,46 @@
    "children": []
   },
   {
+   "id": "I29337205742",
+   "name": "Carney Denson Sebastian",
+   "surname": "Sebastian",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29333123629",
+    "I29338000930"
+   ],
+   "children": [
+    "I29337205796",
+    "I29337205786"
+   ],
+   "sex": "M",
+   "birth_date": "17 NOV 1916",
+   "birth_md": "11-17",
+   "birth_place": "Pelican, De Soto Parish, Louisiana, USA",
+   "birth_year": 1916,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29333123629",
+     "date": "BEF 1941",
+     "place": "Louisiana, USA"
+    },
+    {
+     "spouse": "I29338000930",
+     "withheld": true
+    }
+   ]
+  },
+  {
    "id": "I29337205786",
    "name": "Douglas Sebastian",
    "surname": "Sebastian",
@@ -37632,23 +38236,6 @@
    "mother": "I29333123629",
    "spouses": [],
    "children": []
-  },
-  {
-   "id": "I29337205742",
-   "name": "Sebastian",
-   "surname": "Sebastian",
-   "living": true,
-   "line": "Connected family",
-   "lines": [],
-   "father": null,
-   "mother": null,
-   "spouses": [
-    "I29333123629"
-   ],
-   "children": [
-    "I29337205796",
-    "I29337205786"
-   ]
   },
   {
    "id": "I29338000531",
@@ -39392,22 +39979,141 @@
    ]
   },
   {
+   "id": "I29338000927",
+   "name": "Annie Isabel Ulmer",
+   "surname": "Ulmer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000926"
+   ],
+   "children": [
+    "I29337205254"
+   ],
+   "sex": "F",
+   "birth_date": "24 DEC 1881",
+   "birth_md": "12-24",
+   "birth_place": "Jones, Mississippi, USA",
+   "birth_year": 1881,
+   "death_date": "31 OCT 1946",
+   "death_md": "10-31",
+   "death_place": "Waterproof, Tensas, Louisiana, USA",
+   "death_year": 1946,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000926",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1920 U.S. Census, Police Jury Ward 7, Tensas Parish, Louisiana, Household 59 - Frank Ulmer 41, Annie 38, Hubert 19, Susie 16, Nollie 13, Lois 10, Mary 7, Ferman 5, all born Mississippi (Mary Ulmer round, 17 Dec 2026)."
+    ]
+   }
+  },
+  {
+   "id": "I29338000926",
+   "name": "Benjamin Franklin Ulmer",
+   "surname": "Ulmer",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000927"
+   ],
+   "children": [
+    "I29337205254"
+   ],
+   "sex": "M",
+   "birth_date": "8 FEB 1879",
+   "birth_md": "02-08",
+   "birth_place": "Jasper, Mississippi, USA",
+   "birth_year": 1879,
+   "death_date": "28 SEP 1933",
+   "death_md": "09-28",
+   "death_place": null,
+   "death_year": 1933,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000927",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1920 U.S. Census, Police Jury Ward 7, Tensas Parish, Louisiana, Household 59 - Frank Ulmer 41, Annie 38, Hubert 19, Susie 16, Nollie 13, Lois 10, Mary 7, Ferman 5, all born Mississippi (Mary Ulmer round, 17 Dec 2026)."
+    ]
+   }
+  },
+  {
    "id": "I29337205254",
    "name": "Mary Edna Ulmer",
    "surname": "Ulmer",
-   "living": true,
+   "living": false,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338000926",
+   "mother": "I29338000927",
    "spouses": [
-    "I18109010275"
+    "I18109010275",
+    "I29338000918"
    ],
    "children": [
-    "I29337205263"
-   ]
+    "I29337205263",
+    "I29338000928",
+    "I29338000924",
+    "I29338000925"
+   ],
+   "sex": "F",
+   "birth_date": "17 SEP 1912",
+   "birth_md": "09-17",
+   "birth_place": "Mississippi, USA",
+   "birth_year": 1912,
+   "death_date": "4 SEP 1961",
+   "death_md": "09-04",
+   "death_place": "Lake Providence, East Carroll, Louisiana, USA",
+   "death_year": 1961,
+   "burial_date": null,
+   "burial_place": "Monclova Cemetery, Waterproof, Tensas, Louisiana, USA",
+   "marriages": [
+    {
+     "spouse": "I18109010275",
+     "date": "26 DEC 1929",
+     "place": "Louisiana, USA"
+    },
+    {
+     "spouse": "I29338000918",
+     "date": "29 JAN 1937",
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "Find a Grave, memorial 138275479, Mary Edna Ulmer Mathews (17 Sep 1912 - 4 Sep 1961), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - headstone photograph (inscription: 'MARRIED JAN. 29, 1937') and her obituary from the Monroe News-Star, 5 Sep 1961, naming sons Alfred Sanders Matthews of Arkadelphia, John Pollard Matthews and James Russell Matthews of Tallulah, daughter Mrs. Ann Spann of Vicksburg, sister Mrs. Mack Layfield, and brothers Hubert, Ferman, Shelley and Nollie Ulmer. FamilySearch Find a Grave Index, ARK 1:1:QK16-2FW7. Read from the memorial page in the Mary Ulmer round, 17 Dec 2026."
+    ],
+    "Married": [
+     "Find a Grave, memorial 138275479, Mary Edna Ulmer Mathews (17 Sep 1912 - 4 Sep 1961), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - headstone photograph (inscription: 'MARRIED JAN. 29, 1937') and her obituary from the Monroe News-Star, 5 Sep 1961, naming sons Alfred Sanders Matthews of Arkadelphia, John Pollard Matthews and James Russell Matthews of Tallulah, daughter Mrs. Ann Spann of Vicksburg, sister Mrs. Mack Layfield, and brothers Hubert, Ferman, Shelley and Nollie Ulmer. FamilySearch Find a Grave Index, ARK 1:1:QK16-2FW7. Read from the memorial page in the Mary Ulmer round, 17 Dec 2026."
+    ],
+    "Died": [
+     "Find a Grave, memorial 138275479, Mary Edna Ulmer Mathews (17 Sep 1912 - 4 Sep 1961), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - headstone photograph (inscription: 'MARRIED JAN. 29, 1937') and her obituary from the Monroe News-Star, 5 Sep 1961, naming sons Alfred Sanders Matthews of Arkadelphia, John Pollard Matthews and James Russell Matthews of Tallulah, daughter Mrs. Ann Spann of Vicksburg, sister Mrs. Mack Layfield, and brothers Hubert, Ferman, Shelley and Nollie Ulmer. FamilySearch Find a Grave Index, ARK 1:1:QK16-2FW7. Read from the memorial page in the Mary Ulmer round, 17 Dec 2026."
+    ],
+    "Buried": [
+     "Find a Grave, memorial 138275479, Mary Edna Ulmer Mathews (17 Sep 1912 - 4 Sep 1961), Monclova Cemetery, Waterproof, Tensas Parish, Louisiana - headstone photograph (inscription: 'MARRIED JAN. 29, 1937') and her obituary from the Monroe News-Star, 5 Sep 1961, naming sons Alfred Sanders Matthews of Arkadelphia, John Pollard Matthews and James Russell Matthews of Tallulah, daughter Mrs. Ann Spann of Vicksburg, sister Mrs. Mack Layfield, and brothers Hubert, Ferman, Shelley and Nollie Ulmer. FamilySearch Find a Grave Index, ARK 1:1:QK16-2FW7. Read from the memorial page in the Mary Ulmer round, 17 Dec 2026."
+    ]
+   }
   },
   {
    "id": "I29338000048",
