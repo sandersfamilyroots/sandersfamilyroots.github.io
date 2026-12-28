@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1497,
-  "family_count": 541,
-  "tree_people_count": 1552,
-  "tree_family_count": 562,
-  "living_count": 727,
+  "people_count": 1519,
+  "family_count": 545,
+  "tree_people_count": 1574,
+  "tree_family_count": 566,
+  "living_count": 732,
   "lines": [
    {
     "key": "jehu",
@@ -137,6 +137,55 @@
      "place": null
     }
    ]
+  },
+  {
+   "id": "I29338000931",
+   "name": "Deborah",
+   "surname": "",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000484"
+   ],
+   "children": [
+    "I29338000932",
+    "I29338000940",
+    "I29338000942",
+    "I29338000943",
+    "I29338000941",
+    "I29338000934",
+    "I29338000935",
+    "I29338000936",
+    "I29338000937",
+    "I29338000938",
+    "I29338000939"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1805",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1805,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000484",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
   },
   {
    "id": "I29338000895",
@@ -343,6 +392,43 @@
     "I29338000756"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000933",
+   "name": "Margarett",
+   "surname": "",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000932"
+   ],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1831",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1831,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000932",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
   },
   {
    "id": "I29333612297",
@@ -584,6 +670,20 @@
    "children": [
     "I29333145314"
    ]
+  },
+  {
+   "id": "I29338000946",
+   "name": "Rachel",
+   "surname": "",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000480"
+   ],
+   "children": []
   },
   {
    "id": "I29337311976",
@@ -2545,7 +2645,6 @@
     "I29338000482",
     "I29338000483",
     "I29338000484",
-    "I29338000485",
     "I29338000486",
     "I29338000487"
    ]
@@ -5589,9 +5688,9 @@
   },
   {
    "id": "I29338000337",
-   "name": "Lula Block",
-   "surname": "Block",
-   "living": true,
+   "name": "Lula Blocker",
+   "surname": "Blocker",
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": null,
@@ -5600,8 +5699,44 @@
     "I29338000336"
    ],
    "children": [
-    "I18109010247"
-   ]
+    "I29338000951",
+    "I18109010247",
+    "I29338000952",
+    "I29338000953"
+   ],
+   "sex": "F",
+   "birth_date": "17 Jan 1907",
+   "birth_md": "01-17",
+   "birth_place": "Graceville, Jackson County, Florida, USA",
+   "birth_year": 1907,
+   "death_date": "Sep 1989",
+   "death_md": null,
+   "death_place": "Escambia County, Florida, USA",
+   "death_year": 1989,
+   "burial_date": null,
+   "burial_place": "Bay Springs Full Gospel Church Cemetery, Bay Springs, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000336",
+     "date": "24 Sep 1926",
+     "place": "Washington County, Florida, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "U.S. Social Security Numerical Identification Files (NUMIDENT) - Lula Lollie (FamilySearch ark:/61903/1:1:6KST-HQKZ)"
+    ],
+    "Married": [
+     "Marriage License, Melvin Lollie and Lular Blocker, 24 Sep 1926, Washington County, Florida, Marriage Record I, p. 25 (FamilySearch ark:/61903/1:1:23CT-B9P; image ark:/61903/3:1:3QS7-L94X-T7GX)"
+    ],
+    "Died": [
+     "Florida Death Index, 1877-1998 - Lula Lollie, d. 22 Sep 1989, Escambia County, cert. 92964 (FamilySearch ark:/61903/1:1:VVWT-JJC)",
+     "U.S. Social Security Death Index - Lula Lollie, b. 17 Jan 1907, d. 15 Sep 1989 (FamilySearch ark:/61903/1:1:V991-3MD)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Lula Blocker Lollie (17 Jan 1907 - 22 Sep 1989), Bay Springs Full Gospel Church Cemetery, memorial 104454515 (FamilySearch ark:/61903/1:1:QVLP-GG54)"
+    ]
+   }
   },
   {
    "id": "I29338000027",
@@ -7675,6 +7810,59 @@
    "children": []
   },
   {
+   "id": "I29338000339",
+   "name": "Ada Mae Caraway",
+   "surname": "Caraway",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000338"
+   ],
+   "children": [
+    "I29338000947",
+    "I29338000948",
+    "I29338000949",
+    "I18109010246",
+    "I29338000950"
+   ],
+   "sex": "F",
+   "birth_date": "23 May 1910",
+   "birth_md": "05-23",
+   "birth_place": "Geneva, Geneva County, Alabama, USA",
+   "birth_year": 1910,
+   "death_date": "9 Jan 1994",
+   "death_md": "01-09",
+   "death_place": "Escambia County, Florida, USA",
+   "death_year": 1994,
+   "burial_date": null,
+   "burial_place": "Bay Springs Full Gospel Church Cemetery, Bay Springs, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000338",
+     "date": "30 Aug 1928",
+     "place": "Pensacola, Escambia County, Florida, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "U.S. Social Security Numerical Identification Files (NUMIDENT) - Mae Lewis, b. 23 May 1910, d. 9 Jan 1994 (FamilySearch ark:/61903/1:1:6K73-JQX9)"
+    ],
+    "Married": [
+     "Marriage License and Certificate, Noah Edward Lewis and Mae Caraway, 30 Aug 1928, Escambia County, Florida, certificate 12171, Marriage Book 24, p. 106 (FamilySearch ark:/61903/1:1:VRCR-RB3; image ark:/61903/3:1:939K-B6S7-Y)"
+    ],
+    "Died": [
+     "U.S. Social Security Numerical Identification Files (NUMIDENT) - Mae Lewis, b. 23 May 1910, d. 9 Jan 1994 (FamilySearch ark:/61903/1:1:6K73-JQX9)",
+     "Find a Grave Index - Ada Mae Caraway Lewis (23 May 1910 - 9 Jan 1994), Bay Springs Full Gospel Church Cemetery (FamilySearch ark:/61903/1:1:QV21-7LFJ)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Ada Mae Caraway Lewis (23 May 1910 - 9 Jan 1994), Bay Springs Full Gospel Church Cemetery (FamilySearch ark:/61903/1:1:QV21-7LFJ)"
+    ]
+   }
+  },
+  {
    "id": "I29338000160",
    "name": "Michael W Carl",
    "surname": "Carl",
@@ -7740,22 +7928,6 @@
      "date": "11 SEP 1931",
      "place": null
     }
-   ]
-  },
-  {
-   "id": "I29338000339",
-   "name": "Ada Mae Carraway",
-   "surname": "Carraway",
-   "living": true,
-   "line": "Connected family",
-   "lines": [],
-   "father": null,
-   "mother": null,
-   "spouses": [
-    "I29338000338"
-   ],
-   "children": [
-    "I18109010246"
    ]
   },
   {
@@ -14943,6 +15115,18 @@
    ]
   },
   {
+   "id": "I29338000944",
+   "name": "Absalom Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000940",
+   "mother": null,
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000301",
    "name": "Alton Jones",
    "surname": "Jones",
@@ -14974,40 +15158,87 @@
    }
   },
   {
-   "id": "I29338000485",
-   "name": "Barbour Jones",
-   "surname": "Jones",
-   "living": true,
-   "line": "Connected family",
-   "lines": [],
-   "father": "I250164760187",
-   "mother": "I250164760221",
-   "spouses": [],
-   "children": []
-  },
-  {
    "id": "I29338000484",
    "name": "Bazzel Jones",
    "surname": "Jones",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I250164760187",
    "mother": "I250164760221",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000931"
+   ],
+   "children": [
+    "I29338000932",
+    "I29338000940",
+    "I29338000942",
+    "I29338000943",
+    "I29338000941",
+    "I29338000934",
+    "I29338000935",
+    "I29338000936",
+    "I29338000937",
+    "I29338000938",
+    "I29338000939"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1800",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1800,
+   "death_date": "BET 23 OCT 1855 AND 6 JUL 1857",
+   "death_md": null,
+   "death_place": "Bulloch County, Georgia, USA",
+   "death_year": 1855,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000931",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ],
+    "Died": [
+     "Will of Bazell (Bazel) Jones, Bulloch County, Georgia - Wills and Miscellaneous Estate Records 1854-1861, pp. 156-159 (FamilySearch DGS 5759770, images 92-93; ark:/61903/3:1:3QS7-893G-F9CT and 3:1:3QSQ-G93G-F9SB)"
+    ]
+   }
   },
   {
    "id": "I29338000480",
    "name": "Berry Jones",
    "surname": "Jones",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": "I250164760187",
    "mother": "I250164760221",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338000946"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 29 NOV 1825",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1825,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000946",
+     "withheld": true
+    }
+   ]
   },
   {
    "id": "I250164760187",
@@ -15028,7 +15259,6 @@
     "I29338000482",
     "I29338000483",
     "I29338000484",
-    "I29338000485",
     "I29338000486",
     "I29338000487"
    ],
@@ -15068,6 +15298,34 @@
    "children": []
   },
   {
+   "id": "I29338000937",
+   "name": "Bryant Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1841",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1841,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
+  },
+  {
    "id": "I29338000483",
    "name": "Buckner Jones",
    "surname": "Jones",
@@ -15078,6 +15336,86 @@
    "mother": "I250164760221",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000932",
+   "name": "Buckner Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [
+    "I29338000933"
+   ],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1828",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1828,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000933",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000941",
+   "name": "Burney Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000940",
+   "name": "Elisha Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [
+    "I29338000944",
+    "I29338000945"
+   ],
+   "sex": "M",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "BEF 23 OCT 1855",
+   "death_md": null,
+   "death_place": null,
+   "death_year": 1855,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Died": [
+     "Will of Bazell (Bazel) Jones, Bulloch County, Georgia - Wills and Miscellaneous Estate Records 1854-1861, pp. 156-159 (FamilySearch DGS 5759770, images 92-93; ark:/61903/3:1:3QS7-893G-F9CT and 3:1:3QSQ-G93G-F9SB)"
+    ]
+   }
   },
   {
    "id": "I250164057465",
@@ -15094,6 +15432,46 @@
    "children": [
     "I250164052946"
    ]
+  },
+  {
+   "id": "I29338000945",
+   "name": "Elizabeth Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000940",
+   "mother": null,
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000935",
+   "name": "Elmina Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1834",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1834,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
   },
   {
    "id": "I18109010227",
@@ -15210,6 +15588,34 @@
    ]
   },
   {
+   "id": "I29338000939",
+   "name": "John Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1846",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1846,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
+  },
+  {
    "id": "I29338000487",
    "name": "Josiah Jones",
    "surname": "Jones",
@@ -15279,6 +15685,62 @@
    }
   },
   {
+   "id": "I29338000934",
+   "name": "Mary Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1832",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1832,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000936",
+   "name": "Maty Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "ABT 1836",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1836,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
+  },
+  {
    "id": "I29338000486",
    "name": "Nancy Jones",
    "surname": "Jones",
@@ -15287,6 +15749,18 @@
    "lines": [],
    "father": "I250164760187",
    "mother": "I250164760221",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000942",
+   "name": "Penelope Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
    "spouses": [],
    "children": []
   },
@@ -15343,6 +15817,46 @@
    "mother": "I250164941008",
    "spouses": [],
    "children": []
+  },
+  {
+   "id": "I29338000943",
+   "name": "Sarah Jones",
+   "surname": "Jones",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000938",
+   "name": "Silas Jones",
+   "surname": "Jones",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000484",
+   "mother": "I29338000931",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1843",
+   "birth_md": null,
+   "birth_place": "Georgia, USA",
+   "birth_year": 1843,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Bulloch County, Georgia, p. 264 - household of Bazel Jones (dwelling 395, family 405), enumerated 26 Sep 1850 (FamilySearch image ark:/61903/3:1:S3HT-XC3Q-JJN)"
+    ]
+   }
   },
   {
    "id": "I29338000299",
@@ -17198,6 +17712,18 @@
    ]
   },
   {
+   "id": "I29338000948",
+   "name": "Ada Mae Lewis",
+   "surname": "Lewis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000338",
+   "mother": "I29338000339",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I18109010246",
    "name": "Edna Jeanette Lewis",
    "surname": "Lewis",
@@ -17256,10 +17782,34 @@
    }
   },
   {
+   "id": "I29338000950",
+   "name": "Eugene Lewis",
+   "surname": "Lewis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000338",
+   "mother": "I29338000339",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338000949",
+   "name": "Irie Lewis",
+   "surname": "Lewis",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000338",
+   "mother": "I29338000339",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000338",
    "name": "Noah Edward Lewis",
    "surname": "Lewis",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": null,
@@ -17268,8 +17818,79 @@
     "I29338000339"
    ],
    "children": [
-    "I18109010246"
-   ]
+    "I29338000947",
+    "I29338000948",
+    "I29338000949",
+    "I18109010246",
+    "I29338000950"
+   ],
+   "sex": "M",
+   "birth_date": "6 Oct 1909",
+   "birth_md": "10-06",
+   "birth_place": "Escambia County, Florida, USA",
+   "birth_year": 1909,
+   "death_date": "Oct 1970",
+   "death_md": null,
+   "death_place": "Atmore, Escambia County, Alabama, USA",
+   "death_year": 1970,
+   "burial_date": null,
+   "burial_place": "Bay Springs Full Gospel Church Cemetery, Bay Springs, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000339",
+     "date": "30 Aug 1928",
+     "place": "Pensacola, Escambia County, Florida, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "World War II Draft Registration Card, Noah Edward Lewis, 16 Oct 1940, Bay Springs, Escambia County, Florida (FamilySearch ark:/61903/1:1:Q2C5-5WWS; image ark:/61903/3:1:3Q9M-CSDB-ZD8W)"
+    ],
+    "Married": [
+     "Marriage License and Certificate, Noah Edward Lewis and Mae Caraway, 30 Aug 1928, Escambia County, Florida, certificate 12171, Marriage Book 24, p. 106 (FamilySearch ark:/61903/1:1:VRCR-RB3; image ark:/61903/3:1:939K-B6S7-Y)"
+    ],
+    "Died": [
+     "Alabama Deaths, 1908-1974 - Noah Edward Lewis, 1970, Atmore, Escambia County, Alabama (FamilySearch ark:/61903/1:1:JK38-LR6)",
+     "U.S. Social Security Death Index - Noah Lewis, b. 6 Oct 1909, d. Oct 1970 (FamilySearch ark:/61903/1:1:V992-7TB)"
+    ],
+    "Buried": [
+     "Find a Grave Index - Noah Edward Lewis (6 Oct 1909 - 28 Oct 1970), Bay Springs Full Gospel Church Cemetery, memorial 85566822 (FamilySearch ark:/61903/1:1:QV21-7LFG)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000947",
+   "name": "Noah Edward Lewis",
+   "surname": "Lewis",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000338",
+   "mother": "I29338000339",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "1929",
+   "birth_md": null,
+   "birth_place": "Atmore, Escambia County, Alabama, USA",
+   "birth_year": 1929,
+   "death_date": "1933",
+   "death_md": null,
+   "death_place": "Daphne, Baldwin County, Alabama, USA",
+   "death_year": 1933,
+   "burial_date": "1933",
+   "burial_place": "Daphne, Baldwin County, Alabama, USA",
+   "sources": {
+    "Born": [
+     "Alabama Deaths, 1908-1974 - Noah Edward Lewis Jr, 1933, Daphne, Baldwin County, Alabama (FamilySearch ark:/61903/1:1:JDPL-Q75)"
+    ],
+    "Died": [
+     "Alabama Deaths, 1908-1974 - Noah Edward Lewis Jr, 1933, Daphne, Baldwin County, Alabama (FamilySearch ark:/61903/1:1:JDPL-Q75)"
+    ],
+    "Buried": [
+     "Alabama Deaths, 1908-1974 - Noah Edward Lewis Jr, 1933, Daphne, Baldwin County, Alabama (FamilySearch ark:/61903/1:1:JDPL-Q75)"
+    ]
+   }
   },
   {
    "id": "I29337205973",
@@ -17442,6 +18063,18 @@
    "children": []
   },
   {
+   "id": "I29338000952",
+   "name": "Carthell Lollie",
+   "surname": "Lollie",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000336",
+   "mother": "I29338000337",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I18109016201",
    "name": "Eddie Wayne Lollie",
    "surname": "Lollie",
@@ -17578,7 +18211,7 @@
    "id": "I29338000336",
    "name": "John Melvin Lollie",
    "surname": "Lollie",
-   "living": true,
+   "living": false,
    "line": "Connected family",
    "lines": [],
    "father": null,
@@ -17587,8 +18220,56 @@
     "I29338000337"
    ],
    "children": [
-    "I18109010247"
-   ]
+    "I29338000951",
+    "I18109010247",
+    "I29338000952",
+    "I29338000953"
+   ],
+   "sex": "M",
+   "birth_date": "Jan 1907",
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": 1907,
+   "death_date": "14 Sep 1989",
+   "death_md": "09-14",
+   "death_place": "Escambia County, Florida, USA",
+   "death_year": 1989,
+   "burial_date": null,
+   "burial_place": "Bay Springs Full Gospel Church Cemetery, Bay Springs, Escambia County, Florida, USA",
+   "marriages": [
+    {
+     "spouse": "I29338000337",
+     "date": "24 Sep 1926",
+     "place": "Washington County, Florida, USA"
+    }
+   ],
+   "sources": {
+    "Born": [
+     "World War II Draft Registration Card, John Melvin Lolley, 16 Oct 1940, Jay, Santa Rosa County, Florida (FamilySearch ark:/61903/1:1:Q2C5-B3V4; image ark:/61903/3:1:3Q9M-CSDB-D9ZC-Q)"
+    ],
+    "Married": [
+     "Marriage License, Melvin Lollie and Lular Blocker, 24 Sep 1926, Washington County, Florida, Marriage Record I, p. 25 (FamilySearch ark:/61903/1:1:23CT-B9P; image ark:/61903/3:1:3QS7-L94X-T7GX)"
+    ],
+    "Died": [
+     "Florida Death Index, 1877-1998 - John Melvin Lollie, d. 14 Sep 1989, Escambia County, cert. 92918 (FamilySearch ark:/61903/1:1:VV63-BVV)",
+     "U.S. Social Security Death Index - John Lollie, b. 28 Jan 1907, d. 14 Sep 1989 (FamilySearch ark:/61903/1:1:VSB9-KPK)"
+    ],
+    "Buried": [
+     "Find a Grave Index - John Melvin Lollie (28 Jan 1907 - 14 Sep 1989), Bay Springs Full Gospel Church Cemetery, memorial 104454405 (FamilySearch ark:/61903/1:1:QVLP-GG5W)"
+    ]
+   }
+  },
+  {
+   "id": "I29338000951",
+   "name": "Ludell Lollie",
+   "surname": "Lollie",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000336",
+   "mother": "I29338000337",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I18109016202",
@@ -17616,6 +18297,18 @@
    "spouses": [
     "I18109016207"
    ],
+   "children": []
+  },
+  {
+   "id": "I29338000953",
+   "name": "Vivian W. Lollie",
+   "surname": "Lollie",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000336",
+   "mother": "I29338000337",
+   "spouses": [],
    "children": []
   },
   {
