@@ -197,14 +197,423 @@
         '&view=service">They Served &middot; See ' + (p.sex === "F" ? "her" : "his") +
         ' military service view &rarr;</a></p>';
     }
+    html += storySection(p);
+    html += lifePlacesSection(p);
+    html += chartsSection(p);
     html += "<h3>Parents</h3>" + relList([p.father, p.mother].filter(Boolean));
     html += "<h3>" + (p.spouses && p.spouses.length > 1 ? "Spouses" : "Spouse") + "</h3>" + spouseList(p);
     html += "<h3>Children</h3>" + relList(p.children);
+    html += stillLookingSection(p);
     html += sourcesBox(p);
     html += sharedByLine(p);
     html += '<p class="back-links"><a href="people.html">&larr; Everyone in the tree</a> · ' +
       '<a href="lines.html">The five lines</a></p>';
     box.innerHTML = html;
+    initLifeMap(p);
+    var exBtn = document.getElementById("expand-all");
+    var coBtn = document.getElementById("collapse-all");
+    if (exBtn) exBtn.addEventListener("click", function () {
+      box.querySelectorAll("details").forEach(function (d) { d.open = true; });
+    });
+    if (coBtn) coBtn.addEventListener("click", function () {
+      box.querySelectorAll("details").forEach(function (d) { d.open = false; });
+    });
+    if (location.hash) {
+      var anchor = document.querySelector(location.hash);
+      if (anchor) anchor.scrollIntoView();
+    }
+  }
+
+  /* ---------------- Story, life places, charts ----------------
+     Added 28 Dec 2026 (Sam's rebuild): every deceased person's page
+     carries a story (written, from stories/<id>.md, or generated from
+     entered facts), a life-in-places panel with map and timeline, and
+     charts (pedigree + descendants). The generator emits NONE of this
+     for living people, so a living page renders none of it. */
+
+  function storySection(p) {
+    if (p.living || !p.story) return "";
+    var title = p.sex === "F" ? "Her Story" : p.sex === "M" ? "His Story" : "Their Story";
+    var html = '<section class="story" id="story"><h3>' + title + "</h3>";
+    p.story.paras.forEach(function (para) {
+      html += "<p>" + para + "</p>";
+    });
+    if (p.story.kind === "generated") {
+      html += '<p class="story-note">This story is drawn from the records ' +
+        "gathered so far, and will grow as the research does.</p>";
+    }
+    return html + "</section>";
+  }
+
+  function stillLookingSection(p) {
+    if (p.living || !p.still_looking || !p.still_looking.length) return "";
+    var html = '<section class="still-looking"><h3>What We Know — and What ' +
+      "We&rsquo;re Still Looking For</h3><ul>";
+    p.still_looking.forEach(function (item) {
+      html += "<li>" + item + "</li>";
+    });
+    return html + "</ul></section>";
+  }
+
+  function placeLink(key, name) {
+    if (!key) return escapeHtml(name || "");
+    return '<a href="place.html?key=' + encodeURIComponent(key) + '">' +
+      escapeHtml(name || "") + "</a>";
+  }
+
+  function lifePlacesSection(p) {
+    if (p.living || !p.life_events || !p.life_events.length) return "";
+    var title = p.sex === "F" ? "Her Life in Places" : p.sex === "M" ? "His Life in Places" : "A Life in Places";
+    var html = '<section id="places"><h3>' + title + "</h3>";
+    var pinned = (p.life_places || []).filter(function (pl) { return pl.lat != null; });
+    if (pinned.length) {
+      html += '<div id="life-map" class="map-panel"></div>' +
+        '<p class="map-cap">The places of ' + (p.sex === "F" ? "her" : p.sex === "M" ? "his" : "their") +
+        " life, pinned in order. Each place name below opens that place&rsquo;s own page.</p>";
+    }
+    html += '<table class="life-timeline">';
+    p.life_events.forEach(function (e) {
+      var when = e.year || (e.date ? escapeHtml(e.date) : "");
+      var what = escapeHtml(e.kind);
+      if (e.kind === "Married" && e.spouse && byId[e.spouse]) {
+        what += " — to " + personLink(byId[e.spouse]);
+      }
+      var where = e.place ? placeLink(e.key, e.place) : "";
+      var detail = e.detail ? " · " + escapeHtml(e.detail) : "";
+      var dateBit = e.date && e.year && String(e.date) !== String(e.year)
+        ? ' <span class="person-meta">' + escapeHtml(e.date) + "</span>" : "";
+      html += "<tr><td class='yr'>" + when + "</td><td>" + what +
+        (where ? " · " + where : "") + detail + dateBit + "</td></tr>";
+    });
+    return html + "</table></section>";
+  }
+
+  function initLifeMap(p) {
+    if (!window.L || p.living || !p.life_places) return;
+    var pts = p.life_places.filter(function (pl) { return pl.lat != null; });
+    var el = document.getElementById("life-map");
+    if (!el || !pts.length) return;
+    var map = L.map(el);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors", maxZoom: 18
+    }).addTo(map);
+    var latlngs = [];
+    pts.forEach(function (pl, i) {
+      var ll = [pl.lat, pl.lng];
+      latlngs.push(ll);
+      var icon = L.divIcon({ className: "life-pin",
+        html: "<span>" + (i + 1) + "</span>", iconSize: [24, 24] });
+      L.marker(ll, { icon: icon }).addTo(map)
+        .bindPopup("<strong>" + (i + 1) + ". " + escapeHtml(pl.name) + "</strong><br>" +
+          '<a href="place.html?key=' + encodeURIComponent(pl.key) + '">Open this place</a>');
+    });
+    if (latlngs.length > 1) {
+      L.polyline(latlngs, { color: "#7a4a21", weight: 2, dashArray: "5,6" }).addTo(map);
+      map.fitBounds(L.latLngBounds(latlngs).pad(0.15));
+    } else {
+      map.setView(latlngs[0], 9);
+    }
+  }
+
+  function pedBox(person) {
+    if (!person) return '<div class="box unknown">Not yet known</div>';
+    var html = '<div class="box"><span class="who">' + personLink(person) + "</span>";
+    if (!person.living) {
+      var b = [person.birth_date, person.birth_place].filter(Boolean).join(" · ");
+      var d = [person.death_date, person.death_place].filter(Boolean).join(" · ");
+      if (b) html += '<br><span class="yrs">b. ' + escapeHtml(b) + "</span>";
+      if (d) html += '<br><span class="yrs">d. ' + escapeHtml(d) + "</span>";
+    }
+    return html + "</div>";
+  }
+
+  function pedigreeHtml(p) {
+    var anc = function (id) { return id ? byId[id] : null; };
+    var father = anc(p.father), mother = anc(p.mother);
+    var gen2 = [father && father.father, father && father.mother,
+                mother && mother.father, mother && mother.mother]
+               .map(function (id) { return anc(id); });
+    var gen3 = [];
+    gen2.forEach(function (gp) {
+      gen3.push(gp ? anc(gp.father) : null, gp ? anc(gp.mother) : null);
+    });
+    var col = function (people) {
+      return '<div class="col">' + people.map(pedBox).join("") + "</div>";
+    };
+    return '<div class="ped">' + col([p]) + '<div class="arrow">&rarr;</div>' +
+      col([father, mother]) + '<div class="arrow">&rarr;</div>' +
+      col(gen2) + '<div class="arrow">&rarr;</div>' + col(gen3) + "</div>";
+  }
+
+  var descSetMemo = {};
+  function descendantSet(id, guard) {
+    if (descSetMemo[id]) return descSetMemo[id];
+    var out = {};
+    (byId[id].children || []).forEach(function (c) {
+      if (guard[c]) return;
+      guard[c] = true;
+      out[c] = true;
+      var sub = descendantSet(c, guard);
+      Object.keys(sub).forEach(function (k) { out[k] = true; });
+    });
+    descSetMemo[id] = out;
+    return out;
+  }
+  function descCount(id) {
+    return Object.keys(descendantSet(id, {})).length;
+  }
+
+  function descNode(id, depth, path) {
+    var person = byId[id];
+    if (!person) return "";
+    var label = personLink(person) + ' <span class="person-meta">' + datesLine(person) + "</span>";
+    var kids = (person.children || []).filter(function (c) { return byId[c] && !path[c]; });
+    if (!kids.length) return "<li>" + label + "</li>";
+    var n = descCount(id);
+    var groups = [];
+    var byOther = {};
+    kids.forEach(function (c) {
+      var child = byId[c];
+      var other = child.father === id ? child.mother : child.father;
+      var gk = other || "__none__";
+      if (!byOther[gk]) { byOther[gk] = []; groups.push(gk); }
+      byOther[gk].push(c);
+    });
+    groups.sort(function (a, b) {
+      var ia = person.spouses.indexOf(a), ib = person.spouses.indexOf(b);
+      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    });
+    var inner = "";
+    groups.forEach(function (gk) {
+      var items = byOther[gk].map(function (c) {
+        var np = Object.assign({}, path); np[c] = true;
+        return descNode(c, depth + 1, np);
+      }).join("");
+      if (groups.length > 1 || gk !== "__none__") {
+        var spouse = byId[gk];
+        inner += '<li class="group"><span class="spouse">m. ' +
+          (spouse ? personLink(spouse) + ' <span class="person-meta">' + datesLine(spouse) + "</span>"
+                  : "Unknown spouse") +
+          '</span><ul class="tree">' + items + "</ul></li>";
+      } else {
+        inner += items;
+      }
+    });
+    return "<li><details" + (depth < 2 ? " open" : "") + "><summary>" + label +
+      ' <span class="dcount">— ' + n + " descendant" + (n === 1 ? "" : "s") +
+      '</span></summary><ul class="tree">' + inner + "</ul></details></li>";
+  }
+
+  function chartsSection(p) {
+    if (p.living) return "";
+    descSetMemo = {};
+    var html = '<section id="charts"><h3>Charts</h3><h4 class="chart-head">Pedigree</h4>' +
+      pedigreeHtml(p);
+    var total = p.desc_count || 0;
+    html += '<h4 class="chart-head">Descendants — ' + total + " in " +
+      (p.desc_gens || 0) + " generations</h4>";
+    if (total > 0) {
+      html += '<div class="controls">' +
+        '<button type="button" id="expand-all">Expand all</button>' +
+        '<button type="button" id="collapse-all">Collapse all</button></div>';
+      var path = {}; path[p.id] = true;
+      var groups = "";
+      // Root's own children, grouped under each marriage like every node.
+      var rootKids = (p.children || []).filter(function (c) { return byId[c]; });
+      var byOther = {}, order = [];
+      rootKids.forEach(function (c) {
+        var child = byId[c];
+        var other = child.father === p.id ? child.mother : child.father;
+        var gk = other || "__none__";
+        if (!byOther[gk]) { byOther[gk] = []; order.push(gk); }
+        byOther[gk].push(c);
+      });
+      order.sort(function (a, b) {
+        var ia = p.spouses.indexOf(a), ib = p.spouses.indexOf(b);
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      });
+      order.forEach(function (gk) {
+        var items = byOther[gk].map(function (c) {
+          var np = Object.assign({}, path); np[c] = true;
+          return descNode(c, 1, np);
+        }).join("");
+        var spouse = byId[gk];
+        if (spouse) {
+          groups += '<li class="group"><span class="spouse">m. ' + personLink(spouse) +
+            ' <span class="person-meta">' + datesLine(spouse) + "</span></span>" +
+            '<ul class="tree">' + items + "</ul></li>";
+        } else {
+          groups += items;
+        }
+      });
+      html += '<p style="margin:0.2rem 0 0.6rem">' + personLink(p) +
+        ' <span class="person-meta">' + datesLine(p) + "</span>" +
+        ' <span class="dcount">— ' + total + " descendants</span></p>" +
+        '<ul class="tree">' + groups + "</ul>" +
+        '<p class="footnote">Children are grouped under each marriage, so it is ' +
+        "always clear which spouse a line descends through. Living family " +
+        "members are shown by name only.</p>";
+    } else {
+      html += '<p class="none">No descendants are recorded in the tree.</p>';
+    }
+    return html + "</section>";
+  }
+
+  /* ---------------- Places pages ---------------- */
+  var placesData = null;
+  function loadPlaces() {
+    if (placesData) return Promise.resolve(placesData);
+    return fetch("data/places.json").then(function (r) { return r.json(); })
+      .then(function (d) { placesData = d; return d; });
+  }
+
+  function initPlacesMap(el, points) {
+    if (!window.L || !el || !points.length) return;
+    var map = L.map(el);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors", maxZoom: 18
+    }).addTo(map);
+    var latlngs = [];
+    points.forEach(function (pt) {
+      var ll = [pt.lat, pt.lng];
+      latlngs.push(ll);
+      L.marker(ll).addTo(map).bindPopup(
+        "<strong>" + escapeHtml(pt.name) + "</strong><br>" + pt.total +
+        ' events<br><a href="place.html?key=' + encodeURIComponent(pt.key) +
+        '">Open this place</a>');
+    });
+    if (latlngs.length > 1) map.fitBounds(L.latLngBounds(latlngs).pad(0.1));
+    else map.setView(latlngs[0], 9);
+  }
+
+  function renderPlacesIndex() {
+    var box = document.getElementById("places-view");
+    if (!box) return;
+    load().then(function () { return loadPlaces(); }).then(function (data) {
+      document.title = "Places — Sanders Family Roots";
+      var places = data.places;
+      var html = "<h2>The Places of Our Story</h2>" +
+        '<p class="lines-intro">Every place in the family records — where our ' +
+        "people were born, married, lived, died, and are buried. " +
+        places.length + " places in all. Living relatives never appear here.</p>";
+      var top = places.filter(function (pl) {
+        return pl.tier !== "state" && pl.lat != null;
+      }).sort(function (a, b) { return b.total - a.total; }).slice(0, 18);
+      html += '<div id="places-map" class="map-panel"></div>';
+      var heavy = places.filter(function (pl) { return pl.tier !== "state"; })
+        .sort(function (a, b) { return b.total - a.total; }).slice(0, 15);
+      html += "<h3>The Family&rsquo;s Heaviest Ground</h3><ul class='rel-list'>";
+      heavy.forEach(function (pl) {
+        html += "<li>" + placeLink(pl.key, pl.name) +
+          ' <span class="person-meta">' + pl.total + " events</span></li>";
+      });
+      html += "</ul><h3>All Places, by State</h3>";
+      var byState = {};
+      places.forEach(function (pl) { (byState[pl.state] = byState[pl.state] || []).push(pl); });
+      Object.keys(byState).sort().forEach(function (state) {
+        var list = byState[state].slice().sort(function (a, b) {
+          return a.name.localeCompare(b.name);
+        });
+        html += "<h4 class='chart-head'>" + escapeHtml(state) + "</h4><ul class='rel-list'>";
+        list.forEach(function (pl) {
+          html += "<li>" + placeLink(pl.key, pl.name) +
+            ' <span class="person-meta">' + pl.total + " events" +
+            (pl.tier === "state" ? " · state-level records" : "") + "</span></li>";
+        });
+        html += "</ul>";
+      });
+      box.innerHTML = html;
+      initPlacesMap(document.getElementById("places-map"), top);
+    }).catch(function () {
+      box.innerHTML = "<p>The places data could not be loaded. Please try again in a moment.</p>";
+    });
+  }
+
+  function renderPlace() {
+    var box = document.getElementById("place-view");
+    if (!box) return;
+    var key = new URLSearchParams(location.search).get("key");
+    load().then(function () { return loadPlaces(); }).then(function (data) {
+      var pl = null;
+      data.places.forEach(function (x) { if (x.key === key) pl = x; });
+      if (!pl) {
+        box.innerHTML = "<h2>Place not found</h2><p>That link doesn't match a place in the family records. " +
+          'Try the <a href="places.html">Places index</a>.</p>';
+        return;
+      }
+      document.title = pl.name + " — Sanders Family Roots";
+      var byKey = {};
+      data.places.forEach(function (x) { byKey[x.key] = x; });
+      var html = "<h2>" + escapeHtml(pl.name) + "</h2>";
+      var sub = [];
+      if (pl.tier === "locality" && pl.county_key && byKey[pl.county_key])
+        sub.push('Part of ' + placeLink(pl.county_key, byKey[pl.county_key].name));
+      if (pl.tier === "county")
+        sub.push("A county page — its communities are listed below");
+      if (pl.tier === "state")
+        sub.push("Records that name the state only, with no town or county");
+      if (sub.length) html += '<p class="lines-intro">' + sub.join(" · ") + "</p>";
+      html += '<div class="stats">';
+      [["Events recorded", pl.total], ["Born here", pl.counts.born],
+       ["Married here", pl.counts.married], ["Died here", pl.counts.died],
+       ["Buried here", pl.counts.buried], ["Lived or counted here", pl.counts.lived]
+      ].forEach(function (pair) {
+        html += '<div class="stat"><span class="stat-number">' + pair[1] +
+          '</span><span class="stat-label">' + pair[0] + "</span></div>";
+      });
+      html += "</div>";
+      if (pl.lat != null) html += '<div id="place-map" class="map-panel"></div>';
+      if (pl.communities && pl.communities.length) {
+        html += "<h3>Communities in this county</h3><ul class='rel-list'>";
+        pl.communities.forEach(function (c) {
+          html += "<li>" + placeLink(c.key, c.name) +
+            ' <span class="person-meta">' + c.total + " events</span></li>";
+        });
+        html += "</ul>";
+      }
+      var personRef = function (id, name, date) {
+        var person = byId[id];
+        var link = person ? personLink(person) : escapeHtml(name);
+        return "<li>" + link + (date ? ' <span class="person-meta">' +
+          escapeHtml(date) + "</span>" : "") + "</li>";
+      };
+      var group = function (title, entries, render) {
+        if (!entries || !entries.length) return "";
+        var out = "<h3>" + title + " (" + entries.length + ")</h3><ul class='rel-list'>";
+        entries.forEach(function (e) { out += render(e); });
+        return out + "</ul>";
+      };
+      html += group("Born here", pl.events.born, function (e) {
+        return personRef(e.id, e.name, e.date);
+      });
+      html += group("Married here", pl.events.married, function (e) {
+        var a = byId[e.a] ? personLink(byId[e.a]) : escapeHtml(e.a_name);
+        var b = byId[e.b] ? personLink(byId[e.b]) : escapeHtml(e.b_name);
+        return "<li>" + a + " &amp; " + b + (e.date ?
+          ' <span class="person-meta">' + escapeHtml(e.date) + "</span>" : "") + "</li>";
+      });
+      html += group("Died here", pl.events.died, function (e) {
+        return personRef(e.id, e.name, e.date);
+      });
+      html += group("Buried here", pl.events.buried, function (e) {
+        var li = personRef(e.id, e.name, e.date);
+        if (e.detail) li = li.replace("</li>",
+          ' <span class="person-meta">· ' + escapeHtml(e.detail) + "</span></li>");
+        return li;
+      });
+      html += group("Lived or counted here", pl.events.lived, function (e) {
+        return personRef(e.id, e.name, e.date);
+      });
+      html += '<p class="back-links"><a href="places.html">&larr; All places</a> · ' +
+        '<a href="people.html">Everyone in the tree</a></p>';
+      box.innerHTML = html;
+      if (pl.lat != null)
+        initPlacesMap(document.getElementById("place-map"),
+                      [{ key: pl.key, name: pl.name, total: pl.total,
+                         lat: pl.lat, lng: pl.lng }]);
+    }).catch(function () {
+      box.innerHTML = "<p>The places data could not be loaded. Please try again in a moment.</p>";
+    });
   }
 
   /* ---------------- Military service view ----------------
@@ -402,6 +811,15 @@
       if (target) target.innerHTML = html || "<p>No members recorded yet.</p>";
       var countEl = section.querySelector(".line-count");
       if (countEl) countEl.textContent = members.length + " people in this line";
+      var head = byId[line.head_id];
+      if (head) {
+        var chartLink = document.createElement("p");
+        chartLink.className = "lines-intro";
+        chartLink.innerHTML = '<a href="person.html?id=' +
+          encodeURIComponent(head.id) + '#charts">View descendants — ' +
+          escapeHtml(head.name) + "&rsquo;s chart &rarr;</a>";
+        section.appendChild(chartLink);
+      }
     });
   }
 
@@ -410,8 +828,11 @@
     renderPerson();
     renderMemorials();
     renderLines(people);
+    renderPlacesIndex();
+    renderPlace();
   }).catch(function () {
-    ["people-list", "person-view", "lines-view", "memorials-list"].forEach(function (id) {
+    ["people-list", "person-view", "lines-view", "memorials-list",
+     "places-view", "place-view"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.innerHTML = "<p>The family data could not be loaded. Please try again in a moment.</p>";
     });

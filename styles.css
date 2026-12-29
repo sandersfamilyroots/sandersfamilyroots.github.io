@@ -334,3 +334,35 @@ em.latin { font-style: italic; }
 .stone-inscription .stone { font-family: "IM Fell English", serif; font-size: 1.3rem; letter-spacing: 0.06em; line-height: 1.5; margin: 0; }
 .stone-inscription .cap { font-size: 0.88rem; color: var(--ink-soft); margin: 0.5rem 0 0; }
 .bio-card h4 { font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.08rem; color: var(--accent); margin: 1.1rem 0 0.4rem; }
+
+/* --- Story, life places, charts, places pages (rebuild, 28 Dec 2026) --- */
+.story p { font-size: 1.05rem; margin: 0 0 1rem; max-width: 720px; }
+.story-note { font-style: italic; color: var(--ink-soft); font-size: 0.95rem; }
+.still-looking { background: var(--card); border: 1px solid var(--rule); padding: 1rem 1.25rem; margin: 1.4rem 0; max-width: 720px; }
+.still-looking h3 { margin-top: 0; }
+.still-looking ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+.still-looking li { margin: 0.3rem 0; }
+.map-panel { height: 320px; border: 1px solid var(--rule); margin: 0.6rem 0 0.4rem; max-width: 720px; background: var(--paper-deep); }
+.map-cap { font-style: italic; color: var(--ink-soft); font-size: 0.9rem; margin: 0.2rem 0 0.8rem; }
+.life-pin { background: transparent; border: none; }
+.life-pin span { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 0.8rem; font-weight: bold; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.4); }
+.life-timeline { border-collapse: collapse; width: 100%; max-width: 720px; }
+.life-timeline td { padding: 0.32rem 0.6rem; border-bottom: 1px solid var(--paper-deep); vertical-align: top; }
+.life-timeline td.yr { white-space: nowrap; font-weight: 600; color: var(--accent); width: 6.5rem; }
+.chart-head { font-family: "IM Fell English", serif; font-weight: normal; font-size: 1.15rem; color: var(--accent); margin: 1.1rem 0 0.4rem; }
+.ped { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: stretch; }
+.ped .col { display: flex; flex-direction: column; gap: 0.5rem; justify-content: center; }
+.ped .box { background: var(--card); border: 1px solid var(--rule); padding: 0.45rem 0.7rem; min-width: 10.5rem; font-size: 0.93rem; }
+.ped .box.unknown { border-style: dashed; color: var(--ink-soft); font-style: italic; }
+.ped .box .who { font-weight: 600; }
+.ped .box .yrs { color: var(--ink-soft); font-size: 0.88rem; }
+.ped .arrow { align-self: center; color: var(--accent); font-size: 1.25rem; }
+.controls { margin: 0.4rem 0 0.8rem; }
+.controls button { font: inherit; background: var(--card); border: 1px solid var(--accent); color: var(--accent); padding: 0.22rem 0.8rem; margin-right: 0.5rem; cursor: pointer; }
+ul.tree { list-style: none; margin: 0.15rem 0 0.15rem 0.4rem; padding-left: 1.1rem; border-left: 1px solid var(--rule); }
+ul.tree li { margin: 0.26rem 0; }
+ul.tree li.group { list-style: none; }
+.spouse { font-style: italic; color: var(--ink-soft); }
+.dcount { color: var(--ink-soft); font-size: 0.92em; }
+.footnote { font-size: 0.9rem; color: var(--ink-soft); font-style: italic; }
+summary { cursor: pointer; }
