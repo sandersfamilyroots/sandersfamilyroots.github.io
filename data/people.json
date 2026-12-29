@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1519,
-  "family_count": 545,
-  "tree_people_count": 1574,
-  "tree_family_count": 566,
-  "living_count": 732,
+  "people_count": 1526,
+  "family_count": 546,
+  "tree_people_count": 1581,
+  "tree_family_count": 567,
+  "living_count": 733,
   "lines": [
    {
     "key": "jehu",
@@ -101,6 +101,74 @@
     "I29338000879"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000955",
+   "name": "Chelly",
+   "surname": "",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000954"
+   ],
+   "children": [
+    "I29338000956",
+    "I29338000957",
+    "I29338000958",
+    "I29338000959"
+   ],
+   "sex": "F",
+   "birth_date": "ABT 1823",
+   "birth_md": null,
+   "birth_place": "Mississippi, USA",
+   "birth_year": 1823,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000954",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "ABT 1823",
+     "year": 1823,
+     "place": "Mississippi",
+     "key": "mississippi",
+     "county_key": null
+    }
+   ],
+   "life_places": [
+    {
+     "key": "mississippi",
+     "name": "Mississippi",
+     "lat": null,
+     "lng": null
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "Chelly was born about 1823 in Mississippi. She married Thomas W. Norsworthy."
+    ]
+   },
+   "desc_count": 4,
+   "desc_gens": 1
   },
   {
    "id": "I29338000608",
@@ -13811,7 +13879,9 @@
     "I29338000440"
    ],
    "children": [
-    "I29333580136"
+    "I29333580136",
+    "I29338000954",
+    "I29338000960"
    ],
    "sex": "F",
    "birth_date": "ABT 1789",
@@ -13901,7 +13971,7 @@
      "She married James Norsworthy 24 Feb 1813 in Person County, North Carolina. She was living in Wayne County, Mississippi in 1850 and 1860."
     ]
    },
-   "desc_count": 383,
+   "desc_count": 389,
    "desc_gens": 9
   },
   {
@@ -53317,6 +53387,62 @@
    "desc_gens": 3
   },
   {
+   "id": "I29338000958",
+   "name": "Clinch G. Norsworthy",
+   "surname": "Norsworthy",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000954",
+   "mother": "I29338000955",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1859",
+   "birth_md": null,
+   "birth_place": "Wayne County, Mississippi, USA",
+   "birth_year": 1859,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy",
+     "1870 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy",
+     "1880 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "ABT 1859",
+     "year": 1859,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    }
+   ],
+   "life_places": [
+    {
+     "key": "wayne-county-mississippi",
+     "name": "Wayne County, Mississippi",
+     "lat": 31.63,
+     "lng": -88.7
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "Clinch G. Norsworthy was born about 1859 in Wayne County, Mississippi."
+    ]
+   },
+   "desc_count": 0,
+   "desc_gens": 0
+  },
+  {
    "id": "I250164941102",
    "name": "Elizabeth Norsworthy",
    "surname": "Norsworthy",
@@ -53406,6 +53532,116 @@
    "desc_gens": 13
   },
   {
+   "id": "I29338000959",
+   "name": "George L. Norsworthy",
+   "surname": "Norsworthy",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000954",
+   "mother": "I29338000955",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1863",
+   "birth_md": null,
+   "birth_place": "Wayne County, Mississippi, USA",
+   "birth_year": 1863,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1870 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy",
+     "1880 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "ABT 1863",
+     "year": 1863,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    }
+   ],
+   "life_places": [
+    {
+     "key": "wayne-county-mississippi",
+     "name": "Wayne County, Mississippi",
+     "lat": 31.63,
+     "lng": -88.7
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "George L. Norsworthy was born about 1863 in Wayne County, Mississippi."
+    ]
+   },
+   "desc_count": 0,
+   "desc_gens": 0
+  },
+  {
+   "id": "I29338000957",
+   "name": "Henry M. Norsworthy",
+   "surname": "Norsworthy",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000954",
+   "mother": "I29338000955",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1855",
+   "birth_md": null,
+   "birth_place": "Wayne County, Mississippi, USA",
+   "birth_year": 1855,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy",
+     "1870 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "ABT 1855",
+     "year": 1855,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    }
+   ],
+   "life_places": [
+    {
+     "key": "wayne-county-mississippi",
+     "name": "Wayne County, Mississippi",
+     "lat": 31.63,
+     "lng": -88.7
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "Henry M. Norsworthy was born about 1855 in Wayne County, Mississippi."
+    ]
+   },
+   "desc_count": 0,
+   "desc_gens": 0
+  },
+  {
    "id": "I29338000440",
    "name": "James Norsworthy",
    "surname": "Norsworthy",
@@ -53418,7 +53654,9 @@
     "I29338000441"
    ],
    "children": [
-    "I29333580136"
+    "I29333580136",
+    "I29338000954",
+    "I29338000960"
    ],
    "sex": "M",
    "birth_date": "ABT 1788",
@@ -53509,8 +53747,74 @@
      "He married Lucy Burton 24 Feb 1813 in Person County, North Carolina. He was living in Wayne County, Mississippi in 1850 and 1860."
     ]
    },
-   "desc_count": 383,
+   "desc_count": 389,
    "desc_gens": 9
+  },
+  {
+   "id": "I29338000956",
+   "name": "John Norsworthy",
+   "surname": "Norsworthy",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000954",
+   "mother": "I29338000955",
+   "spouses": [],
+   "children": [],
+   "sex": "M",
+   "birth_date": "ABT 1854",
+   "birth_md": null,
+   "birth_place": "Wayne County, Mississippi, USA",
+   "birth_year": 1854,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "sources": {
+    "Born": [
+     "1860 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "ABT 1854",
+     "year": 1854,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    }
+   ],
+   "life_places": [
+    {
+     "key": "wayne-county-mississippi",
+     "name": "Wayne County, Mississippi",
+     "lat": 31.63,
+     "lng": -88.7
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "John Norsworthy was born about 1854 in Wayne County, Mississippi."
+    ]
+   },
+   "desc_count": 0,
+   "desc_gens": 0
+  },
+  {
+   "id": "I29338000960",
+   "name": "Martha Ann Norsworthy",
+   "surname": "Norsworthy",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000440",
+   "mother": "I29338000441",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29333580136",
@@ -53602,6 +53906,114 @@
    },
    "desc_count": 382,
    "desc_gens": 8
+  },
+  {
+   "id": "I29338000954",
+   "name": "Thomas W. Norsworthy",
+   "surname": "Norsworthy",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000440",
+   "mother": "I29338000441",
+   "spouses": [
+    "I29338000955"
+   ],
+   "children": [
+    "I29338000956",
+    "I29338000957",
+    "I29338000958",
+    "I29338000959"
+   ],
+   "sex": "M",
+   "birth_date": "ABT 1832",
+   "birth_md": null,
+   "birth_place": "Mississippi, USA",
+   "birth_year": 1832,
+   "death_date": null,
+   "death_md": null,
+   "death_place": null,
+   "death_year": null,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I29338000955",
+     "date": null,
+     "place": null
+    }
+   ],
+   "sources": {
+    "Born": [
+     "1850 U.S. Census, Wayne County, Mississippi - household of James Norsworthy",
+     "1860 U.S. Census, Wayne County, Mississippi - household of Thomas W. Norsworthy"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "ABT 1832",
+     "year": 1832,
+     "place": "Mississippi",
+     "key": "mississippi",
+     "county_key": null
+    },
+    {
+     "kind": "Counted",
+     "date": "1850",
+     "year": 1850,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    },
+    {
+     "kind": "Counted",
+     "date": "1860",
+     "year": 1860,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    },
+    {
+     "kind": "Counted",
+     "date": "1870",
+     "year": 1870,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    },
+    {
+     "kind": "Counted",
+     "date": "1880",
+     "year": 1880,
+     "place": "Wayne County, Mississippi",
+     "key": "wayne-county-mississippi",
+     "county_key": null
+    }
+   ],
+   "life_places": [
+    {
+     "key": "mississippi",
+     "name": "Mississippi",
+     "lat": null,
+     "lng": null
+    },
+    {
+     "key": "wayne-county-mississippi",
+     "name": "Wayne County, Mississippi",
+     "lat": 31.63,
+     "lng": -88.7
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "Thomas W. Norsworthy was born about 1832 in Mississippi.",
+     "He married Chelly. The census counted him in Wayne County, Mississippi in 1850, 1860, 1870, and 1880."
+    ]
+   },
+   "desc_count": 4,
+   "desc_gens": 1
   },
   {
    "id": "I29338000254",
@@ -76737,10 +77149,10 @@
    "birth_md": null,
    "birth_place": "Mississippi, United States",
    "birth_year": 1831,
-   "death_date": "18 FEB 1916",
-   "death_md": "02-18",
-   "death_place": "Clarke, Mississippi, USA",
-   "death_year": 1916,
+   "death_date": "24 Nov 1877",
+   "death_md": "11-24",
+   "death_place": "Wayne, Mississippi, United States",
+   "death_year": 1877,
    "burial_date": null,
    "burial_place": null,
    "marriages": [
@@ -76778,11 +77190,11 @@
     },
     {
      "kind": "Died",
-     "date": "18 FEB 1916",
-     "year": 1916,
-     "place": "Clarke County, Mississippi",
-     "key": "clarke-county-mississippi",
-     "county_key": "clarke-county-mississippi"
+     "date": "24 Nov 1877",
+     "year": 1877,
+     "place": "Wayne, Mississippi",
+     "key": "wayne-mississippi",
+     "county_key": null
     }
    ],
    "life_places": [
@@ -76799,17 +77211,17 @@
      "lng": -88.0431
     },
     {
-     "key": "clarke-county-mississippi",
-     "name": "Clarke County, Mississippi",
-     "lat": 31.99,
-     "lng": -88.7
+     "key": "wayne-mississippi",
+     "name": "Wayne, Mississippi",
+     "lat": 31.6743,
+     "lng": -88.6436
     }
    ],
    "story": {
     "kind": "generated",
     "paras": [
      "Elmina Minerva Saxon was born September 1831 in Mississippi.",
-     "She married Jacob Menasco 26 Aug 1845 in Mobile, Alabama. She died 18 February 1916 in Clarke County, Mississippi."
+     "She married Jacob Menasco 26 Aug 1845 in Mobile, Alabama. She died 24 Nov 1877 in Wayne, Mississippi."
     ]
    },
    "desc_count": 19,
@@ -76869,6 +77281,14 @@
      "spouse": "I29333690159"
     },
     {
+     "kind": "Lived",
+     "date": "1850",
+     "year": 1850,
+     "place": "Mobile, Alabama",
+     "key": "mobile-alabama",
+     "county_key": "mobile-county-alabama"
+    },
+    {
      "kind": "Died",
      "date": "16 Apr 1862",
      "year": 1862,
@@ -76883,6 +77303,12 @@
      "name": "South Carolina",
      "lat": null,
      "lng": null
+    },
+    {
+     "key": "mobile-alabama",
+     "name": "Mobile, Alabama",
+     "lat": 30.6944,
+     "lng": -88.0431
     },
     {
      "key": "clarke-county-mississippi",
@@ -77044,6 +77470,14 @@
      "county_key": null
     },
     {
+     "kind": "Lived",
+     "date": "1850",
+     "year": 1850,
+     "place": "Mobile, Alabama",
+     "key": "mobile-alabama",
+     "county_key": "mobile-county-alabama"
+    },
+    {
      "kind": "Died",
      "date": "Aug 1907",
      "year": 1907,
@@ -77060,6 +77494,12 @@
      "lng": null
     },
     {
+     "key": "mobile-alabama",
+     "name": "Mobile, Alabama",
+     "lat": 30.6944,
+     "lng": -88.0431
+    },
+    {
      "key": "wayne-mississippi",
      "name": "Wayne, Mississippi",
      "lat": 31.6743,
@@ -77069,7 +77509,8 @@
    "story": {
     "kind": "generated",
     "paras": [
-     "Preston Henderson Saxon was born 5 Feb 1828 in Georgia. He died Aug 1907 in Wayne, Mississippi."
+     "Preston Henderson Saxon was born 5 Feb 1828 in Georgia.",
+     "He was living in Mobile, Alabama in 1850. He died Aug 1907 in Wayne, Mississippi."
     ]
    },
    "desc_count": 0,
@@ -81574,6 +82015,14 @@
      "spouse": "I29333690333"
     },
     {
+     "kind": "Lived",
+     "date": "1850",
+     "year": 1850,
+     "place": "Mobile, Alabama",
+     "key": "mobile-alabama",
+     "county_key": "mobile-county-alabama"
+    },
+    {
      "kind": "Died",
      "date": "1862",
      "year": 1862,
@@ -81590,6 +82039,12 @@
      "lng": null
     },
     {
+     "key": "mobile-alabama",
+     "name": "Mobile, Alabama",
+     "lat": 30.6944,
+     "lng": -88.0431
+    },
+    {
      "key": "wayne-mississippi",
      "name": "Wayne, Mississippi",
      "lat": 31.6743,
@@ -81599,8 +82054,8 @@
    "story": {
     "kind": "generated",
     "paras": [
-     "Mary Wallace was born 26 Aug 1800 in Pendleton, South Carolina.",
-     "She married John Saxon 8 Jan 1818. She died 1862 in Wayne, Mississippi."
+     "Mary Wallace was born 26 Aug 1800 in Pendleton, South Carolina. She married John Saxon 8 Jan 1818.",
+     "She was living in Mobile, Alabama in 1850. She died 1862 in Wayne, Mississippi."
     ]
    },
    "desc_count": 184,

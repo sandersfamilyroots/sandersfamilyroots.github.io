@@ -1,7 +1,7 @@
 {
  "meta": {
   "place_count": 664,
-  "event_count": 4684
+  "event_count": 4711
  },
  "places": [
   {
@@ -320,9 +320,9 @@
     "married": 17,
     "died": 32,
     "buried": 22,
-    "lived": 71
+    "lived": 74
    },
-   "total": 199,
+   "total": 202,
    "events": {
     "born": [
      {
@@ -1060,6 +1060,12 @@
       "kind": "Lived"
      },
      {
+      "id": "I29333690333",
+      "name": "John Saxon",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
       "id": "I29338000433",
       "name": "Joshua M Everett",
       "date": "1850",
@@ -1074,6 +1080,18 @@
      {
       "id": "I29333580128",
       "name": "Mary Ann Polly Jones",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
+      "id": "I29333690159",
+      "name": "Mary Wallace",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
+      "id": "I29333691540",
+      "name": "Preston Henderson Saxon",
       "date": "1850",
       "kind": "Lived"
      },
@@ -7060,11 +7078,11 @@
    "counts": {
     "born": 17,
     "married": 2,
-    "died": 16,
+    "died": 15,
     "buried": 1,
     "lived": 18
    },
-   "total": 54,
+   "total": 53,
    "events": {
     "born": [
      {
@@ -7214,11 +7232,6 @@
       "id": "I29333964477",
       "name": "William McQuirter",
       "date": "BET SEP 1878 AND 29 AUG 1880"
-     },
-     {
-      "id": "I18109010297",
-      "name": "Elmina Minerva Saxon",
-      "date": "18 FEB 1916"
      },
      {
       "id": "I29333689667",
@@ -27146,19 +27159,24 @@
    "lat": null,
    "lng": null,
    "counts": {
-    "born": 130,
+    "born": 136,
     "married": 23,
     "died": 87,
     "buried": 91,
-    "lived": 166
+    "lived": 170
    },
-   "total": 497,
+   "total": 507,
    "events": {
     "born": [
      {
       "id": "I29333580136",
       "name": "Mary Norsworthy",
       "date": "1820"
+     },
+     {
+      "id": "I29338000955",
+      "name": "Chelly",
+      "date": "ABT 1823"
      },
      {
       "id": "I29333578388",
@@ -27169,6 +27187,11 @@
       "id": "I18109010297",
       "name": "Elmina Minerva Saxon",
       "date": "SEP 1831"
+     },
+     {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "ABT 1832"
      },
      {
       "id": "I18109010253",
@@ -27231,6 +27254,16 @@
       "date": "1854"
      },
      {
+      "id": "I29338000956",
+      "name": "John Norsworthy",
+      "date": "ABT 1854"
+     },
+     {
+      "id": "I29338000957",
+      "name": "Henry M. Norsworthy",
+      "date": "ABT 1855"
+     },
+     {
       "id": "I29333689479",
       "name": "Caroline J Menasco",
       "date": "1857"
@@ -27246,6 +27279,11 @@
       "date": "28 Sep 1859"
      },
      {
+      "id": "I29338000958",
+      "name": "Clinch G. Norsworthy",
+      "date": "ABT 1859"
+     },
+     {
       "id": "I29333689480",
       "name": "Elizabeth Lizzie Menasco",
       "date": "1859"
@@ -27259,6 +27297,11 @@
       "id": "I29338000401",
       "name": "Matt V. Graham",
       "date": "JAN 1862"
+     },
+     {
+      "id": "I29338000959",
+      "name": "George L. Norsworthy",
+      "date": "ABT 1863"
      },
      {
       "id": "I29333689482",
@@ -28021,6 +28064,11 @@
       "date": "22 Dec 1876"
      },
      {
+      "id": "I18109010297",
+      "name": "Elmina Minerva Saxon",
+      "date": "24 Nov 1877"
+     },
+     {
       "id": "I18109010240",
       "name": "Jemima Harty",
       "date": "13 JAN 1877"
@@ -28084,11 +28132,6 @@
       "id": "I29333691212",
       "name": "Levi Barnett",
       "date": "12 FEB 1914"
-     },
-     {
-      "id": "I18109010297",
-      "name": "Elmina Minerva Saxon",
-      "date": "18 FEB 1916"
      },
      {
       "id": "I29333689667",
@@ -29010,6 +29053,12 @@
       "kind": "Lived"
      },
      {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1850",
+      "kind": "Counted"
+     },
+     {
       "id": "I29333578389",
       "name": "William Nyle Everitt",
       "date": "1850",
@@ -29034,6 +29083,12 @@
       "kind": "Lived"
      },
      {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1860",
+      "kind": "Counted"
+     },
+     {
       "id": "I29333578389",
       "name": "William Nyle Everitt",
       "date": "1860",
@@ -29050,6 +29105,12 @@
       "name": "Mary Elizabeth Barnett",
       "date": "1870",
       "kind": "Lived"
+     },
+     {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1870",
+      "kind": "Counted"
      },
      {
       "id": "I29333578391",
@@ -29110,6 +29171,12 @@
       "name": "Stanford Barnett",
       "date": "1880",
       "kind": "Lived"
+     },
+     {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1880",
+      "kind": "Counted"
      },
      {
       "id": "I18109010294",
@@ -30046,9 +30113,9 @@
     "married": 4,
     "died": 11,
     "buried": 3,
-    "lived": 10
+    "lived": 13
    },
-   "total": 37,
+   "total": 40,
    "events": {
     "born": [
      {
@@ -30206,6 +30273,24 @@
     ],
     "lived": [
      {
+      "id": "I29333690333",
+      "name": "John Saxon",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
+      "id": "I29333690159",
+      "name": "Mary Wallace",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
+      "id": "I29333691540",
+      "name": "Preston Henderson Saxon",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
       "id": "I29338000442",
       "name": "John T. Barton",
       "date": "1854",
@@ -30271,7 +30356,7 @@
     {
      "key": "mobile-alabama",
      "name": "Mobile, Alabama",
-     "total": 31
+     "total": 34
     },
     {
      "key": "661-bond-street-alabama",
@@ -30303,9 +30388,9 @@
     "married": 4,
     "died": 11,
     "buried": 2,
-    "lived": 19
+    "lived": 22
    },
-   "total": 45,
+   "total": 48,
    "events": {
     "born": [
      {
@@ -30456,6 +30541,24 @@
      }
     ],
     "lived": [
+     {
+      "id": "I29333690333",
+      "name": "John Saxon",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
+      "id": "I29333690159",
+      "name": "Mary Wallace",
+      "date": "1850",
+      "kind": "Lived"
+     },
+     {
+      "id": "I29333691540",
+      "name": "Preston Henderson Saxon",
+      "date": "1850",
+      "kind": "Lived"
+     },
      {
       "id": "I29338000442",
       "name": "John T. Barton",
@@ -43343,19 +43446,39 @@
    "lat": 31.63,
    "lng": -88.7,
    "counts": {
-    "born": 1,
+    "born": 5,
     "married": 1,
     "died": 2,
     "buried": 4,
-    "lived": 10
+    "lived": 14
    },
-   "total": 18,
+   "total": 26,
    "events": {
     "born": [
      {
       "id": "I29333580136",
       "name": "Mary Norsworthy",
       "date": "1820"
+     },
+     {
+      "id": "I29338000956",
+      "name": "John Norsworthy",
+      "date": "ABT 1854"
+     },
+     {
+      "id": "I29338000957",
+      "name": "Henry M. Norsworthy",
+      "date": "ABT 1855"
+     },
+     {
+      "id": "I29338000958",
+      "name": "Clinch G. Norsworthy",
+      "date": "ABT 1859"
+     },
+     {
+      "id": "I29338000959",
+      "name": "George L. Norsworthy",
+      "date": "ABT 1863"
      }
     ],
     "married": [
@@ -43425,6 +43548,12 @@
       "kind": "Lived"
      },
      {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1850",
+      "kind": "Counted"
+     },
+     {
       "id": "I29333578389",
       "name": "William Nyle Everitt",
       "date": "1850",
@@ -43443,6 +43572,12 @@
       "kind": "Lived"
      },
      {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1860",
+      "kind": "Counted"
+     },
+     {
       "id": "I29333578389",
       "name": "William Nyle Everitt",
       "date": "1860",
@@ -43459,6 +43594,18 @@
       "name": "Mary Elizabeth Barnett",
       "date": "1870",
       "kind": "Lived"
+     },
+     {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1870",
+      "kind": "Counted"
+     },
+     {
+      "id": "I29338000954",
+      "name": "Thomas W. Norsworthy",
+      "date": "1880",
+      "kind": "Counted"
      },
      {
       "id": "I29333655380",
@@ -43480,11 +43627,11 @@
    "counts": {
     "born": 0,
     "married": 0,
-    "died": 3,
+    "died": 4,
     "buried": 0,
     "lived": 14
    },
-   "total": 17,
+   "total": 18,
    "events": {
     "born": [],
     "married": [],
@@ -43493,6 +43640,11 @@
       "id": "I29333690159",
       "name": "Mary Wallace",
       "date": "1862"
+     },
+     {
+      "id": "I18109010297",
+      "name": "Elmina Minerva Saxon",
+      "date": "24 Nov 1877"
      },
      {
       "id": "I29333578387",
