@@ -1,11 +1,11 @@
 {
  "meta": {
   "generated_from": "Sanders-newly-revised.ged",
-  "people_count": 1573,
-  "family_count": 563,
-  "tree_people_count": 1634,
-  "tree_family_count": 585,
-  "living_count": 758,
+  "people_count": 1580,
+  "family_count": 565,
+  "tree_people_count": 1641,
+  "tree_family_count": 587,
+  "living_count": 763,
   "lines": [
    {
     "key": "jehu",
@@ -507,24 +507,6 @@
    "children": []
   },
   {
-   "id": "I29338000245",
-   "name": "Janet",
-   "surname": "",
-   "living": true,
-   "line": "Jehu Barry Sanders",
-   "lines": [
-    "Jehu Barry Sanders"
-   ],
-   "father": null,
-   "mother": null,
-   "spouses": [
-    "I29338000097"
-   ],
-   "children": [
-    "I29338000246"
-   ]
-  },
-  {
    "id": "I29338000731",
    "name": "Jewell",
    "surname": "",
@@ -920,7 +902,7 @@
      "Mary A. was born June 1869 in Alabama. She married John Wesley Menasco Sr. about 1891."
     ]
    },
-   "desc_count": 9,
+   "desc_count": 10,
    "desc_gens": 2
   },
   {
@@ -4383,7 +4365,7 @@
      "James Buckner Barry was born 20 February 1728. He died between 7 Jan 1788 and Mar 1788 in Carteret, North Carolina."
     ]
    },
-   "desc_count": 447,
+   "desc_count": 450,
    "desc_gens": 11
   },
   {
@@ -4588,7 +4570,7 @@
      "She was living in Mobile, Alabama in 1860, 1870, and 1877. She was living in Mobile County, Alabama in 1866. She died 1886 in Mobile, Alabama."
     ]
    },
-   "desc_count": 163,
+   "desc_count": 166,
    "desc_gens": 7
   },
   {
@@ -4846,7 +4828,7 @@
      "He was living in Mobile, Alabama in 1860 and 1870. He was living in Mobile County, Alabama in 1866. He died 27 Mar 1874 in Mobile, Alabama. He was buried at Grand Bay, Mobile County, Alabama, USA."
     ]
    },
-   "desc_count": 163,
+   "desc_count": 166,
    "desc_gens": 7
   },
   {
@@ -5221,7 +5203,7 @@
      "She was living in Friendship, Mississippi in 1900. She was living in Perry, Mississippi in 1910 and 1920. She was living in Tensas, Louisiana in 1930. She was living in Jay, Florida in 1935. She was living in Santa Rosa County, Florida in 1940. She was living in Mobile, Alabama. She died 7 September 1942 in Mobile, Alabama. She was buried at Jay, Santa Rosa County, Florida, USA."
     ]
    },
-   "desc_count": 151,
+   "desc_count": 154,
    "desc_gens": 5
   },
   {
@@ -5712,7 +5694,7 @@
      "He was living in Mobile, Alabama in 1860 and 1870. The census counted him in Columbia, Mississippi in 1900. He died 2 Oct 1926 in Lauderdale County, Mississippi."
     ]
    },
-   "desc_count": 157,
+   "desc_count": 160,
    "desc_gens": 6
   },
   {
@@ -9601,8 +9583,14 @@
    ],
    "father": "I29338000232",
    "mother": "I29338000098",
-   "spouses": [],
-   "children": []
+   "spouses": [
+    "I29338001016"
+   ],
+   "children": [
+    "I29338001017",
+    "I29338001018",
+    "I29338001019"
+   ]
   },
   {
    "id": "I29338000644",
@@ -9698,7 +9686,7 @@
      "Samuel Lee Bevis was born about 1961. He died 30 Oct 2022."
     ]
    },
-   "desc_count": 4,
+   "desc_count": 7,
    "desc_gens": 2
   },
   {
@@ -11582,20 +11570,52 @@
    ]
   },
   {
+   "id": "I29338001014",
+   "name": "Archie Brewer",
+   "surname": "Brewer",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338001015"
+   ],
+   "children": [
+    "I29338001008"
+   ]
+  },
+  {
    "id": "I29338001008",
-   "name": "Charles Brewer",
+   "name": "Charles Howell Brewer",
    "surname": "Brewer",
    "living": true,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
    ],
-   "father": null,
-   "mother": null,
+   "father": "I29338001014",
+   "mother": "I29338001015",
    "spouses": [
     "I29338001006"
    ],
    "children": []
+  },
+  {
+   "id": "I29338001015",
+   "name": "Della Mae Brewer",
+   "surname": "Brewer",
+   "living": true,
+   "line": "Connected family",
+   "lines": [],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338001014"
+   ],
+   "children": [
+    "I29338001008"
+   ]
   },
   {
    "id": "I29338000632",
@@ -12033,7 +12053,7 @@
      "He married Elizabeth Norsworthy. He died between 17 Mar 1713 and 25 Jun 1713 in Isle of Wight County, Virginia."
     ]
    },
-   "desc_count": 449,
+   "desc_count": 452,
    "desc_gens": 13
   },
   {
@@ -12119,7 +12139,7 @@
      "He married Hester Pitt. He died 1686 in Isle Of Wight, Virginia."
     ]
    },
-   "desc_count": 460,
+   "desc_count": 463,
    "desc_gens": 14
   },
   {
@@ -12408,7 +12428,7 @@
      "He died before 18 October 1630 in Slimbridge, England. He was buried at Slimbridge, Gloucestershire, England."
     ]
    },
-   "desc_count": 487,
+   "desc_count": 490,
    "desc_gens": 16
   },
   {
@@ -12746,7 +12766,7 @@
      "Robert Bridger was born Abt. 1687 in Isle of Wight County, Virginia. He died between 17 Nov 1763 and 2 Feb 1764 in Isle of Wight County, Virginia."
     ]
    },
-   "desc_count": 440,
+   "desc_count": 443,
    "desc_gens": 12
   },
   {
@@ -12904,7 +12924,7 @@
      "He died 21 July 1650 in Gloucester, England. He was buried at Gloucester Cathedral, Gloucester, Gloucestershire, England."
     ]
    },
-   "desc_count": 469,
+   "desc_count": 472,
    "desc_gens": 15
   },
   {
@@ -14054,7 +14074,7 @@
      "She married Dennis Harty 1764 in Westfield, New Jersey. She died February 20, 1811 in Greeneville, Tennessee."
     ]
    },
-   "desc_count": 216,
+   "desc_count": 220,
    "desc_gens": 10
   },
   {
@@ -14176,7 +14196,7 @@
      "She married James Norsworthy 24 Feb 1813 in Person County, North Carolina. She was living in Wayne County, Mississippi in 1850 and 1860."
     ]
    },
-   "desc_count": 395,
+   "desc_count": 398,
    "desc_gens": 9
   },
   {
@@ -17749,7 +17769,7 @@
      "She died 21 July 1987. She was buried at Hopewell Cemetery, Hanceville, Cullman County, Alabama, United States."
     ]
    },
-   "desc_count": 11,
+   "desc_count": 14,
    "desc_gens": 4
   },
   {
@@ -17851,7 +17871,7 @@
      "She married John Menasco 1794 in Hawkins, Tennessee. She died 1863 in Shubuta, Mississippi."
     ]
    },
-   "desc_count": 225,
+   "desc_count": 229,
    "desc_gens": 9
   },
   {
@@ -18041,6 +18061,54 @@
    "children": []
   },
   {
+   "id": "I29338001016",
+   "name": "Ellis",
+   "surname": "Ellis",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000244"
+   ],
+   "children": [
+    "I29338001017",
+    "I29338001018",
+    "I29338001019"
+   ]
+  },
+  {
+   "id": "I29338001017",
+   "name": "Lilly Anna Ellis",
+   "surname": "Ellis",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338001016",
+   "mother": "I29338000244",
+   "spouses": [],
+   "children": []
+  },
+  {
+   "id": "I29338001019",
+   "name": "Maggie Rue Ellis",
+   "surname": "Ellis",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338001016",
+   "mother": "I29338000244",
+   "spouses": [],
+   "children": []
+  },
+  {
    "id": "I29338000641",
    "name": "Riley W. Ellis",
    "surname": "Ellis",
@@ -18071,6 +18139,20 @@
    "children": [
     "I29338000297"
    ]
+  },
+  {
+   "id": "I29338001018",
+   "name": "Samuel Waylon Ellis",
+   "surname": "Ellis",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": "I29338001016",
+   "mother": "I29338000244",
+   "spouses": [],
+   "children": []
   },
   {
    "id": "I29338000640",
@@ -19506,7 +19588,7 @@
      "He was living in Washington County, Alabama in 1829, 1830, and 1840. He died 23 Jan 1847 in Washington County, Alabama."
     ]
    },
-   "desc_count": 416,
+   "desc_count": 419,
    "desc_gens": 9
   },
   {
@@ -20906,7 +20988,7 @@
      "He later married Mary Norsworthy 1841 in Alabama. He was living in Wayne, Mississippi in 1850 and 1880. He was living in Township 10, Mississippi in 1870. He died 1882 in Wayne, Mississippi."
     ]
    },
-   "desc_count": 393,
+   "desc_count": 396,
    "desc_gens": 8
   },
   {
@@ -21169,7 +21251,7 @@
      "She was living in Clarke County, Mississippi in 1850 and 1880. She was living in Wayne County, Mississippi in 1850. She was living in Townships 9, Alabama in 1860. She was living in Energy, Mississippi in 1900. She died between Sep 1900 and Aug 1907. She was buried at Burch Cemetery, Richton, Perry County, Mississippi, USA."
     ]
    },
-   "desc_count": 372,
+   "desc_count": 375,
    "desc_gens": 7
   },
   {
@@ -21982,7 +22064,7 @@
      "She married Jacob Harty 1785 in New Jersey. She died 1830 in Cape Girardeau, Missouri."
     ]
    },
-   "desc_count": 208,
+   "desc_count": 212,
    "desc_gens": 9
   },
   {
@@ -24573,7 +24655,7 @@
      "She later married William McQuirter. She was living in Hattiesburg, Mississippi in 1900. The census counted her in Perry County, Mississippi in 1900 and 1910. She died 20 Feb 1923 in Perry Co, Mississippi. She was buried at Burch Cemetery, Richton, Perry County, Mississippi, USA."
     ]
    },
-   "desc_count": 160,
+   "desc_count": 163,
    "desc_gens": 6
   },
   {
@@ -24648,7 +24730,7 @@
      "He married Margaret McNeill. He died 1882 in Van Buren, Arkansas."
     ]
    },
-   "desc_count": 161,
+   "desc_count": 164,
    "desc_gens": 7
   },
   {
@@ -25574,7 +25656,7 @@
      "He married Jemima Bonnel Bunnell 1764 in Westfield, New Jersey. He died before October 1810 in Greeneville, Tennessee."
     ]
    },
-   "desc_count": 216,
+   "desc_count": 220,
    "desc_gens": 10
   },
   {
@@ -25678,7 +25760,7 @@
      "He married Rhoda Fleming 1785 in New Jersey. He died 1840 in Cape Girardeau, Missouri."
     ]
    },
-   "desc_count": 208,
+   "desc_count": 212,
    "desc_gens": 9
   },
   {
@@ -25870,7 +25952,7 @@
      "She was living in Clarke County, Mississippi in 1850. She died 13 January 1877 in Shubuta, Mississippi. She was buried at Clarke County, Mississippi."
     ]
    },
-   "desc_count": 201,
+   "desc_count": 205,
    "desc_gens": 8
   },
   {
@@ -28536,7 +28618,7 @@
      "He died before 1 November 1819 in Bulloch, Georgia."
     ]
    },
-   "desc_count": 437,
+   "desc_count": 440,
    "desc_gens": 10
   },
   {
@@ -29452,7 +29534,7 @@
      "She was living in Choctaw City, Alabama in 1850. She was living in Townships 9, Alabama in 1860. She died 1 Nov 1869 in Choctaw County, Alabama."
     ]
    },
-   "desc_count": 416,
+   "desc_count": 419,
    "desc_gens": 9
   },
   {
@@ -29494,6 +29576,7 @@
      "FamilySearch records read in the Hattie Moon Jones round, 30 Dec 2026"
     ],
     "Buried": [
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026",
      "Find a Grave memorial 41928842 - Dr. Isaac Diller \"Dill\" Jones (1864-1916), Ashland Cemetery"
     ]
    },
@@ -30344,9 +30427,7 @@
      "Find a Grave Index (FamilySearch collection 2221801)"
     ],
     "Buried": [
-     "U.S., Find A Grave Index, 1600s-Current",
-     "Find a Grave Index (FamilySearch collection 2221801)",
-     "Ashland Cemetery Directory 2009 (Ashland, Saunders County, Nebraska)"
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026"
     ]
    },
    "life_events": [
@@ -32747,7 +32828,7 @@
      "She was living in Election Precinct 16, Alabama in 1940. She was living in Kimberly, Alabama in 1950. The census counted her in Kimberly, Alabama in 1950. She died 6 Mar 2008 in Gardendale, Alabama. She was buried at Hopewell Cemetery, Hanceville, Cullman County, Alabama, United States."
     ]
    },
-   "desc_count": 8,
+   "desc_count": 11,
    "desc_gens": 3
   },
   {
@@ -32966,7 +33047,7 @@
      "He died 1 July 1963. He was buried at Hopewell Cemetery, Hanceville, Cullman County, Alabama, USA."
     ]
    },
-   "desc_count": 11,
+   "desc_count": 14,
    "desc_gens": 4
   },
   {
@@ -33521,6 +33602,24 @@
     "I29338000732"
    ],
    "children": []
+  },
+  {
+   "id": "I29338000245",
+   "name": "Janet C Laughlin",
+   "surname": "Laughlin",
+   "living": true,
+   "line": "Jehu Barry Sanders",
+   "lines": [
+    "Jehu Barry Sanders"
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    "I29338000097"
+   ],
+   "children": [
+    "I29338000246"
+   ]
   },
   {
    "id": "I29338000276",
@@ -37211,7 +37310,7 @@
      "She was living in Leacock, Pennsylvania in 1800. She died 1802 in Farnham, Virginia."
     ]
    },
-   "desc_count": 228,
+   "desc_count": 232,
    "desc_gens": 11
   },
   {
@@ -41679,7 +41778,7 @@
      "She married William H. Grimsley. She died 1883 in Mississippi."
     ]
    },
-   "desc_count": 161,
+   "desc_count": 164,
    "desc_gens": 7
   },
   {
@@ -42436,7 +42535,7 @@
      "He died 23 February 1900 in Ovett, Mississippi. He was buried at Lancaster Cemetery, Jones, Mississippi, United States of America."
     ]
    },
-   "desc_count": 173,
+   "desc_count": 177,
    "desc_gens": 7
   },
   {
@@ -43307,6 +43406,78 @@
    "desc_gens": 0
   },
   {
+   "id": "I29338001020",
+   "name": "Infant Daughter Menasco",
+   "surname": "Menasco",
+   "living": false,
+   "line": "Connected family",
+   "lines": [],
+   "father": "I29338000994",
+   "mother": "I29338000997",
+   "spouses": [],
+   "children": [],
+   "sex": "F",
+   "birth_date": "15 JUL 1928",
+   "birth_md": "07-15",
+   "birth_place": null,
+   "birth_year": 1928,
+   "death_date": "15 JUL 1928",
+   "death_md": "07-15",
+   "death_place": null,
+   "death_year": 1928,
+   "burial_date": null,
+   "burial_place": "Souenlovie Baptist Church Cemetery, Clarke County, Mississippi, USA",
+   "sources": {
+    "Born": [
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Born",
+     "date": "15 JUL 1928",
+     "year": 1928,
+     "place": null,
+     "key": null,
+     "county_key": null
+    },
+    {
+     "kind": "Died",
+     "date": "15 JUL 1928",
+     "year": 1928,
+     "place": null,
+     "key": null,
+     "county_key": null
+    },
+    {
+     "kind": "Buried",
+     "date": null,
+     "year": null,
+     "place": "Clarke County, Mississippi",
+     "key": "clarke-county-mississippi",
+     "county_key": null,
+     "detail": "Souenlovie Baptist Church Cemetery"
+    }
+   ],
+   "life_places": [
+    {
+     "key": "clarke-county-mississippi",
+     "name": "Clarke County, Mississippi",
+     "lat": 31.99,
+     "lng": -88.7
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "Infant Daughter Menasco was born 15 July 1928.",
+     "She died 15 July 1928. She was buried at Souenlovie Baptist Church Cemetery, Clarke County, Mississippi, USA."
+    ]
+   },
+   "desc_count": 0,
+   "desc_gens": 0
+  },
+  {
    "id": "I18109010251",
    "name": "Isabella Menasco",
    "surname": "Menasco",
@@ -43876,7 +44047,7 @@
      "He married Jemima Harty 30 January 1815 in Giles, Tennessee. He died 6 August 1870 in Shubuta, Mississippi."
     ]
    },
-   "desc_count": 201,
+   "desc_count": 205,
    "desc_gens": 8
   },
   {
@@ -43941,7 +44112,7 @@
      "James Santiago Menasco was born 1745 in Richmond, Virginia. He died 4 February 1803 in New Orleans, Louisiana."
     ]
    },
-   "desc_count": 226,
+   "desc_count": 230,
    "desc_gens": 10
   },
   {
@@ -44415,7 +44586,7 @@
      "He married Isabella Dotsen 1794 in Hawkins, Tennessee. He died 1847 in Marion, Alabama."
     ]
    },
-   "desc_count": 225,
+   "desc_count": 229,
    "desc_gens": 9
   },
   {
@@ -44528,7 +44699,7 @@
      "He was living in Alabama. He died about 1802 in Richmond County, Virginia."
     ]
    },
-   "desc_count": 228,
+   "desc_count": 232,
    "desc_gens": 11
   },
   {
@@ -44611,15 +44782,16 @@
     "I29338000999",
     "I29338001000",
     "I29338001001",
-    "I29338001002"
+    "I29338001002",
+    "I29338001020"
    ],
    "sex": "M",
    "birth_date": "20 MAR 1893",
    "birth_md": "03-20",
    "birth_place": "Shubuta, Clarke County, Mississippi, USA",
    "birth_year": 1893,
-   "death_date": "7 JAN 1959",
-   "death_md": "01-07",
+   "death_date": "8 JAN 1959",
+   "death_md": "01-08",
    "death_place": null,
    "death_year": 1959,
    "burial_date": null,
@@ -44639,7 +44811,7 @@
      "FamilySearch census records read in the Menasco round, 30 Dec 2026"
     ],
     "Died": [
-     "Find a Grave Index entries and SSDI record read in the Menasco round, 30 Dec 2026"
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026"
     ],
     "Buried": [
      "Find a Grave Index entries and SSDI record read in the Menasco round, 30 Dec 2026"
@@ -44665,7 +44837,7 @@
     },
     {
      "kind": "Died",
-     "date": "7 JAN 1959",
+     "date": "8 JAN 1959",
      "year": 1959,
      "place": null,
      "key": null,
@@ -44699,10 +44871,10 @@
     "kind": "generated",
     "paras": [
      "John Wesley Menasco Jr. was born 20 March 1893 in Shubuta, Mississippi. He married Fannie Elizabeth Sanders about 1914.",
-     "He died 7 January 1959. He was buried at Souenlovie Baptist Church Cemetery, Clarke County, Mississippi, USA."
+     "He died 8 January 1959. He was buried at Souenlovie Baptist Church Cemetery, Clarke County, Mississippi, USA."
     ]
    },
-   "desc_count": 5,
+   "desc_count": 6,
    "desc_gens": 1
   },
   {
@@ -44794,7 +44966,7 @@
      "He married Mary A. about 1891. He died 28 Aug 1921 in Shubuta, Mississippi."
     ]
    },
-   "desc_count": 9,
+   "desc_count": 10,
    "desc_gens": 2
   },
   {
@@ -45978,7 +46150,7 @@
      "She was living in Perry, Mississippi in 1900 and 1920. She died 24 February 1933 in Richton, Mississippi. She was buried at Richton, Perry County, Mississippi, United States of America."
     ]
    },
-   "desc_count": 152,
+   "desc_count": 155,
    "desc_gens": 6
   },
   {
@@ -49376,6 +49548,7 @@
      "U.S. Social Security Death Index (FamilySearch collection 1202535)"
     ],
     "Buried": [
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026",
      "U.S., Find A Grave Index, 1600s-Current",
      "Web: Nebraska, Find A Grave Index, 1854-2012",
      "Find a Grave Index (FamilySearch collection 2221801)",
@@ -49561,6 +49734,9 @@
    "sources": {
     "Married": [
      "FamilySearch records read in the Hattie Moon Jones round, 30 Dec 2026"
+    ],
+    "Buried": [
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026"
     ]
    },
    "life_events": [
@@ -50118,9 +50294,9 @@
    "birth_md": "04-20",
    "birth_place": "Nebraska, USA",
    "birth_year": 1871,
-   "death_date": "12 DEC 1903",
-   "death_md": "12-12",
-   "death_place": "Murdock, Cass County, Nebraska, USA",
+   "death_date": "13 DEC 1903",
+   "death_md": "12-13",
+   "death_place": null,
    "death_year": 1903,
    "burial_date": null,
    "burial_place": "Ashland Cemetery, Ashland, Saunders County, Nebraska, USA",
@@ -50147,9 +50323,10 @@
      "FamilySearch records read in the Hattie Moon Jones round, 30 Dec 2026"
     ],
     "Died": [
-     "FamilySearch records read in the Hattie Moon Jones round, 30 Dec 2026"
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026"
     ],
     "Buried": [
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026",
      "FamilySearch records read in the Hattie Moon Jones round, 30 Dec 2026"
     ]
    },
@@ -50182,11 +50359,11 @@
     },
     {
      "kind": "Died",
-     "date": "12 DEC 1903",
+     "date": "13 DEC 1903",
      "year": 1903,
-     "place": "Murdock, Nebraska",
-     "key": "murdock-nebraska",
-     "county_key": "cass-county-nebraska"
+     "place": null,
+     "key": null,
+     "county_key": null
     },
     {
      "kind": "Buried",
@@ -50212,12 +50389,6 @@
      "lng": null
     },
     {
-     "key": "murdock-nebraska",
-     "name": "Murdock, Nebraska",
-     "lat": null,
-     "lng": null
-    },
-    {
      "key": "ashland-nebraska",
      "name": "Ashland, Nebraska",
      "lat": 41.0407,
@@ -50228,7 +50399,7 @@
     "kind": "generated",
     "paras": [
      "Hattie Moon was born 20 April 1871 in Nebraska. She married William J. Brownell 15 April 1891 in Valley, Nebraska.",
-     "She later married Isaac Diller Jones 5 August 1901 in Valley, Nebraska. She died 12 December 1903 in Murdock, Nebraska. She was buried at Ashland Cemetery, Ashland, Saunders County, Nebraska, USA."
+     "She later married Isaac Diller Jones 5 August 1901 in Valley, Nebraska. She died 13 December 1903. She was buried at Ashland Cemetery, Ashland, Saunders County, Nebraska, USA."
     ]
    },
    "desc_count": 1,
@@ -55066,7 +55237,7 @@
      "She married Joseph Bridger. She died between Dec 1736 and 22 Jan 1737 in Isle of Wight County, Virginia."
     ]
    },
-   "desc_count": 449,
+   "desc_count": 452,
    "desc_gens": 13
   },
   {
@@ -55309,7 +55480,7 @@
      "He married Lucy Burton 24 Feb 1813 in Person County, North Carolina. He was living in Wayne County, Mississippi in 1820, 1830, 1840, 1850, and 1860."
     ]
    },
-   "desc_count": 395,
+   "desc_count": 398,
    "desc_gens": 9
   },
   {
@@ -55466,7 +55637,7 @@
      "She married Jehu Everitt Jr 1841 in Alabama. She died 6 December 1845 in Washington County, Alabama."
     ]
    },
-   "desc_count": 388,
+   "desc_count": 391,
    "desc_gens": 8
   },
   {
@@ -62458,7 +62629,7 @@
      "She married Joseph Bridger. She died 1711 in Isle of Wight County, Virginia."
     ]
    },
-   "desc_count": 460,
+   "desc_count": 463,
    "desc_gens": 14
   },
   {
@@ -62538,7 +62709,7 @@
      "He married Martha Tomlinson 2 June 1629 in All Saints, England. He died between 6 Jun 1672 and 9 Jan 1674 in Isle of Wight County, Virginia."
     ]
    },
-   "desc_count": 461,
+   "desc_count": 464,
    "desc_gens": 15
   },
   {
@@ -70842,15 +71013,16 @@
     "I29338000999",
     "I29338001000",
     "I29338001001",
-    "I29338001002"
+    "I29338001002",
+    "I29338001020"
    ],
    "sex": "F",
    "birth_date": "17 AUG 1895",
    "birth_md": "08-17",
    "birth_place": "Alabama, USA",
    "birth_year": 1895,
-   "death_date": "NOV 1983",
-   "death_md": null,
+   "death_date": "15 NOV 1983",
+   "death_md": "11-15",
    "death_place": null,
    "death_year": 1983,
    "burial_date": null,
@@ -70870,6 +71042,7 @@
      "FamilySearch census records read in the Menasco round, 30 Dec 2026"
     ],
     "Died": [
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026",
      "Find a Grave Index entries and SSDI record read in the Menasco round, 30 Dec 2026"
     ],
     "Buried": [
@@ -70896,7 +71069,7 @@
     },
     {
      "kind": "Died",
-     "date": "NOV 1983",
+     "date": "15 NOV 1983",
      "year": 1983,
      "place": null,
      "key": null,
@@ -70930,10 +71103,10 @@
     "kind": "generated",
     "paras": [
      "Fannie Elizabeth Sanders was born 17 August 1895 in Alabama. She married John Wesley Menasco Jr. about 1914.",
-     "She died November 1983. She was buried at Souenlovie Baptist Church Cemetery, Clarke County, Mississippi, USA."
+     "She died 15 November 1983. She was buried at Souenlovie Baptist Church Cemetery, Clarke County, Mississippi, USA."
     ]
    },
-   "desc_count": 5,
+   "desc_count": 6,
    "desc_gens": 1
   },
   {
@@ -72432,7 +72605,7 @@
      "He was living in Clarke County, Mississippi in 1880. He was living in Perry, Mississippi in 1900. The census counted him in Perry County, Mississippi in 1910. He died 27 September 1917 in Richton, Mississippi. He was buried at Burch Cemetery, Richton, Perry County, Mississippi, USA."
     ]
    },
-   "desc_count": 152,
+   "desc_count": 155,
    "desc_gens": 6
   },
   {
@@ -72786,7 +72959,7 @@
      "He was living in Santa Rosa County, Florida in 1935 and 1940. He was living in Gardendale, Alabama in 1979. He died 15 Feb 1992. He was buried at Hopewell Cemetery, Hanceville, Cullman County, Alabama, USA."
     ]
    },
-   "desc_count": 8,
+   "desc_count": 11,
    "desc_gens": 3
   },
   {
@@ -73254,7 +73427,7 @@
     "<strong>His birth year.</strong> Post-war records cluster around 1831 — the 1900 census (b. October 1831), his Beauvoir admission at age 86 in 1917, and the 1 June 1831 date carried here. His wartime muster rolls give younger ages (22 in July 1861; 24 in October 1864), pointing to about 1839. The tree carries the 1831 date and shows the conflict rather than hiding it.",
     "<strong>His homestead case file.</strong> The land-entry case file behind his 1896 patent (NARA Record Group 49, Entry 17402) has not yet been obtained."
    ],
-   "desc_count": 372,
+   "desc_count": 375,
    "desc_gens": 7
   },
   {
@@ -76211,8 +76384,8 @@
     "I29338000991"
    ],
    "sex": "M",
-   "birth_date": "2 MAR 1811",
-   "birth_md": "03-02",
+   "birth_date": "7 MAR 1811",
+   "birth_md": "03-07",
    "birth_place": null,
    "birth_year": 1811,
    "death_date": "24 NOV 1856",
@@ -76230,7 +76403,7 @@
    ],
    "sources": {
     "Born": [
-     "Find a Grave Index entries and SSDI record read in the Menasco round, 30 Dec 2026"
+     "Find a Grave memorial pages, headstone photographs, portraits and obituary clippings delivered by Samuel L. Sanders Jr., 31 December 2026"
     ],
     "Married": [
      "FamilySearch census records read in the Menasco round, 30 Dec 2026"
@@ -76245,7 +76418,7 @@
    "life_events": [
     {
      "kind": "Born",
-     "date": "2 MAR 1811",
+     "date": "7 MAR 1811",
      "year": 1811,
      "place": null,
      "key": null,
@@ -76289,7 +76462,7 @@
    "story": {
     "kind": "generated",
     "paras": [
-     "Richard Gale Sanders was born 2 March 1811. He married Ann Menasco about 1833.",
+     "Richard Gale Sanders was born 7 March 1811. He married Ann Menasco about 1833.",
      "He died 24 November 1856. He was buried at Mount Pleasant Cemetery, Mantee, Webster County, Mississippi, USA."
     ]
    },
@@ -79047,7 +79220,7 @@
      "He later married Eula Mae Howton between 4 Apr 1950 and 22 May 1956. He was living in Hattiesburg, Mississippi in 1900. He was living in Perry, Mississippi in 1900, 1910, 1917, and 1920. He was living in Perry in 1917. He was living in Tensas, Louisiana in 1930. He was living in Santa Rosa County, Florida in 1935 and 1940. He was living in Not Stated, Mississippi. He died 7 December 1958 in Tuscaloosa, Alabama. He was buried at Big Hurricane Cemetery, Brookwood, Tuscaloosa County, Alabama, USA."
     ]
    },
-   "desc_count": 151,
+   "desc_count": 154,
    "desc_gens": 5
   },
   {
@@ -79161,7 +79334,7 @@
      "William Sanders was born about 1800 in North Carolina. He married Louisa Simmons."
     ]
    },
-   "desc_count": 373,
+   "desc_count": 376,
    "desc_gens": 8
   },
   {
@@ -79932,7 +80105,7 @@
     "<strong>Alexander Saxon of Mobile.</strong> A South Carolina carpenter of about John&#x27;s generation, living three doors away in 1850, is very likely kin — but the connection is unproven.",
     "<strong>His estate and burial.</strong> Searches of the Clarke County administrator records in December 2026 found no estate administered for John, and no burial place is recorded for John or Mary."
    ],
-   "desc_count": 195,
+   "desc_count": 199,
    "desc_gens": 8
   },
   {
@@ -80035,7 +80208,7 @@
      "She married Andrew Jackson Menasco Sr 14 Aug 1845 in Mobile, Alabama. She died after 19 June 1880."
     ]
    },
-   "desc_count": 173,
+   "desc_count": 177,
    "desc_gens": 7
   },
   {
@@ -80915,7 +81088,7 @@
      "Louisa Simmons was born about 1800 in North Carolina. She married William Sanders."
     ]
    },
-   "desc_count": 373,
+   "desc_count": 376,
    "desc_gens": 8
   },
   {
@@ -81437,7 +81610,7 @@
    "id": "I29338000092",
    "name": "Paige L Steburg",
    "surname": "Steburg",
-   "living": true,
+   "living": false,
    "line": "Jehu Barry Sanders",
    "lines": [
     "Jehu Barry Sanders"
@@ -81447,7 +81620,47 @@
    "spouses": [
     "I18109010289"
    ],
-   "children": []
+   "children": [],
+   "sex": "F",
+   "birth_date": null,
+   "birth_md": null,
+   "birth_place": null,
+   "birth_year": null,
+   "death_date": "24 JUN 2005",
+   "death_md": "06-24",
+   "death_place": null,
+   "death_year": 2005,
+   "burial_date": null,
+   "burial_place": null,
+   "marriages": [
+    {
+     "spouse": "I18109010289",
+     "withheld": true
+    }
+   ],
+   "sources": {
+    "Died": [
+     "Earl Moody Sanders - children and grandchildren round, 31 Dec 2026 (FamilySearch signed-in session)"
+    ]
+   },
+   "life_events": [
+    {
+     "kind": "Died",
+     "date": "24 JUN 2005",
+     "year": 2005,
+     "place": null,
+     "key": null,
+     "county_key": null
+    }
+   ],
+   "story": {
+    "kind": "generated",
+    "paras": [
+     "She died 24 June 2005."
+    ]
+   },
+   "desc_count": 0,
+   "desc_gens": 0
   },
   {
    "id": "I29338000975",
@@ -82662,7 +82875,7 @@
      "She married Robert Pitt 2 June 1629 in All Saints, England. She died before 6 June 1672 in Isle of Wight County, Virginia."
     ]
    },
-   "desc_count": 461,
+   "desc_count": 464,
    "desc_gens": 15
   },
   {
@@ -84690,7 +84903,7 @@
      "She was living in Mobile, Alabama in 1850. She died 1862 in Wayne, Mississippi."
     ]
    },
-   "desc_count": 195,
+   "desc_count": 199,
    "desc_gens": 8
   },
   {
